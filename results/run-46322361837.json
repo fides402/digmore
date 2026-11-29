@@ -1,0 +1,402 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-4",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1970,
+    "year_to": 2022,
+    "target": 10,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": false,
+    "coverage": {
+      "artists_asked": 33,
+      "artists_found": 30,
+      "fresh_lookups": 0,
+      "styles_considered": 114
+    }
+  },
+  "results": [
+    {
+      "artist": "Henry Threadgill Very Very Circus",
+      "title": "Hyla Crucifer ... Silence Of",
+      "release_title": "Henry Threadgill Very Very Circus Plus* - Carry The Day",
+      "year": "1995",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 507010,
+      "rating_avg": 4.36,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/FuBA2V8fKzE2Dqca71S6rmoYwpq4v5tO2jylewxcFag/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNzAx/MC0xNTMyMTAyNDY5/LTU5MDEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Henry Threadgill Very Very Circus",
+      "title": "Jenkins Boys Again, Wish Somebody Die, It's Hot",
+      "release_title": "Henry Threadgill Very Very Circus Plus* - Carry The Day",
+      "year": "1995",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 507010,
+      "rating_avg": 4.36,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/FuBA2V8fKzE2Dqca71S6rmoYwpq4v5tO2jylewxcFag/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNzAx/MC0xNTMyMTAyNDY5/LTU5MDEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Henry Threadgill Very Very Circus",
+      "title": "Vivjanrondirkski",
+      "release_title": "Henry Threadgill Very Very Circus Plus* - Carry The Day",
+      "year": "1995",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 507010,
+      "rating_avg": 4.36,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/FuBA2V8fKzE2Dqca71S6rmoYwpq4v5tO2jylewxcFag/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNzAx/MC0xNTMyMTAyNDY5/LTU5MDEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Roy Ayers Ubiquity",
+      "title": "Papa Was A Rolling Stone",
+      "release_title": "Roy Ayers Ubiquity - Red Black & Green",
+      "year": "1976",
+      "label": "Polydor",
+      "country": "US",
+      "discogs_id": 7999780,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/4aqiuAxOwkomZbxYrZPcLZjsgGzxX2gJsiYFkWlXDYk/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5OTk3/ODAtMTQ1NTE2MDE4/My0zMTMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jeff Harrington",
+      "title": "You Don't Know What Love Is",
+      "release_title": "Jeff Harrington (5) - Cosmic Motion Picture",
+      "year": "2004",
+      "label": "JJH Music",
+      "country": "US",
+      "discogs_id": 10043476,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/MR-61Cr1ekP3oBmTdEKQ0uzbFhuKMhmOjPGI6vwtIsY/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDQz/NDc2LTE3NzA4NjUz/NDMtMzAyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eri Yamamoto Trio",
+      "title": "Story Teller",
+      "release_title": "Eri Yamamoto Trio - Redwoods",
+      "year": "2008",
+      "label": "AUM Fidelity",
+      "country": "US",
+      "discogs_id": 1488866,
+      "rating_avg": 4.71,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/-9QmzvhTL3_97DQ2ZIF_6yoEIqMDJEDYf7ponLGOFlQ/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODg4/NjYtMTQ0MzA3NzAx/OS04MjEzLnBuZw.jpeg"
+    },
+    {
+      "artist": "Eri Yamamoto Trio",
+      "title": "Bumpy Trail",
+      "release_title": "Eri Yamamoto Trio - Redwoods",
+      "year": "2008",
+      "label": "AUM Fidelity",
+      "country": "US",
+      "discogs_id": 1488866,
+      "rating_avg": 4.71,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/-9QmzvhTL3_97DQ2ZIF_6yoEIqMDJEDYf7ponLGOFlQ/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODg4/NjYtMTQ0MzA3NzAx/OS04MjEzLnBuZw.jpeg"
+    },
+    {
+      "artist": "Al Di Meola",
+      "title": "Invention Of The Monsters",
+      "release_title": "Al Di Meola - The Infinite Desire",
+      "year": "1998",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 7246172,
+      "rating_avg": 4.25,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/kPoCrqVEITaPRyOseuTa7H1NNZpAsIfS6pqvutX0DKk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNDYx/NzItMTQzNzA2OTA2/OS02OTM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Maynard Ferguson",
+      "title": "Round Midnight",
+      "release_title": "Maynard Ferguson - M.F.Horn | 3",
+      "year": "2007",
+      "label": "Wounded Bird Records",
+      "country": "US",
+      "discogs_id": 7071788,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/g-TxLmhdsITiygGVTHWokhYHhEg9Idu4OKW37z5HL0w/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNzE3/ODgtMTQ5Nzg3ODc4/Ny03OTU0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Henry Threadgill Very Very Circus",
+      "title": "Come Carry The Day",
+      "release_title": "Henry Threadgill Very Very Circus Plus* - Carry The Day",
+      "year": "1995",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 507010,
+      "rating_avg": 4.36,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/FuBA2V8fKzE2Dqca71S6rmoYwpq4v5tO2jylewxcFag/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwNzAx/MC0xNTMyMTAyNDY5/LTU5MDEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Roy Ayers Ubiquity",
+      "title": "Ain't No Sunshine",
+      "release_title": "Roy Ayers Ubiquity - Red Black & Green",
+      "year": "1976",
+      "label": "Polydor",
+      "country": "US",
+      "discogs_id": 7999780,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/4aqiuAxOwkomZbxYrZPcLZjsgGzxX2gJsiYFkWlXDYk/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5OTk3/ODAtMTQ1NTE2MDE4/My0zMTMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Louis Prima",
+      "title": "Pennies From Heaven",
+      "release_title": "Various - Fly Right",
+      "year": "2005",
+      "label": "EMI Music Special Markets",
+      "country": "US",
+      "discogs_id": 1226604,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/9RGtS7L1HUvWPPfBmMsKhS4V7FwXJGRcsB3JjergzEM/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjY2/MDQtMTIyMzU5MzI4/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bob Moses",
+      "title": "Everybody Knows When You're Up And In",
+      "release_title": "Bob Moses - When Elephants Dream Of Music",
+      "year": "1993",
+      "label": "Gramavision",
+      "country": "US",
+      "discogs_id": 622723,
+      "rating_avg": 4.08,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/nikZpUpG6VqYhFkPqyVv1-t3Q9UeQiBE1xvUHSPIztY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMjcy/My0xMTUzMTY5NTc4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eri Yamamoto Trio",
+      "title": "Dear Friends",
+      "release_title": "Eri Yamamoto Trio - Redwoods",
+      "year": "2008",
+      "label": "AUM Fidelity",
+      "country": "US",
+      "discogs_id": 1488866,
+      "rating_avg": 4.71,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/-9QmzvhTL3_97DQ2ZIF_6yoEIqMDJEDYf7ponLGOFlQ/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODg4/NjYtMTQ0MzA3NzAx/OS04MjEzLnBuZw.jpeg"
+    },
+    {
+      "artist": "Black Renaissance & GB",
+      "title": "Magic Ritual (GB Remix)",
+      "release_title": "Black Renaissance Featuring GB - Luv N' Haight Edit Series Vol. 4",
+      "year": "2013",
+      "label": "Ubiquity",
+      "country": "US",
+      "discogs_id": 4377776,
+      "rating_avg": 4.64,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/OSaCirwngzphcZi55l13iAZVhkPNTFs8kjRYSTJnA5Y/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNzc3/NzYtMTUyNDMwNjE4/Ni0yNzE5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Black Renaissance & GB",
+      "title": "Magic Ritual (Original)",
+      "release_title": "Black Renaissance Featuring GB - Luv N' Haight Edit Series Vol. 4",
+      "year": "2013",
+      "label": "Ubiquity",
+      "country": "US",
+      "discogs_id": 4377776,
+      "rating_avg": 4.64,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/OSaCirwngzphcZi55l13iAZVhkPNTFs8kjRYSTJnA5Y/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNzc3/NzYtMTUyNDMwNjE4/Ni0yNzE5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jeff Harrington",
+      "title": "Night And Day",
+      "release_title": "Jeff Harrington (5) - Cosmic Motion Picture",
+      "year": "2004",
+      "label": "JJH Music",
+      "country": "US",
+      "discogs_id": 10043476,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/MR-61Cr1ekP3oBmTdEKQ0uzbFhuKMhmOjPGI6vwtIsY/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDQz/NDc2LTE3NzA4NjUz/NDMtMzAyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pat Martino",
+      "title": "Line Games",
+      "release_title": "Pat Martino - Joyous Lake",
+      "year": "1977",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 14777136,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/r9K7NUGb6gKobWDM7A6ELUOKjubzpS6k4vaUDJxRBfw/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Nzc3/MTM2LTE1ODEzNzY3/MTgtNzgwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jeff Harrington",
+      "title": "Soul Eyes",
+      "release_title": "Jeff Harrington (5) - Cosmic Motion Picture",
+      "year": "2004",
+      "label": "JJH Music",
+      "country": "US",
+      "discogs_id": 10043476,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/MR-61Cr1ekP3oBmTdEKQ0uzbFhuKMhmOjPGI6vwtIsY/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDQz/NDc2LTE3NzA4NjUz/NDMtMzAyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Monika Herzig",
+      "title": "Just Another Day At The Office",
+      "release_title": "Monika Herzig - Sheroes",
+      "year": "2018",
+      "label": "Whaling City Sound",
+      "country": "US",
+      "discogs_id": 11931597,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/FARkxIcgx7G29cbk_bJ-Gz7hvnq-OWcyp7VQ1sIlyOc/rs:fit/g:sm/q:90/h:319/w:355/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTMx/NTk3LTE1MjQ5ODI4/NjgtMzAyMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Prince",
+      "title": "East",
+      "release_title": "Prince - N·E·W·S",
+      "year": "2003",
+      "label": "NPG Records",
+      "country": "US",
+      "discogs_id": 8206016,
+      "rating_avg": 4.6,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/yODEuvZGfA9Ww81oDZCBUAkvj4tvDhnURl_av-vt02E/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMDYw/MTYtMTQ1NzEyMjc4/NC03NTY0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Maynard Ferguson",
+      "title": "Nice 'N Juicy",
+      "release_title": "Maynard Ferguson - M.F.Horn | 3",
+      "year": "2007",
+      "label": "Wounded Bird Records",
+      "country": "US",
+      "discogs_id": 7071788,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/g-TxLmhdsITiygGVTHWokhYHhEg9Idu4OKW37z5HL0w/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNzE3/ODgtMTQ5Nzg3ODc4/Ny03OTU0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Julieta Eugenio",
+      "title": "Tres",
+      "release_title": "Julieta Eugenio - Jump",
+      "year": "2022",
+      "label": "Greenleaf Music",
+      "country": "US",
+      "discogs_id": 34729263,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/p1wcDpRs8kk2Z5uYpRQF3DDFcVJCYYOlTH7lPXtWBqY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NzI5/MjYzLTE3NTQzMDU0/OTEtOTIwOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Monika Herzig",
+      "title": "Nancy Wilson Portrait",
+      "release_title": "Monika Herzig - Sheroes",
+      "year": "2018",
+      "label": "Whaling City Sound",
+      "country": "US",
+      "discogs_id": 11931597,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/FARkxIcgx7G29cbk_bJ-Gz7hvnq-OWcyp7VQ1sIlyOc/rs:fit/g:sm/q:90/h:319/w:355/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTMx/NTk3LTE1MjQ5ODI4/NjgtMzAyMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sol",
+      "title": "El Starfish",
+      "release_title": "Sol (13) - El Starfish / For The Funk Of It / Stand Up & Testify",
+      "year": "1992",
+      "label": "Luv N' Haight",
+      "country": "US",
+      "discogs_id": 1061903,
+      "rating_avg": 4.19,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/grK_-b0VvIz4BDYuTKQs8Krxrb1AG1EqzxDkxvFfqBk/rs:fit/g:sm/q:90/h:500/w:478/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjE5/MDMtMTU3ODY4Mjg1/NS00Mzc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Al Di Meola",
+      "title": "In My Mother's Eyes (Memory Of Theresa)",
+      "release_title": "Al Di Meola - The Infinite Desire",
+      "year": "1998",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 7246172,
+      "rating_avg": 4.25,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/kPoCrqVEITaPRyOseuTa7H1NNZpAsIfS6pqvutX0DKk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNDYx/NzItMTQzNzA2OTA2/OS02OTM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mel Tormé",
+      "title": "Bewitched, Bothered And Bewildered",
+      "release_title": "Various - Fly Right",
+      "year": "2005",
+      "label": "EMI Music Special Markets",
+      "country": "US",
+      "discogs_id": 1226604,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/9RGtS7L1HUvWPPfBmMsKhS4V7FwXJGRcsB3JjergzEM/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjY2/MDQtMTIyMzU5MzI4/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jeff Harrington",
+      "title": "Sand",
+      "release_title": "Jeff Harrington (5) - Cosmic Motion Picture",
+      "year": "2004",
+      "label": "JJH Music",
+      "country": "US",
+      "discogs_id": 10043476,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/MR-61Cr1ekP3oBmTdEKQ0uzbFhuKMhmOjPGI6vwtIsY/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDQz/NDc2LTE3NzA4NjUz/NDMtMzAyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bobby Darin",
+      "title": "I Left My Heart In San Francisco",
+      "release_title": "Various - Fly Right",
+      "year": "2005",
+      "label": "EMI Music Special Markets",
+      "country": "US",
+      "discogs_id": 1226604,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/9RGtS7L1HUvWPPfBmMsKhS4V7FwXJGRcsB3JjergzEM/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjY2/MDQtMTIyMzU5MzI4/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Maynard Ferguson",
+      "title": "S.O.M.F.",
+      "release_title": "Maynard Ferguson - M.F.Horn | 3",
+      "year": "2007",
+      "label": "Wounded Bird Records",
+      "country": "US",
+      "discogs_id": 7071788,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/g-TxLmhdsITiygGVTHWokhYHhEg9Idu4OKW37z5HL0w/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNzE3/ODgtMTQ5Nzg3ODc4/Ny03OTU0LmpwZWc.jpeg"
+    }
+  ]
+}
