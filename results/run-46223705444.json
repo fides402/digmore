@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Funk / Soul",
+        "style": "Soul"
+      },
+      {
+        "genre": "Rock",
+        "style": "Soft Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Rock",
+        "style": "Pop Rock"
+      },
+      {
+        "genre": "Pop",
+        "style": "Vocal"
+      },
+      {
+        "genre": "Pop",
+        "style": "Ballad"
+      },
+      {
+        "genre": "Rock",
+        "style": "Country Rock"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1971,
+    "year_to": 2023,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 2,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 31,
+      "artists_found": 29,
+      "fresh_lookups": 0,
+      "styles_considered": 96
+    }
+  },
+  "results": [
+    {
+      "artist": "Russ Brown",
+      "title": "Can't Lose Your Love",
+      "release_title": "Russ Brown - Make Me Your Lover / Can't Lose Your Love ",
+      "year": "1982",
+      "label": "Swift Records",
+      "country": "US",
+      "discogs_id": 2228258,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/5uV_LtwMvTy_yTYwbkCcdrbfcwc5cWVjGGw7qgdiMU0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjgy/NTgtMTQ4MjkxMjYz/Mi02NjI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dan Fogelberg & Tim Weisberg",
+      "title": "Forever Jung",
+      "release_title": "Dan Fogelberg, Tim Weisberg - No Resemblance Whatsoever",
+      "year": "1995",
+      "label": "Giant Records",
+      "country": "US",
+      "discogs_id": 15080207,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/nVR0uNNMxl5w5BoKZX8d0rkUpv8F-XdRy5SZggJTWGM/rs:fit/g:sm/q:90/h:600/w:539/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDgw/MjA3LTE1ODY0MzYz/MDUtNTM4My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Russ Brown",
+      "title": "Make Me Your Lover",
+      "release_title": "Russ Brown - Make Me Your Lover / Can't Lose Your Love ",
+      "year": "1982",
+      "label": "Swift Records",
+      "country": "US",
+      "discogs_id": 2228258,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/5uV_LtwMvTy_yTYwbkCcdrbfcwc5cWVjGGw7qgdiMU0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjgy/NTgtMTQ4MjkxMjYz/Mi02NjI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Roy Meriwether Trio",
+      "title": "Jesus Christ Superstar (Part Two)",
+      "release_title": "The Roy Meriwether Trio - Jesus Christ Superstar (Part One And Two)",
+      "year": "1972",
+      "label": "Notes Of Gold",
+      "country": "US",
+      "discogs_id": 11449903,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/llYWgwsRYM772MFmTwOxVv3xsemOfBkFbkPLZK9qGuk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDQ5/OTAzLTE1NDc1OTQ0/OTgtNzE1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jerry Riopelle",
+      "title": "Nickels And Dimes",
+      "release_title": "Jerry Riopelle - The Second Album",
+      "year": "1972",
+      "label": "Capitol Records",
+      "country": "US",
+      "discogs_id": 5513636,
+      "rating_avg": 4.38,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/ZfrJCy2fy-Y6PKr31FOo7g6qGbV2VgSRhVkkjsfPt0k/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MTM2/MzYtMTQzMTExMzAz/OC0zNTc3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Freddie Hubbard & Stanley Turrentine",
+      "title": "Hornets",
+      "release_title": "Freddie Hubbard / Stanley Turrentine - In Concert, Volume 2",
+      "year": "1974",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 14383955,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/3NINjWLJTWh9Bc8LQsMzjNkLEl4OjyYz0DlZLcpx33g/rs:fit/g:sm/q:90/h:600/w:381/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mzgz/OTU1LTE1NzM0MjIw/MzgtNTA0My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jerry Butler",
+      "title": "How Did We Lose It Baby",
+      "release_title": "Jerry Butler - How Did We Lose It Baby / Do You Finally Need A Friend",
+      "year": "1971",
+      "label": "Mercury",
+      "country": "US",
+      "discogs_id": 4813018,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/2kgqBTxHspBGIkWMhWDzUEP2G7e9X09wx1DebOjVg58/rs:fit/g:sm/q:90/h:500/w:489/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MTMw/MTgtMTM3NjMxNjIz/NC00MDA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Curtis Ohlson",
+      "title": "So Fast",
+      "release_title": "Curtis Ohlson - So Fast",
+      "year": "1987",
+      "label": "Intima Records",
+      "country": "US",
+      "discogs_id": 4524584,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/e9d2c3b5c0f53a3ae53495cb9d3b2cb8df90ff94/images/spacer.gif"
+    },
+    {
+      "artist": "Jerry Butler",
+      "title": "Do You Finally Need A Friend",
+      "release_title": "Jerry Butler - How Did We Lose It Baby / Do You Finally Need A Friend",
+      "year": "1971",
+      "label": "Mercury",
+      "country": "US",
+      "discogs_id": 4813018,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/2kgqBTxHspBGIkWMhWDzUEP2G7e9X09wx1DebOjVg58/rs:fit/g:sm/q:90/h:500/w:489/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MTMw/MTgtMTM3NjMxNjIz/NC00MDA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dan Fogelberg & Tim Weisberg",
+      "title": "Sunlight",
+      "release_title": "Dan Fogelberg, Tim Weisberg - No Resemblance Whatsoever",
+      "year": "1995",
+      "label": "Giant Records",
+      "country": "US",
+      "discogs_id": 15080207,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/nVR0uNNMxl5w5BoKZX8d0rkUpv8F-XdRy5SZggJTWGM/rs:fit/g:sm/q:90/h:600/w:539/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDgw/MjA3LTE1ODY0MzYz/MDUtNTM4My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Freddie Hubbard & Stanley Turrentine",
+      "title": "Interlude",
+      "release_title": "Freddie Hubbard / Stanley Turrentine - In Concert, Volume 2",
+      "year": "1974",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 14383955,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/3NINjWLJTWh9Bc8LQsMzjNkLEl4OjyYz0DlZLcpx33g/rs:fit/g:sm/q:90/h:600/w:381/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mzgz/OTU1LTE1NzM0MjIw/MzgtNTA0My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Walter Jackson",
+      "title": "Feelings",
+      "release_title": "Walter Jackson - Feelings / Words (Are Impossible)",
+      "year": "1976",
+      "label": "Chi Sound Records",
+      "country": "US",
+      "discogs_id": 20970373,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/V0jA2WHQ4SEbHKE47MhQk7W-WthzApFD72rVn38evB0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTcw/MzczLTE2MzY4NTE2/MzItNDcxOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Freddie Hubbard & Stanley Turrentine",
+      "title": "Gibraltar",
+      "release_title": "Freddie Hubbard / Stanley Turrentine - In Concert, Volume 2",
+      "year": "1974",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 14383955,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/3NINjWLJTWh9Bc8LQsMzjNkLEl4OjyYz0DlZLcpx33g/rs:fit/g:sm/q:90/h:600/w:381/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mzgz/OTU1LTE1NzM0MjIw/MzgtNTA0My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Curtis Ohlson",
+      "title": "Half Nelson",
+      "release_title": "Curtis Ohlson - So Fast",
+      "year": "1987",
+      "label": "Intima Records",
+      "country": "US",
+      "discogs_id": 4524584,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/e9d2c3b5c0f53a3ae53495cb9d3b2cb8df90ff94/images/spacer.gif"
+    },
+    {
+      "artist": "Dan Fogelberg & Tim Weisberg",
+      "title": "Isle Au Haut",
+      "release_title": "Dan Fogelberg, Tim Weisberg - No Resemblance Whatsoever",
+      "year": "1995",
+      "label": "Giant Records",
+      "country": "US",
+      "discogs_id": 15080207,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/nVR0uNNMxl5w5BoKZX8d0rkUpv8F-XdRy5SZggJTWGM/rs:fit/g:sm/q:90/h:600/w:539/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDgw/MjA3LTE1ODY0MzYz/MDUtNTM4My5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Independents",
+      "title": "Arise And Shine (Let's Get It On) (Mono)",
+      "release_title": "The Independents - Arise And Shine",
+      "year": "1974",
+      "label": "Wand",
+      "country": "US",
+      "discogs_id": 5901403,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/siAeULVqrJFwyCbVI5xHo8zUR1Jlp6BreCvlfKUQ6I4/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MDE0/MDMtMTQ5Mzc3NzA5/MS01MzcwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sherry & Mark Lane Band",
+      "title": "When The Lights Go Down",
+      "release_title": "Sherry & Mark Lane Band - When The Lights Go Down",
+      "year": "1979",
+      "label": "HT",
+      "country": "US",
+      "discogs_id": 12351574,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/HKzS2FixdoI7NtE0UEvTBh_9iPvGub-F4hvzZWwb8nY/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzUx/NTc0LTE1MzM0OTU1/NTktNjEwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jerry Riopelle",
+      "title": "Jambalaya   (On The Bayou)",
+      "release_title": "Jerry Riopelle - The Second Album",
+      "year": "1972",
+      "label": "Capitol Records",
+      "country": "US",
+      "discogs_id": 5513636,
+      "rating_avg": 4.38,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/ZfrJCy2fy-Y6PKr31FOo7g6qGbV2VgSRhVkkjsfPt0k/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MTM2/MzYtMTQzMTExMzAz/OC0zNTc3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cody Ray",
+      "title": "Gravel Kids",
+      "release_title": "Cody Ray (2) - Sapling",
+      "year": "2018",
+      "label": "Varsity Recording Co.",
+      "country": "US",
+      "discogs_id": 21330193,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/uNQJm55diUScC2ibgAP-pw4-VOcJTlDdWcPYEqFLQ3Y/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzMw/MTkzLTE2MzkzNjQ3/ODQtOTQ5My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Tania Maria",
+      "title": "Yes Is The Way To Go",
+      "release_title": "Tania Maria - Bluesilian",
+      "year": "1996",
+      "label": "TKM Records, Inc.",
+      "country": "US",
+      "discogs_id": 29468155,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/lLIls9OdT69PWdTyzLlGtI-zApghgtnAG2g2ahcnL_o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDY4/MTU1LTE3MDUwODI4/NzItOTc1My5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Independents",
+      "title": "Arise And Shine (Let's Get It On) (Stereo)",
+      "release_title": "The Independents - Arise And Shine",
+      "year": "1974",
+      "label": "Wand",
+      "country": "US",
+      "discogs_id": 5901403,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/siAeULVqrJFwyCbVI5xHo8zUR1Jlp6BreCvlfKUQ6I4/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5MDE0/MDMtMTQ5Mzc3NzA5/MS01MzcwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sherry & Mark Lane Band",
+      "title": "All  The Time",
+      "release_title": "Sherry & Mark Lane Band - When The Lights Go Down",
+      "year": "1979",
+      "label": "HT",
+      "country": "US",
+      "discogs_id": 12351574,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/HKzS2FixdoI7NtE0UEvTBh_9iPvGub-F4hvzZWwb8nY/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzUx/NTc0LTE1MzM0OTU1/NTktNjEwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cody Ray",
+      "title": "Tonight The Bear",
+      "release_title": "Cody Ray (2) - Sapling",
+      "year": "2018",
+      "label": "Varsity Recording Co.",
+      "country": "US",
+      "discogs_id": 21330193,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/uNQJm55diUScC2ibgAP-pw4-VOcJTlDdWcPYEqFLQ3Y/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzMw/MTkzLTE2MzkzNjQ3/ODQtOTQ5My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cody Ray",
+      "title": "Uncle",
+      "release_title": "Cody Ray (2) - Sapling",
+      "year": "2018",
+      "label": "Varsity Recording Co.",
+      "country": "US",
+      "discogs_id": 21330193,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/uNQJm55diUScC2ibgAP-pw4-VOcJTlDdWcPYEqFLQ3Y/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzMw/MTkzLTE2MzkzNjQ3/ODQtOTQ5My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Curtis Ohlson",
+      "title": "Loveschool",
+      "release_title": "Curtis Ohlson - So Fast",
+      "year": "1987",
+      "label": "Intima Records",
+      "country": "US",
+      "discogs_id": 4524584,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/e9d2c3b5c0f53a3ae53495cb9d3b2cb8df90ff94/images/spacer.gif"
+    },
+    {
+      "artist": "Tania Maria",
+      "title": "Rebordosa (The Day After)",
+      "release_title": "Tania Maria - Bluesilian",
+      "year": "1996",
+      "label": "TKM Records, Inc.",
+      "country": "US",
+      "discogs_id": 29468155,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/lLIls9OdT69PWdTyzLlGtI-zApghgtnAG2g2ahcnL_o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDY4/MTU1LTE3MDUwODI4/NzItOTc1My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lonnie Smith",
+      "title": "Mama Wailer (Part 1)",
+      "release_title": "Lonnie Smith - Mama Wailer",
+      "year": "1971",
+      "label": "Kudu",
+      "country": "US",
+      "discogs_id": 35856553,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/GHlIEM7-pKKqgDePKl8mcG5Uo4DonN2bZ_3l9iUAkeo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODU2/NTUzLTE3NjUwMzYz/NzItMzg4MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dan Fogelberg & Tim Weisberg",
+      "title": "Windward",
+      "release_title": "Dan Fogelberg, Tim Weisberg - No Resemblance Whatsoever",
+      "year": "1995",
+      "label": "Giant Records",
+      "country": "US",
+      "discogs_id": 15080207,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/nVR0uNNMxl5w5BoKZX8d0rkUpv8F-XdRy5SZggJTWGM/rs:fit/g:sm/q:90/h:600/w:539/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDgw/MjA3LTE1ODY0MzYz/MDUtNTM4My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Tania Maria",
+      "title": "Please Me",
+      "release_title": "Tania Maria - Bluesilian",
+      "year": "1996",
+      "label": "TKM Records, Inc.",
+      "country": "US",
+      "discogs_id": 29468155,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/lLIls9OdT69PWdTyzLlGtI-zApghgtnAG2g2ahcnL_o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDY4/MTU1LTE3MDUwODI4/NzItOTc1My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cody Ray",
+      "title": "Sapling",
+      "release_title": "Cody Ray (2) - Sapling",
+      "year": "2018",
+      "label": "Varsity Recording Co.",
+      "country": "US",
+      "discogs_id": 21330193,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/uNQJm55diUScC2ibgAP-pw4-VOcJTlDdWcPYEqFLQ3Y/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzMw/MTkzLTE2MzkzNjQ3/ODQtOTQ5My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jerry Riopelle",
+      "title": "Roll With The Feelin'",
+      "release_title": "Jerry Riopelle - The Second Album",
+      "year": "1972",
+      "label": "Capitol Records",
+      "country": "US",
+      "discogs_id": 5513636,
+      "rating_avg": 4.38,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/ZfrJCy2fy-Y6PKr31FOo7g6qGbV2VgSRhVkkjsfPt0k/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MTM2/MzYtMTQzMTExMzAz/OC0zNTc3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Walter Jackson",
+      "title": "Words (Are Impossible)",
+      "release_title": "Walter Jackson - Feelings / Words (Are Impossible)",
+      "year": "1976",
+      "label": "Chi Sound Records",
+      "country": "US",
+      "discogs_id": 20970373,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/V0jA2WHQ4SEbHKE47MhQk7W-WthzApFD72rVn38evB0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTcw/MzczLTE2MzY4NTE2/MzItNDcxOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jerry Riopelle",
+      "title": "Rubber Band Man",
+      "release_title": "Jerry Riopelle - The Second Album",
+      "year": "1972",
+      "label": "Capitol Records",
+      "country": "US",
+      "discogs_id": 5513636,
+      "rating_avg": 4.38,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/ZfrJCy2fy-Y6PKr31FOo7g6qGbV2VgSRhVkkjsfPt0k/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MTM2/MzYtMTQzMTExMzAz/OC0zNTc3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tania Maria",
+      "title": "All Alone Together",
+      "release_title": "Tania Maria - Bluesilian",
+      "year": "1996",
+      "label": "TKM Records, Inc.",
+      "country": "US",
+      "discogs_id": 29468155,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/lLIls9OdT69PWdTyzLlGtI-zApghgtnAG2g2ahcnL_o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDY4/MTU1LTE3MDUwODI4/NzItOTc1My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lonnie Smith",
+      "title": "Mama Wailer (Part 2)",
+      "release_title": "Lonnie Smith - Mama Wailer",
+      "year": "1971",
+      "label": "Kudu",
+      "country": "US",
+      "discogs_id": 35856553,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/GHlIEM7-pKKqgDePKl8mcG5Uo4DonN2bZ_3l9iUAkeo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1ODU2/NTUzLTE3NjUwMzYz/NzItMzg4MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Roy Meriwether Trio",
+      "title": "Jesus Christ Superstar (Part One)",
+      "release_title": "The Roy Meriwether Trio - Jesus Christ Superstar (Part One And Two)",
+      "year": "1972",
+      "label": "Notes Of Gold",
+      "country": "US",
+      "discogs_id": 11449903,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/llYWgwsRYM772MFmTwOxVv3xsemOfBkFbkPLZK9qGuk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDQ5/OTAzLTE1NDc1OTQ0/OTgtNzE1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Curtis Ohlson",
+      "title": "Verbal Abuse",
+      "release_title": "Curtis Ohlson - So Fast",
+      "year": "1987",
+      "label": "Intima Records",
+      "country": "US",
+      "discogs_id": 4524584,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/e9d2c3b5c0f53a3ae53495cb9d3b2cb8df90ff94/images/spacer.gif"
+    },
+    {
+      "artist": "David Gilmore",
+      "title": "Seven: Rest (Live)",
+      "release_title": "David Gilmore - Numerology - Live At Jazz Standard",
+      "year": "2012",
+      "label": "Evolutionary Music",
+      "country": "US",
+      "discogs_id": 9167598,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/VCt3qz8O-gmMstY-y9dlFR7ZPtcBoG-PFijShXwAB6M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNjc1/OTgtMTQ3NTk1NTAx/My0xNzk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ray, Goodman & Brown",
+      "title": "Love On A Two Way Street",
+      "release_title": "Ray, Goodman & Brown - Live",
+      "year": "1992",
+      "label": "JBR Records",
+      "country": "US",
+      "discogs_id": 4491004,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/-eGw2dWzK5SWVMFCNJ_TwuZkgYtF1PDgHUzpwR6JZjY/rs:fit/g:sm/q:90/h:500/w:490/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTEw/MDQtMTM2NjUxNDU1/OS01NTI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mark Soskin",
+      "title": "The Opening",
+      "release_title": "Mark Soskin - Rhythm Vision",
+      "year": "1980",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 28089736,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/e9d2c3b5c0f53a3ae53495cb9d3b2cb8df90ff94/images/spacer.gif"
+    },
+    {
+      "artist": "Eddie Hall",
+      "title": "Open Arms",
+      "release_title": "Eddie Hall - May I",
+      "year": "1998",
+      "label": "Aural Seduction Audio Productions Records",
+      "country": "US",
+      "discogs_id": 3000179,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/c-k7EiZCjWrHIA_BMpX_atKOIKG5WyAmh_fqvclSxOk/rs:fit/g:sm/q:90/h:366/w:366/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMDAx/NzktMTQwMTYyOTY4/My00NDYzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Elsie Binx",
+      "title": "Best Of Me",
+      "release_title": "Elsie Binx - Smile And A Bullet",
+      "year": "2015",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 33142128,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/NYSDHzqpStyRxO5xLsj72GEatcI5vq75XcDQIBiIkO4/rs:fit/g:sm/q:90/h:571/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMTQy/MTI4LTE3Mzk1NzY5/NzktMjk5Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ray, Goodman & Brown",
+      "title": "Ebony & Ivory",
+      "release_title": "Ray, Goodman & Brown - Live",
+      "year": "1992",
+      "label": "JBR Records",
+      "country": "US",
+      "discogs_id": 4491004,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/-eGw2dWzK5SWVMFCNJ_TwuZkgYtF1PDgHUzpwR6JZjY/rs:fit/g:sm/q:90/h:500/w:490/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTEw/MDQtMTM2NjUxNDU1/OS01NTI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Butch Walker",
+      "title": "Suburbia",
+      "release_title": "Butch Walker - Live At Budokan",
+      "year": "2005",
+      "label": "Epic Music Video",
+      "country": "US",
+      "discogs_id": 7358705,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/dhdLjGcbrAaZH9_nE--DQd4EE2VXvZ7khVflYdnbjP0/rs:fit/g:sm/q:90/h:430/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNTg3/MDUtMTQzOTc0MDEx/My0xMTQwLmdpZg.jpeg"
+    },
+    {
+      "artist": "Luke Wade & No Civilians",
+      "title": "Quiet As You Can",
+      "release_title": "Luke Wade & No Civilians - Tomorrow's Ghosts",
+      "year": "2010",
+      "label": "Luke Wade",
+      "country": "US",
+      "discogs_id": 18868471,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/okIGcp4EgVfLeFEKQazFsfbak5yXqIupcYIg4ciYf20/rs:fit/g:sm/q:90/h:548/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4ODY4/NDcxLTE2MjE4ODc4/NDMtNjYxNS5qcGVn.jpeg"
+    }
+  ]
+}
