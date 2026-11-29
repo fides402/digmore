@@ -1,0 +1,418 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Funk / Soul",
+        "style": "Soul"
+      },
+      {
+        "genre": "Rock",
+        "style": "Soft Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Rock",
+        "style": "Pop Rock"
+      },
+      {
+        "genre": "Pop",
+        "style": "Vocal"
+      },
+      {
+        "genre": "Pop",
+        "style": "Ballad"
+      },
+      {
+        "genre": "Rock",
+        "style": "Country Rock"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1971,
+    "year_to": 2023,
+    "target": 10,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": false,
+    "coverage": {
+      "artists_asked": 31,
+      "artists_found": 29,
+      "fresh_lookups": 0,
+      "styles_considered": 96
+    }
+  },
+  "results": [
+    {
+      "artist": "Robert John",
+      "title": "Only Time",
+      "release_title": "Robert John - Only Time",
+      "year": "1979",
+      "label": "EMI America",
+      "country": "US",
+      "discogs_id": 31735916,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/uqCO2L7eHei5bq9Yn8OyTeR0QpOItzjjDcJIo4-LOlA/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzM1/OTE2LTE3MjYzNDQw/NjAtMjcwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Soul Cop & Oliver Christian",
+      "title": "Tribute To Girls",
+      "release_title": "The Soul Cop, Oliver Christian - I Keep Coming Back For More",
+      "year": "1976",
+      "label": "Norfolk International",
+      "country": "US",
+      "discogs_id": 2570676,
+      "rating_avg": 4.19,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/M4LDeu0sBzKWFfHzM-aia-OxdlGtz7tHEuUFaH0ZakE/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NzA2/NzYtMTM4NTU3MjI0/OS02MTM4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eddie Henderson",
+      "title": "Dr. Mganga",
+      "release_title": "Eddie Henderson - Heritage",
+      "year": "2008",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 28273291,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/B6hKQN2GKttwSMBYOHluNEh00ClmU6cmH6XkWVisJYs/rs:fit/g:sm/q:90/h:500/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mjcz/MjkxLTE2OTQ4MTIw/MjAtNTA3Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bryan O'Donnell And The Tic Tac Toes",
+      "title": "Snowbirds Cross The Rockies",
+      "release_title": "Bryan O'Donnell And The Tic Tac Toes - A Tribute To Mom's & Dad's",
+      "year": "1975",
+      "label": "KL Recording",
+      "country": "US",
+      "discogs_id": 12865592,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/MMhGAxpftFsDpb5mnLG6UxL3ytTHh0A3p2iZQjQHNNY/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODY1/NTkyLTE1NDM0Mzk4/OTMtNjMwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jean-Luc Ponty",
+      "title": "Solitude",
+      "release_title": "Jean-Luc Ponty - Open Mind",
+      "year": "1984",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 1758223,
+      "rating_avg": 4.02,
+      "rating_count": 111,
+      "cover_image": "https://i.discogs.com/Pe0JYeA2v72ih4_NcO9x2qEmW7sls_RSyIQLaq6dphU/rs:fit/g:sm/q:90/h:502/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTgy/MjMtMTI4Mjk1NTA0/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gwen McCrae",
+      "title": "Leave The Driving To Us",
+      "release_title": "Gwen McCrae - Lay It On Me - The Columbia Years",
+      "year": "2010",
+      "label": "Reel Music",
+      "country": "US",
+      "discogs_id": 6504571,
+      "rating_avg": 4.25,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/zHYMWKzDtV_imWqkViAtiXFwrBHn7MQiti-oVGo8SF8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MDQ1/NzEtMTQ3MTUwMTM1/MS0xMjUyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gian Marco",
+      "title": "Dame Un Beso",
+      "release_title": "Gian Marco - Personal",
+      "year": "1993",
+      "label": "SDI",
+      "country": "US",
+      "discogs_id": 21023257,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/_iDc3M7HvgdgXfxMOxzjA0iIUGh4vliM7BeILnXVp2s/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDIz/MjU3LTE2MzcyMDQ3/OTAtNzAwNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Allens",
+      "title": "High Tide",
+      "release_title": "The Allens - High Tide",
+      "year": "1975",
+      "label": "Motown",
+      "country": "US",
+      "discogs_id": 22616543,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/VBHYYq0RIDQasOb2pksTN1Gs75-Naug_umQHuyWS6Dg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjE2/NTQzLTE2NDgxMDk1/MjAtMjEwMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dave Matthews",
+      "title": "Mika",
+      "release_title": "David Matthews* - Super Funky Sax",
+      "year": "1984",
+      "label": "GNP Crescendo",
+      "country": "US",
+      "discogs_id": 2534408,
+      "rating_avg": 4.13,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/aHuXx2dmzWl6MIgGt5k4423DT_i4XXgve5wP-A9uAf8/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MzQ0/MDgtMTYwMzIwODQw/MS03Nzc0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Betty Wright",
+      "title": "Love Days",
+      "release_title": "Betty Wright - Mother Wit",
+      "year": "1987",
+      "label": "Ms.B Records",
+      "country": "US",
+      "discogs_id": 12895061,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/G4MVFgWKtSsSRIexy6pCU5dbtgsnXkbfSCBz_Vp-YdQ/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODk1/MDYxLTE1NDQwMzAw/MTEtOTYzOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dave Matthews",
+      "title": "Black River Rhapsody",
+      "release_title": "David Matthews* - Super Funky Sax",
+      "year": "1984",
+      "label": "GNP Crescendo",
+      "country": "US",
+      "discogs_id": 2534408,
+      "rating_avg": 4.13,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/aHuXx2dmzWl6MIgGt5k4423DT_i4XXgve5wP-A9uAf8/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MzQ0/MDgtMTYwMzIwODQw/MS03Nzc0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Koinonia",
+      "title": "Chuncho",
+      "release_title": "Koinonia - Frontline",
+      "year": "1986",
+      "label": "Sparrow",
+      "country": "US",
+      "discogs_id": 7945331,
+      "rating_avg": 4.0,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/4vEIs1sh_XYsN0mPbwHHL_OfL42ZYTgTgQVcknfWAyE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NDUz/MzEtMTUwMTg5MDg5/MC02NjQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Petula Clark",
+      "title": "This Is My Song",
+      "release_title": "Petula Clark - Give It A Try",
+      "year": "1986",
+      "label": "Jango Music Corporation",
+      "country": "US",
+      "discogs_id": 3691836,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/RT5IOqLA0NnYE26uQH5AcRhRGk-sq1vd_YDBYVdCuMk/rs:fit/g:sm/q:90/h:600/w:386/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTE4/MzYtMTYyMTk0ODY4/Ny0zNzIzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Betty Wright",
+      "title": "Say It Again",
+      "release_title": "Betty Wright - Mother Wit",
+      "year": "1987",
+      "label": "Ms.B Records",
+      "country": "US",
+      "discogs_id": 12895061,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/G4MVFgWKtSsSRIexy6pCU5dbtgsnXkbfSCBz_Vp-YdQ/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODk1/MDYxLTE1NDQwMzAw/MTEtOTYzOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Petula Clark",
+      "title": "Kiss Me Goodbye",
+      "release_title": "Petula Clark - Give It A Try",
+      "year": "1986",
+      "label": "Jango Music Corporation",
+      "country": "US",
+      "discogs_id": 3691836,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/RT5IOqLA0NnYE26uQH5AcRhRGk-sq1vd_YDBYVdCuMk/rs:fit/g:sm/q:90/h:600/w:386/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTE4/MzYtMTYyMTk0ODY4/Ny0zNzIzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Supreme Jubilees",
+      "title": "Keep On Walking",
+      "release_title": "Supreme Jubilees* - Keep On Walking",
+      "year": "1983",
+      "label": "S & K Records",
+      "country": "US",
+      "discogs_id": 5294552,
+      "rating_avg": 4.25,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/CazKKv1S6kNnvNbRoxfsOyytoF2Yshfi6L_wuwx3unU/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyOTQ1/NTItMTYyNTYzOTAw/Ny0zNjc5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eddie Henderson",
+      "title": "Dark Shadow",
+      "release_title": "Eddie Henderson - Heritage",
+      "year": "2008",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 28273291,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/B6hKQN2GKttwSMBYOHluNEh00ClmU6cmH6XkWVisJYs/rs:fit/g:sm/q:90/h:500/w:499/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mjcz/MjkxLTE2OTQ4MTIw/MjAtNTA3Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dave Matthews",
+      "title": "The Return Of Zorro",
+      "release_title": "David Matthews* - Super Funky Sax",
+      "year": "1984",
+      "label": "GNP Crescendo",
+      "country": "US",
+      "discogs_id": 2534408,
+      "rating_avg": 4.13,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/aHuXx2dmzWl6MIgGt5k4423DT_i4XXgve5wP-A9uAf8/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MzQ0/MDgtMTYwMzIwODQw/MS03Nzc0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dave Matthews",
+      "title": "Super Groove",
+      "release_title": "David Matthews* - Super Funky Sax",
+      "year": "1984",
+      "label": "GNP Crescendo",
+      "country": "US",
+      "discogs_id": 2534408,
+      "rating_avg": 4.13,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/aHuXx2dmzWl6MIgGt5k4423DT_i4XXgve5wP-A9uAf8/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MzQ0/MDgtMTYwMzIwODQw/MS03Nzc0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Special EFX",
+      "title": "Foggy Streets Of London",
+      "release_title": "Special EFX - Special EFX",
+      "year": "1984",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 2560461,
+      "rating_avg": 4.0,
+      "rating_count": 31,
+      "cover_image": "https://i.discogs.com/bvzgIk4xZ5D3fnXwkUF3dGkLVCSlzRhVSF-RF0P-QO4/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjA0/NjEtMTQyODE1MjUw/Ny0yNjk4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bryan O'Donnell And The Tic Tac Toes",
+      "title": "More And More Polka",
+      "release_title": "Bryan O'Donnell And The Tic Tac Toes - A Tribute To Mom's & Dad's",
+      "year": "1975",
+      "label": "KL Recording",
+      "country": "US",
+      "discogs_id": 12865592,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/MMhGAxpftFsDpb5mnLG6UxL3ytTHh0A3p2iZQjQHNNY/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODY1/NTkyLTE1NDM0Mzk4/OTMtNjMwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gwen McCrae",
+      "title": "Been So Long",
+      "release_title": "Gwen McCrae - Lay It On Me - The Columbia Years",
+      "year": "2010",
+      "label": "Reel Music",
+      "country": "US",
+      "discogs_id": 6504571,
+      "rating_avg": 4.25,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/zHYMWKzDtV_imWqkViAtiXFwrBHn7MQiti-oVGo8SF8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MDQ1/NzEtMTQ3MTUwMTM1/MS0xMjUyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Special EFX",
+      "title": "Safari",
+      "release_title": "Special EFX - Special EFX",
+      "year": "1984",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 2560461,
+      "rating_avg": 4.0,
+      "rating_count": 31,
+      "cover_image": "https://i.discogs.com/bvzgIk4xZ5D3fnXwkUF3dGkLVCSlzRhVSF-RF0P-QO4/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjA0/NjEtMTQyODE1MjUw/Ny0yNjk4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gian Marco",
+      "title": "Cuantas Horas Mas",
+      "release_title": "Gian Marco - Personal",
+      "year": "1993",
+      "label": "SDI",
+      "country": "US",
+      "discogs_id": 21023257,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/_iDc3M7HvgdgXfxMOxzjA0iIUGh4vliM7BeILnXVp2s/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDIz/MjU3LTE2MzcyMDQ3/OTAtNzAwNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jean-Luc Ponty",
+      "title": "Orbital Encounters",
+      "release_title": "Jean-Luc Ponty - Open Mind",
+      "year": "1984",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 1758223,
+      "rating_avg": 4.02,
+      "rating_count": 111,
+      "cover_image": "https://i.discogs.com/Pe0JYeA2v72ih4_NcO9x2qEmW7sls_RSyIQLaq6dphU/rs:fit/g:sm/q:90/h:502/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTgy/MjMtMTI4Mjk1NTA0/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bryan O'Donnell And The Tic Tac Toes",
+      "title": "My Melody Of Love",
+      "release_title": "Bryan O'Donnell And The Tic Tac Toes - A Tribute To Mom's & Dad's",
+      "year": "1975",
+      "label": "KL Recording",
+      "country": "US",
+      "discogs_id": 12865592,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/MMhGAxpftFsDpb5mnLG6UxL3ytTHh0A3p2iZQjQHNNY/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODY1/NTkyLTE1NDM0Mzk4/OTMtNjMwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gian Marco",
+      "title": "Libres",
+      "release_title": "Gian Marco - Personal",
+      "year": "1993",
+      "label": "SDI",
+      "country": "US",
+      "discogs_id": 21023257,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/_iDc3M7HvgdgXfxMOxzjA0iIUGh4vliM7BeILnXVp2s/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMDIz/MjU3LTE2MzcyMDQ3/OTAtNzAwNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Supreme Jubilees",
+      "title": "He'll Show You Love",
+      "release_title": "Supreme Jubilees* - Keep On Walking",
+      "year": "1983",
+      "label": "S & K Records",
+      "country": "US",
+      "discogs_id": 5294552,
+      "rating_avg": 4.25,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/CazKKv1S6kNnvNbRoxfsOyytoF2Yshfi6L_wuwx3unU/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyOTQ1/NTItMTYyNTYzOTAw/Ny0zNjc5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Koinonia",
+      "title": "Making Room",
+      "release_title": "Koinonia - Frontline",
+      "year": "1986",
+      "label": "Sparrow",
+      "country": "US",
+      "discogs_id": 7945331,
+      "rating_avg": 4.0,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/4vEIs1sh_XYsN0mPbwHHL_OfL42ZYTgTgQVcknfWAyE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NDUz/MzEtMTUwMTg5MDg5/MC02NjQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gwen McCrae",
+      "title": "You Were Always On My Mind",
+      "release_title": "Gwen McCrae - Lay It On Me - The Columbia Years",
+      "year": "2010",
+      "label": "Reel Music",
+      "country": "US",
+      "discogs_id": 6504571,
+      "rating_avg": 4.25,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/zHYMWKzDtV_imWqkViAtiXFwrBHn7MQiti-oVGo8SF8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MDQ1/NzEtMTQ3MTUwMTM1/MS0xMjUyLmpwZWc.jpeg"
+    }
+  ]
+}
