@@ -1,0 +1,398 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-0",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1967,
+    "year_to": 2022,
+    "target": 10,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": false,
+    "coverage": {
+      "artists_asked": 35,
+      "artists_found": 31,
+      "fresh_lookups": 0,
+      "styles_considered": 99
+    }
+  },
+  "results": [
+    {
+      "artist": "Michel Petrucciani & Jim Hall & Wayne Shorter",
+      "title": "Careful",
+      "release_title": "Michel Petrucciani  Featuring Jim Hall, Wayne Shorter - Power Of Three – Live At Montreux",
+      "year": "1990",
+      "label": "Pioneer Artists",
+      "country": "US",
+      "discogs_id": 11300347,
+      "rating_avg": 4.75,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/LHkIz3tlwXmpbJ6AJpByDsdiRC9c9bP-PU8aI-s9fE0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzAw/MzQ3LTE1MTM3MjI5/NjktMzY5MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Morning Star",
+      "title": "Spooky Town",
+      "release_title": "The Morning Star (2) - Taurus",
+      "year": "1978",
+      "label": "Nicole Records",
+      "country": "US",
+      "discogs_id": 3937337,
+      "rating_avg": 4.71,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/vax0_psXU8wH8Ctv0pOYoFarBBfXiAr9u_PGmcwSNKk/rs:fit/g:sm/q:90/h:375/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5Mzcz/MzctMTM0OTgyMTc2/My00NjczLmpwZWc.jpeg"
+    },
+    {
+      "artist": "David \"Fathead\" Newman",
+      "title": "I Didn't Know What Time It Was",
+      "release_title": "David Newman* - Captain Buckles",
+      "year": "1971",
+      "label": "Cotillion",
+      "country": "US",
+      "discogs_id": 1685672,
+      "rating_avg": 3.96,
+      "rating_count": 23,
+      "cover_image": "https://i.discogs.com/KpisyJlx0ZTv9TfXJNBgeskyrcLSAdysu3kAMhF7tjs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODU2/NzItMTMyNDM3NzE2/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Charlie Wood",
+      "title": "The Melancholia",
+      "release_title": "Charlie Wood - Somethin' Else",
+      "year": "2004",
+      "label": "Daddy-O Records",
+      "country": "US",
+      "discogs_id": 11286746,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/BIbLu5d8MwGdzvoXdhg6fP6YGngcBZP-e76feIxvCxM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjg2/NzQ2LTE1MTM0NTUy/MDEtMzkwOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Freddie Hubbard",
+      "title": "Spacetrack",
+      "release_title": "Freddie Hubbard - The Black Angel",
+      "year": "1970",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 5929619,
+      "rating_avg": 4.5,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/sU73AnR61Kp-EtoWSy4eYngqjMw3aXTTTlOE0haQSTA/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Mjk2/MTktMTYwMjE2ODA0/MC05MDU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Freddie Hubbard",
+      "title": "Eclipse",
+      "release_title": "Freddie Hubbard - The Black Angel",
+      "year": "1970",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 5929619,
+      "rating_avg": 4.5,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/sU73AnR61Kp-EtoWSy4eYngqjMw3aXTTTlOE0haQSTA/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Mjk2/MTktMTYwMjE2ODA0/MC05MDU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "David \"Fathead\" Newman",
+      "title": "Negus",
+      "release_title": "David Newman* - Captain Buckles",
+      "year": "1971",
+      "label": "Cotillion",
+      "country": "US",
+      "discogs_id": 1685672,
+      "rating_avg": 3.96,
+      "rating_count": 23,
+      "cover_image": "https://i.discogs.com/KpisyJlx0ZTv9TfXJNBgeskyrcLSAdysu3kAMhF7tjs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODU2/NzItMTMyNDM3NzE2/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hans Glawischnig",
+      "title": "Line Drive",
+      "release_title": "Hans Glawischnig - Panorama",
+      "year": "2008",
+      "label": "Sunnyside",
+      "country": "US",
+      "discogs_id": 3485966,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/sYVECH1l8OJtWsQvDgdklZD6fvVNdz3qecqmTDuujTw/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODU5/NjYtMTM5OTIzNTg2/MC0yMjc0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Chick Corea & Herbie Hancock",
+      "title": "Homecoming",
+      "release_title": "Corea* / Hancock* - An Evening With Chick Corea And Herbie Hancock",
+      "year": "1979",
+      "label": "Polydor",
+      "country": "US",
+      "discogs_id": 10015757,
+      "rating_avg": 4.25,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/doYvaQk75nu0Dbrqj9pCAdLtgTOm14UZ154-AnXq2zo/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDE1/NzU3LTE0OTA2NTEw/NjEtNzE3Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Boston Horns",
+      "title": "kdoggd7",
+      "release_title": "Boston Horns - East Coast Funk",
+      "year": "2003",
+      "label": "Not On Label (Boston Horns Self-released)",
+      "country": "US",
+      "discogs_id": 5929289,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/qXYzDTBWTnv5g-S8DpXE-kec_UE6tJy0tclR65s_oco/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Mjky/ODktMTQ5MDcxMzcx/NS01ODY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dave Brubeck",
+      "title": "Here Comes McBride",
+      "release_title": "Dave Brubeck - Young Lions & Old Tigers",
+      "year": "1995",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 12774419,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/thuSwEwpSET5ammz7nAIhPhevOjwNx9w8f6mp6Zyzg0/rs:fit/g:sm/q:90/h:462/w:285/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzc0/NDE5LTE1NDE2OTQ0/OTctOTkzMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dave Brubeck",
+      "title": "Joshua Redman",
+      "release_title": "Dave Brubeck - Young Lions & Old Tigers",
+      "year": "1995",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 12774419,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/thuSwEwpSET5ammz7nAIhPhevOjwNx9w8f6mp6Zyzg0/rs:fit/g:sm/q:90/h:462/w:285/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzc0/NDE5LTE1NDE2OTQ0/OTctOTkzMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Boston Horns",
+      "title": "Ain't Nothin' 2it",
+      "release_title": "Boston Horns - East Coast Funk",
+      "year": "2003",
+      "label": "Not On Label (Boston Horns Self-released)",
+      "country": "US",
+      "discogs_id": 5929289,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/qXYzDTBWTnv5g-S8DpXE-kec_UE6tJy0tclR65s_oco/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Mjky/ODktMTQ5MDcxMzcx/NS01ODY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Hans Glawischnig",
+      "title": "Panorama",
+      "release_title": "Hans Glawischnig - Panorama",
+      "year": "2008",
+      "label": "Sunnyside",
+      "country": "US",
+      "discogs_id": 3485966,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/sYVECH1l8OJtWsQvDgdklZD6fvVNdz3qecqmTDuujTw/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODU5/NjYtMTM5OTIzNTg2/MC0yMjc0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Michael Mantler",
+      "title": "PART 2",
+      "release_title": "Michael Mantler - Alien",
+      "year": "1985",
+      "label": "WATT Works, Inc.",
+      "country": "US",
+      "discogs_id": 28759753,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/e9d2c3b5c0f53a3ae53495cb9d3b2cb8df90ff94/images/spacer.gif"
+    },
+    {
+      "artist": "Blue Mitchell",
+      "title": "Valerie",
+      "release_title": "Blue Mitchell - Blue's Blues",
+      "year": "1991",
+      "label": "Jazz Heritage",
+      "country": "US",
+      "discogs_id": 13027213,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/gnYDAscjMgFrIcwH93jDBhunuJ53s4DpuZV-Y9sIzAo/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDI3/MjEzLTE1NDY3MjIw/NDYtMzE4OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "David \"Fathead\" Newman",
+      "title": "Something",
+      "release_title": "David Newman* - Captain Buckles",
+      "year": "1971",
+      "label": "Cotillion",
+      "country": "US",
+      "discogs_id": 1685672,
+      "rating_avg": 3.96,
+      "rating_count": 23,
+      "cover_image": "https://i.discogs.com/KpisyJlx0ZTv9TfXJNBgeskyrcLSAdysu3kAMhF7tjs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2ODU2/NzItMTMyNDM3NzE2/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "The David Bond Group",
+      "title": "Goose Abuse Blues",
+      "release_title": "The David Bond Group - L'Essence",
+      "year": "1990",
+      "label": "Vineyard Record Company",
+      "country": "US",
+      "discogs_id": 5499663,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/d-e9equxZibJ4fPoDe_Ra9F7JjhwlX9coUGpa0On4Bg/rs:fit/g:sm/q:90/h:451/w:451/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0OTk2/NjMtMTM5NDk3MTgw/MC03NjU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Freddie Hubbard",
+      "title": "The Black Angel",
+      "release_title": "Freddie Hubbard - The Black Angel",
+      "year": "1970",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 5929619,
+      "rating_avg": 4.5,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/sU73AnR61Kp-EtoWSy4eYngqjMw3aXTTTlOE0haQSTA/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Mjk2/MTktMTYwMjE2ODA0/MC05MDU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The David Bond Group",
+      "title": "Sunflowers",
+      "release_title": "The David Bond Group - L'Essence",
+      "year": "1990",
+      "label": "Vineyard Record Company",
+      "country": "US",
+      "discogs_id": 5499663,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/d-e9equxZibJ4fPoDe_Ra9F7JjhwlX9coUGpa0On4Bg/rs:fit/g:sm/q:90/h:451/w:451/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0OTk2/NjMtMTM5NDk3MTgw/MC03NjU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Charlie Wood",
+      "title": "Somethin' Else",
+      "release_title": "Charlie Wood - Somethin' Else",
+      "year": "2004",
+      "label": "Daddy-O Records",
+      "country": "US",
+      "discogs_id": 11286746,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/BIbLu5d8MwGdzvoXdhg6fP6YGngcBZP-e76feIxvCxM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjg2/NzQ2LTE1MTM0NTUy/MDEtMzkwOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Chick Corea & Herbie Hancock",
+      "title": "The Hook",
+      "release_title": "Corea* / Hancock* - An Evening With Chick Corea And Herbie Hancock",
+      "year": "1979",
+      "label": "Polydor",
+      "country": "US",
+      "discogs_id": 10015757,
+      "rating_avg": 4.25,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/doYvaQk75nu0Dbrqj9pCAdLtgTOm14UZ154-AnXq2zo/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDE1/NzU3LTE0OTA2NTEw/NjEtNzE3Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Freddie Hubbard",
+      "title": "Coral Keys",
+      "release_title": "Freddie Hubbard - The Black Angel",
+      "year": "1970",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 5929619,
+      "rating_avg": 4.5,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/sU73AnR61Kp-EtoWSy4eYngqjMw3aXTTTlOE0haQSTA/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5Mjk2/MTktMTYwMjE2ODA0/MC05MDU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "University Of Kentucky Jazz Ensemble",
+      "title": "My Friend Willie",
+      "release_title": "University Of Kentucky Jazz Ensemble - Live In The Studio",
+      "year": "1979",
+      "label": "Track 16 Studios",
+      "country": "US",
+      "discogs_id": 15481062,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/akGunZdjNfAHtou2oNGObn2x7R1eZQOAdpKW2KvunmU/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDgx/MDYyLTE1OTIyNTAx/MTItMjEwOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dave Brubeck",
+      "title": "Michael Brecker Waltz",
+      "release_title": "Dave Brubeck - Young Lions & Old Tigers",
+      "year": "1995",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 12774419,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/thuSwEwpSET5ammz7nAIhPhevOjwNx9w8f6mp6Zyzg0/rs:fit/g:sm/q:90/h:462/w:285/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzc0/NDE5LTE1NDE2OTQ0/OTctOTkzMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hans Glawischnig",
+      "title": "Oceanography",
+      "release_title": "Hans Glawischnig - Panorama",
+      "year": "2008",
+      "label": "Sunnyside",
+      "country": "US",
+      "discogs_id": 3485966,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/sYVECH1l8OJtWsQvDgdklZD6fvVNdz3qecqmTDuujTw/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0ODU5/NjYtMTM5OTIzNTg2/MC0yMjc0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Michael Mantler",
+      "title": "PART 3",
+      "release_title": "Michael Mantler - Alien",
+      "year": "1985",
+      "label": "WATT Works, Inc.",
+      "country": "US",
+      "discogs_id": 28759753,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/e9d2c3b5c0f53a3ae53495cb9d3b2cb8df90ff94/images/spacer.gif"
+    },
+    {
+      "artist": "Charlie Wood",
+      "title": "No Condition",
+      "release_title": "Charlie Wood - Somethin' Else",
+      "year": "2004",
+      "label": "Daddy-O Records",
+      "country": "US",
+      "discogs_id": 11286746,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/BIbLu5d8MwGdzvoXdhg6fP6YGngcBZP-e76feIxvCxM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjg2/NzQ2LTE1MTM0NTUy/MDEtMzkwOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Steve Gadd Band",
+      "title": "Rick And Steve Interview",
+      "release_title": "Steve Gadd Band - Way Back Home - Live From Rochester, NY",
+      "year": "2016",
+      "label": "BFM Jazz",
+      "country": "US",
+      "discogs_id": 9252044,
+      "rating_avg": 4.6,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/4yZvlJN_xeIurD43aQ4c5JASVPF--7np4eGEXax9yPM/rs:fit/g:sm/q:90/h:556/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNTIw/NDQtMTQ3NzQwMDMw/MS03Nzk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Miles Davis",
+      "title": "Yesternow",
+      "release_title": "Miles Davis - Jack Johnson (Original Soundtrack Recording)",
+      "year": "1971",
+      "label": "Columbia Masterworks",
+      "country": "US",
+      "discogs_id": 16096990,
+      "rating_avg": 4.08,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/mRdubYPHXekicNU3zhuyn8Bb4i65R1zo5bTSsHDOi5U/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDk2/OTkwLTE2MDM3NTc3/NjgtNzg2Ni5qcGVn.jpeg"
+    }
+  ]
+}
