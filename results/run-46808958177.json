@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Miles Davis",
+      "title": "Jean-Pierre (1986)",
+      "release_title": "Miles Davis - Live At Montreux Highlights 1973-1991",
+      "year": "2011",
+      "label": "Eagle Eye Media",
+      "country": "US",
+      "discogs_id": 12089670,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/4RxhmeWYfDkw-Pl5rHU2VfyUemUbDvnDd_lAAGtssnA/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDg5/NjcwLTE1MjgwNzUy/MDctMTUzMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Larry Coryell",
+      "title": "Cisco At The Disco",
+      "release_title": "Larry Coryell - Return",
+      "year": "1979",
+      "label": "Vanguard Freestyle",
+      "country": "US",
+      "discogs_id": 8487208,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/XZcj51RJvDf2CYWxZNyro5FYsdO5aK-yuTLmPY4jBjA/rs:fit/g:sm/q:90/h:400/w:396/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0ODcy/MDgtMTQ2MjU3NDEw/MS04Nzg1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Miles Davis",
+      "title": "Code MD (1985)",
+      "release_title": "Miles Davis - Live At Montreux Highlights 1973-1991",
+      "year": "2011",
+      "label": "Eagle Eye Media",
+      "country": "US",
+      "discogs_id": 12089670,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/4RxhmeWYfDkw-Pl5rHU2VfyUemUbDvnDd_lAAGtssnA/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDg5/NjcwLTE1MjgwNzUy/MDctMTUzMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Miles Davis",
+      "title": "The Pan Piper (1991)",
+      "release_title": "Miles Davis - Live At Montreux Highlights 1973-1991",
+      "year": "2011",
+      "label": "Eagle Eye Media",
+      "country": "US",
+      "discogs_id": 12089670,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/4RxhmeWYfDkw-Pl5rHU2VfyUemUbDvnDd_lAAGtssnA/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDg5/NjcwLTE1MjgwNzUy/MDctMTUzMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Allan Holdsworth",
+      "title": "Velvet Darkness",
+      "release_title": "Allan Holdsworth - Velvet Darkness",
+      "year": "1976",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 919373,
+      "rating_avg": 4.0,
+      "rating_count": 77,
+      "cover_image": "https://i.discogs.com/OuuwNHk1WroITowhaOIyqAQyN2tUf1XzpUS0-69UlCM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxOTM3/My0xNjAwODk3MTk2/LTcxODkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Typical Sisters",
+      "title": "The Poacher",
+      "release_title": "Typical Sisters - Typical Sisters",
+      "year": "2015",
+      "label": "ears&eyes Records",
+      "country": "US",
+      "discogs_id": 37411299,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/0WYbfgdwlG7OMfNhOMJ2slfugTlPqn3UnW9cZW5tG0A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDEx/Mjk5LTE3Nzk0NTE5/NzEtOTU3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Houston Person",
+      "title": "As Time Goes By",
+      "release_title": "Houston Person - Why Not!",
+      "year": "1991",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 36619630,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/J7f4zXBoc5zbpPW2OTCAs4l9dh6lojNRdS0tPBMqIaQ/rs:fit/g:sm/q:90/h:600/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjE5/NjMwLTE3NzI3NDUw/MDItMzM5NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Chick Corea Elektric Band",
+      "title": "View From The Outside",
+      "release_title": "Chick Corea Elektric Band* - Light Years",
+      "year": "1987",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 13215889,
+      "rating_avg": 3.83,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/DIE_n2hsZWQEA1GA7qbOydpVHuwPxBFq9jlXDPhWP2k/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjE1/ODg5LTE1NTAwOTcz/NjUtNjIyMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Philip Cohran & The Artistic Heritage Ensemble",
+      "title": "Malcolm X",
+      "release_title": "Philip Cohran And The Artistic Heritage Ensemble* - The Malcolm X Memorial (A Tribute In Music)",
+      "year": "2014",
+      "label": "Katalyst Entertainment",
+      "country": "US",
+      "discogs_id": 2211649,
+      "rating_avg": 4.41,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/u6eqZ7VklMsSkwRnNa2_T8R-TYBaz_A0jXFAB2ULm20/rs:fit/g:sm/q:90/h:346/w:355/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMTE2/NDktMTI3MDA5NTQy/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Steve Grossman",
+      "title": "Katonah",
+      "release_title": "Steve Grossman - Perspective",
+      "year": "2009",
+      "label": "Wounded Bird Records",
+      "country": "US",
+      "discogs_id": 4191194,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/o_ZTtub2uBsnW-49NPVweoZ7ItBW8gr8hJTkfEXXh9Y/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxOTEx/OTQtMTQ1NzU3MDA3/Ni0yOTE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Typical Sisters",
+      "title": "Village Idiot",
+      "release_title": "Typical Sisters - Typical Sisters",
+      "year": "2015",
+      "label": "ears&eyes Records",
+      "country": "US",
+      "discogs_id": 37411299,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/0WYbfgdwlG7OMfNhOMJ2slfugTlPqn3UnW9cZW5tG0A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDEx/Mjk5LTE3Nzk0NTE5/NzEtOTU3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Só Danço Samba",
+      "release_title": "Tom Jobim* - A Arte De Tom Jobim",
+      "year": "1988",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 18567052,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/eJDM2fM-sK0LQiZgfsj-D1-sBjGR6g3Vv6LWx2_1PyM/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTY3/MDUyLTE2MjAyMTcx/MDEtMjQ4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Larry Coryell",
+      "title": "Three Mile Island",
+      "release_title": "Larry Coryell - Return",
+      "year": "1979",
+      "label": "Vanguard Freestyle",
+      "country": "US",
+      "discogs_id": 8487208,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/XZcj51RJvDf2CYWxZNyro5FYsdO5aK-yuTLmPY4jBjA/rs:fit/g:sm/q:90/h:400/w:396/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0ODcy/MDgtMTQ2MjU3NDEw/MS04Nzg1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Houston Person",
+      "title": "Blue Gardenia",
+      "release_title": "Houston Person - Why Not!",
+      "year": "1991",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 36619630,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/J7f4zXBoc5zbpPW2OTCAs4l9dh6lojNRdS0tPBMqIaQ/rs:fit/g:sm/q:90/h:600/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjE5/NjMwLTE3NzI3NDUw/MDItMzM5NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Chick Corea Elektric Band",
+      "title": "Prism",
+      "release_title": "Chick Corea Elektric Band* - Light Years",
+      "year": "1987",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 13215889,
+      "rating_avg": 3.83,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/DIE_n2hsZWQEA1GA7qbOydpVHuwPxBFq9jlXDPhWP2k/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjE1/ODg5LTE1NTAwOTcz/NjUtNjIyMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Miles Davis",
+      "title": "Heavy Metal Prelude (1988)",
+      "release_title": "Miles Davis - Live At Montreux Highlights 1973-1991",
+      "year": "2011",
+      "label": "Eagle Eye Media",
+      "country": "US",
+      "discogs_id": 12089670,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/4RxhmeWYfDkw-Pl5rHU2VfyUemUbDvnDd_lAAGtssnA/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDg5/NjcwLTE1MjgwNzUy/MDctMTUzMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Herbie Mann & Cissy Houston",
+      "title": "The Sound Of Windwood",
+      "release_title": "Herbie Mann Featuring Cissy Houston - Surprises",
+      "year": "1976",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 12549073,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/c8Pmrk3wT4DedNZh5WI0i14isD0tBpBz26-WiYL44Kk/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTQ5/MDczLTE1Mzc2Nzcz/MTUtOTA5MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Allan Holdsworth",
+      "title": "Good Clean Filth",
+      "release_title": "Allan Holdsworth - Velvet Darkness",
+      "year": "1976",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 919373,
+      "rating_avg": 4.0,
+      "rating_count": 77,
+      "cover_image": "https://i.discogs.com/OuuwNHk1WroITowhaOIyqAQyN2tUf1XzpUS0-69UlCM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxOTM3/My0xNjAwODk3MTk2/LTcxODkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Sérgio Mendes",
+      "title": "Mas Que Nada (7\" Vocal: The Justin Strauss Remix)",
+      "release_title": "Sergio Mendes* - Mas Que Nada",
+      "year": "1989",
+      "label": "A&M Records",
+      "country": "US",
+      "discogs_id": 537623,
+      "rating_avg": 4.28,
+      "rating_count": 29,
+      "cover_image": "https://i.discogs.com/kjMdSEZ5wO2R6rs4jR17n0Z5588-dZfhH_dzEza1R9g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNzYy/My0xNjQ2NzU1MDQ1/LTU5MDAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Aguas De Março",
+      "release_title": "Tom Jobim* - A Arte De Tom Jobim",
+      "year": "1988",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 18567052,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/eJDM2fM-sK0LQiZgfsj-D1-sBjGR6g3Vv6LWx2_1PyM/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTY3/MDUyLTE2MjAyMTcx/MDEtMjQ4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Philip Cohran & The Artistic Heritage Ensemble",
+      "title": "Malcolm Little",
+      "release_title": "Philip Cohran And The Artistic Heritage Ensemble* - The Malcolm X Memorial (A Tribute In Music)",
+      "year": "2014",
+      "label": "Katalyst Entertainment",
+      "country": "US",
+      "discogs_id": 2211649,
+      "rating_avg": 4.41,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/u6eqZ7VklMsSkwRnNa2_T8R-TYBaz_A0jXFAB2ULm20/rs:fit/g:sm/q:90/h:346/w:355/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMTE2/NDktMTI3MDA5NTQy/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Cannonball Adderley Quintet",
+      "title": "The Scene",
+      "release_title": "The Cannonball Adderley Quintet - Country Preacher \"Live\" At Operation Breadbasket",
+      "year": "1994",
+      "label": "Capitol Jazz",
+      "country": "US",
+      "discogs_id": 33433349,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/qboXZ2Ewy4iiwtiToda0w65nM92HlhIumi5RF56JMok/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDMz/MzQ5LTE3NDIyMDQ2/MjgtODYwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Herbie Mann & Cissy Houston",
+      "title": "Cajun Moon",
+      "release_title": "Herbie Mann Featuring Cissy Houston - Surprises",
+      "year": "1976",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 12549073,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/c8Pmrk3wT4DedNZh5WI0i14isD0tBpBz26-WiYL44Kk/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTQ5/MDczLTE1Mzc2Nzcz/MTUtOTA5MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Larry Coryell",
+      "title": "Rue Grégoire Du Tour",
+      "release_title": "Larry Coryell - Return",
+      "year": "1979",
+      "label": "Vanguard Freestyle",
+      "country": "US",
+      "discogs_id": 8487208,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/XZcj51RJvDf2CYWxZNyro5FYsdO5aK-yuTLmPY4jBjA/rs:fit/g:sm/q:90/h:400/w:396/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0ODcy/MDgtMTQ2MjU3NDEw/MS04Nzg1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sérgio Mendes",
+      "title": "Mas Que Nada (12\" Vocal: The Justin Strauss Remix)",
+      "release_title": "Sergio Mendes* - Mas Que Nada",
+      "year": "1989",
+      "label": "A&M Records",
+      "country": "US",
+      "discogs_id": 537623,
+      "rating_avg": 4.28,
+      "rating_count": 29,
+      "cover_image": "https://i.discogs.com/kjMdSEZ5wO2R6rs4jR17n0Z5588-dZfhH_dzEza1R9g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNzYy/My0xNjQ2NzU1MDQ1/LTU5MDAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Pink Martini",
+      "title": "Blue Moon",
+      "release_title": "Pink Martini - Je Dis Oui!",
+      "year": "2016",
+      "label": "Heinz Records",
+      "country": "US",
+      "discogs_id": 19771480,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/gTMIuSVxoL9aK_SnEdF3X37_fbcut7QoWDM-22esM-4/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Nzcx/NDgwLTE2MjgzMDM5/MzktNzM2MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Philip Cohran & The Artistic Heritage Ensemble",
+      "title": "Detroit Red",
+      "release_title": "Philip Cohran And The Artistic Heritage Ensemble* - The Malcolm X Memorial (A Tribute In Music)",
+      "year": "2014",
+      "label": "Katalyst Entertainment",
+      "country": "US",
+      "discogs_id": 2211649,
+      "rating_avg": 4.41,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/u6eqZ7VklMsSkwRnNa2_T8R-TYBaz_A0jXFAB2ULm20/rs:fit/g:sm/q:90/h:346/w:355/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMTE2/NDktMTI3MDA5NTQy/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pink Martini",
+      "title": "Al Bint Al Shalabiya",
+      "release_title": "Pink Martini - Je Dis Oui!",
+      "year": "2016",
+      "label": "Heinz Records",
+      "country": "US",
+      "discogs_id": 19771480,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/gTMIuSVxoL9aK_SnEdF3X37_fbcut7QoWDM-22esM-4/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Nzcx/NDgwLTE2MjgzMDM5/MzktNzM2MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Os Cariocas",
+      "title": "Tem Dó",
+      "release_title": "Os Cariocas - Pure Bossa Nova - A View On The Music Of Os Cariocas",
+      "year": "2008",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 14469132,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/uT41GabvmP3Expuag5TDD1Llw4mSHmk5fY74pzkBRIk/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDY5/MTMyLTE1NzUxNTkz/NTMtNjU0Ni5wbmc.jpeg"
+    },
+    {
+      "artist": "Allan Holdsworth",
+      "title": "Gattox",
+      "release_title": "Allan Holdsworth - Velvet Darkness",
+      "year": "1976",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 919373,
+      "rating_avg": 4.0,
+      "rating_count": 77,
+      "cover_image": "https://i.discogs.com/OuuwNHk1WroITowhaOIyqAQyN2tUf1XzpUS0-69UlCM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxOTM3/My0xNjAwODk3MTk2/LTcxODkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Herbie Mann & Cissy Houston",
+      "title": "Draw Your Breaks",
+      "release_title": "Herbie Mann Featuring Cissy Houston - Surprises",
+      "year": "1976",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 12549073,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/c8Pmrk3wT4DedNZh5WI0i14isD0tBpBz26-WiYL44Kk/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTQ5/MDczLTE1Mzc2Nzcz/MTUtOTA5MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Houston Person",
+      "title": "Why Not",
+      "release_title": "Houston Person - Why Not!",
+      "year": "1991",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 36619630,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/J7f4zXBoc5zbpPW2OTCAs4l9dh6lojNRdS0tPBMqIaQ/rs:fit/g:sm/q:90/h:600/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjE5/NjMwLTE3NzI3NDUw/MDItMzM5NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Houston Person",
+      "title": "Where Is Love",
+      "release_title": "Houston Person - Why Not!",
+      "year": "1991",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 36619630,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/J7f4zXBoc5zbpPW2OTCAs4l9dh6lojNRdS0tPBMqIaQ/rs:fit/g:sm/q:90/h:600/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjE5/NjMwLTE3NzI3NDUw/MDItMzM5NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Typical Sisters",
+      "title": "After Thought",
+      "release_title": "Typical Sisters - Typical Sisters",
+      "year": "2015",
+      "label": "ears&eyes Records",
+      "country": "US",
+      "discogs_id": 37411299,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/0WYbfgdwlG7OMfNhOMJ2slfugTlPqn3UnW9cZW5tG0A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDEx/Mjk5LTE3Nzk0NTE5/NzEtOTU3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Chick Corea Elektric Band",
+      "title": "Kaleidoscope",
+      "release_title": "Chick Corea Elektric Band* - Light Years",
+      "year": "1987",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 13215889,
+      "rating_avg": 3.83,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/DIE_n2hsZWQEA1GA7qbOydpVHuwPxBFq9jlXDPhWP2k/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjE1/ODg5LTE1NTAwOTcz/NjUtNjIyMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sérgio Mendes",
+      "title": "Desafinado",
+      "release_title": "Sergio Mendes* - The Beat Of Brazil",
+      "year": "1976",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 10382953,
+      "rating_avg": 3.91,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/OY4gBRnsR_JGLksA-VwhzawWnnG2RTlf-ijeoPPqd8s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzgy/OTUzLTE0OTYzNzcy/NjYtOTA2OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sérgio Mendes",
+      "title": "Mas Que Nada (12\" Just Right Mix - Dub)",
+      "release_title": "Sergio Mendes* - Mas Que Nada",
+      "year": "1989",
+      "label": "A&M Records",
+      "country": "US",
+      "discogs_id": 537623,
+      "rating_avg": 4.28,
+      "rating_count": 29,
+      "cover_image": "https://i.discogs.com/kjMdSEZ5wO2R6rs4jR17n0Z5588-dZfhH_dzEza1R9g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNzYy/My0xNjQ2NzU1MDQ1/LTU5MDAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Steve Grossman",
+      "title": "Olha Graciela",
+      "release_title": "Steve Grossman - Perspective",
+      "year": "2009",
+      "label": "Wounded Bird Records",
+      "country": "US",
+      "discogs_id": 4191194,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/o_ZTtub2uBsnW-49NPVweoZ7ItBW8gr8hJTkfEXXh9Y/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxOTEx/OTQtMTQ1NzU3MDA3/Ni0yOTE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pink Martini",
+      "title": "Fini La Musique",
+      "release_title": "Pink Martini - Je Dis Oui!",
+      "year": "2016",
+      "label": "Heinz Records",
+      "country": "US",
+      "discogs_id": 19771480,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/gTMIuSVxoL9aK_SnEdF3X37_fbcut7QoWDM-22esM-4/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Nzcx/NDgwLTE2MjgzMDM5/MzktNzM2MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Philip Cohran & The Artistic Heritage Ensemble",
+      "title": "El Hajj Malik El Shabazz",
+      "release_title": "Philip Cohran And The Artistic Heritage Ensemble* - The Malcolm X Memorial (A Tribute In Music)",
+      "year": "2014",
+      "label": "Katalyst Entertainment",
+      "country": "US",
+      "discogs_id": 2211649,
+      "rating_avg": 4.41,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/u6eqZ7VklMsSkwRnNa2_T8R-TYBaz_A0jXFAB2ULm20/rs:fit/g:sm/q:90/h:346/w:355/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMTE2/NDktMTI3MDA5NTQy/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sérgio Mendes",
+      "title": "Mas Que Nada (Percapella)",
+      "release_title": "Sergio Mendes* - Mas Que Nada",
+      "year": "1989",
+      "label": "A&M Records",
+      "country": "US",
+      "discogs_id": 537623,
+      "rating_avg": 4.28,
+      "rating_count": 29,
+      "cover_image": "https://i.discogs.com/kjMdSEZ5wO2R6rs4jR17n0Z5588-dZfhH_dzEza1R9g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNzYy/My0xNjQ2NzU1MDQ1/LTU5MDAuanBlZw.jpeg"
+    },
+    {
+      "artist": "Sérgio Mendes",
+      "title": "Amor Em Paz (Love In Peace)",
+      "release_title": "Sergio Mendes* - The Beat Of Brazil",
+      "year": "1976",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 10382953,
+      "rating_avg": 3.91,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/OY4gBRnsR_JGLksA-VwhzawWnnG2RTlf-ijeoPPqd8s/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMzgy/OTUzLTE0OTYzNzcy/NjYtOTA2OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Cannonball Adderley Quintet",
+      "title": "Walk Tall",
+      "release_title": "The Cannonball Adderley Quintet - Country Preacher \"Live\" At Operation Breadbasket",
+      "year": "1994",
+      "label": "Capitol Jazz",
+      "country": "US",
+      "discogs_id": 33433349,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/qboXZ2Ewy4iiwtiToda0w65nM92HlhIumi5RF56JMok/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDMz/MzQ5LTE3NDIyMDQ2/MjgtODYwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Cannonball Adderley Quintet",
+      "title": "Country Preacher",
+      "release_title": "The Cannonball Adderley Quintet - Country Preacher \"Live\" At Operation Breadbasket",
+      "year": "1994",
+      "label": "Capitol Jazz",
+      "country": "US",
+      "discogs_id": 33433349,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/qboXZ2Ewy4iiwtiToda0w65nM92HlhIumi5RF56JMok/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNDMz/MzQ5LTE3NDIyMDQ2/MjgtODYwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Larry Coryell",
+      "title": "Return",
+      "release_title": "Larry Coryell - Return",
+      "year": "1979",
+      "label": "Vanguard Freestyle",
+      "country": "US",
+      "discogs_id": 8487208,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/XZcj51RJvDf2CYWxZNyro5FYsdO5aK-yuTLmPY4jBjA/rs:fit/g:sm/q:90/h:400/w:396/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0ODcy/MDgtMTQ2MjU3NDEw/MS04Nzg1LmpwZWc.jpeg"
+    }
+  ]
+}
