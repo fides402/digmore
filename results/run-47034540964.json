@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Ramsey Lewis",
+      "title": "Pavane",
+      "release_title": "Ramsey Lewis - Appassionata",
+      "year": "1999",
+      "label": "Narada Jazz",
+      "country": "US",
+      "discogs_id": 13159118,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/faVyDL6eQtXgRwwhreDzoDeGvJcIdzvEUSTVvg1Arxg/rs:fit/g:sm/q:90/h:250/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTU5/MTE4LTE1NDkwODE5/ODctNzM5Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Koinonia",
+      "title": "Frontline",
+      "release_title": "Koinonia - Frontline",
+      "year": "1986",
+      "label": "Sparrow",
+      "country": "US",
+      "discogs_id": 7945331,
+      "rating_avg": 4.0,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/4vEIs1sh_XYsN0mPbwHHL_OfL42ZYTgTgQVcknfWAyE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NDUz/MzEtMTUwMTg5MDg5/MC02NjQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Chant",
+      "release_title": "Donald Byrd - A New Perspective",
+      "year": "1985",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3515486,
+      "rating_avg": 4.8,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/gwYNfLedvD4axohh4BlUj7c3sKLqhuwOepep4jARfiM/rs:fit/g:sm/q:90/h:586/w:371/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTU0/ODYtMTM2NDM3NzQ1/OC03MTA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dick Bauerle Group",
+      "title": "Marcia",
+      "release_title": "The Dick Bauerle Group* - ...Measure For Measure",
+      "year": "1989",
+      "label": "Atlantic Jazz",
+      "country": "US",
+      "discogs_id": 1534110,
+      "rating_avg": 4.13,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/XjZ8O_RiLJ1f8WTs-yo9vN1i8iWNP3SRlPVUL545URY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzQx/MTAtMTYxNTY3Mzc0/Ny04ODU0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Béla Fleck & The Flecktones",
+      "title": "The Sinister Minister",
+      "release_title": "Bela Fleck & The Flecktone* - Flight Of The Cosmic Hippo",
+      "year": "1991",
+      "label": "Warner Reprise Video",
+      "country": "US",
+      "discogs_id": 10560028,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/_pohkWEN3KLblZuXV7x4rFbdkFpFjuiZdhOeKrBqC6s/rs:fit/g:sm/q:90/h:600/w:332/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTYw/MDI4LTE1MDAxNDQ0/ODMtNDUyOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "The Black Disciple",
+      "release_title": "Donald Byrd - A New Perspective",
+      "year": "1985",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3515486,
+      "rating_avg": 4.8,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/gwYNfLedvD4axohh4BlUj7c3sKLqhuwOepep4jARfiM/rs:fit/g:sm/q:90/h:586/w:371/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTU0/ODYtMTM2NDM3NzQ1/OC03MTA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Koinonia",
+      "title": "Around The Corner (Runt Hornet)",
+      "release_title": "Koinonia - Frontline",
+      "year": "1986",
+      "label": "Sparrow",
+      "country": "US",
+      "discogs_id": 7945331,
+      "rating_avg": 4.0,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/4vEIs1sh_XYsN0mPbwHHL_OfL42ZYTgTgQVcknfWAyE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NDUz/MzEtMTUwMTg5MDg5/MC02NjQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lee Ritenour & Larry Carlton",
+      "title": "Lots About Nothin'",
+      "release_title": "Lee Ritenour & Larry Carlton - Larry & Lee",
+      "year": "1996",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 13937227,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/pu7JDZSsRD_tz4GWr-dvE9FHf6NKvFc0PjPhW0ft1qw/rs:fit/g:sm/q:90/h:297/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTM3/MjI3LTE1NjQ0NDY5/MTktNTc0Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ramsey Lewis",
+      "title": "For The Love Of Art",
+      "release_title": "Ramsey Lewis - Appassionata",
+      "year": "1999",
+      "label": "Narada Jazz",
+      "country": "US",
+      "discogs_id": 13159118,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/faVyDL6eQtXgRwwhreDzoDeGvJcIdzvEUSTVvg1Arxg/rs:fit/g:sm/q:90/h:250/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTU5/MTE4LTE1NDkwODE5/ODctNzM5Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gene Harris & The Three Sounds",
+      "title": "Funky Pullett",
+      "release_title": "Gene Harris And The Three Sounds - Live At The 'It Club'",
+      "year": "1996",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 1955176,
+      "rating_avg": 4.17,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/ZUp4ujOUDJgC_502grC5WA1jQZtJ9Yb3f1jO6CAq6Mc/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTUx/NzYtMTI1NDgyMTA2/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Beast Of Burden",
+      "release_title": "Donald Byrd - A New Perspective",
+      "year": "1985",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3515486,
+      "rating_avg": 4.8,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/gwYNfLedvD4axohh4BlUj7c3sKLqhuwOepep4jARfiM/rs:fit/g:sm/q:90/h:586/w:371/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTU0/ODYtMTM2NDM3NzQ1/OC03MTA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lee Ritenour & Larry Carlton",
+      "title": "Up And Adam",
+      "release_title": "Lee Ritenour & Larry Carlton - Larry & Lee",
+      "year": "1996",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 13937227,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/pu7JDZSsRD_tz4GWr-dvE9FHf6NKvFc0PjPhW0ft1qw/rs:fit/g:sm/q:90/h:297/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTM3/MjI3LTE1NjQ0NDY5/MTktNTc0Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carl Filipiak",
+      "title": "Cause We've Ended As Lovers (Lyricon Solo)",
+      "release_title": "Carl Filipiak - Hotel Real",
+      "year": "1997",
+      "label": "Geometric Records",
+      "country": "US",
+      "discogs_id": 10795495,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/wpO01tupYN7FDAANcYHH7u49RX0d4eZM2MeZ7XK0zBc/rs:fit/g:sm/q:90/h:600/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzk1/NDk1LTE2ODA1MjAx/OTItOTYxMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Al Di Meola Project",
+      "title": "Maraba",
+      "release_title": "Al Di Meola Project - Tirami Su",
+      "year": "1987",
+      "label": "Manhattan Records",
+      "country": "US",
+      "discogs_id": 33268050,
+      "rating_avg": 5.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/GxFMOJZTEw6vou5TpcqXCrEhAzvlDFM6ud0uDH96Gaw/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjY4/MDUwLTE3NDA3MTA3/NTMtMTI1Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bird Show Of North America",
+      "title": "Homing Pigeon Over Argonne, 1918",
+      "release_title": "Bird Show Of North America - Murder Over Moscow",
+      "year": "2007",
+      "label": "Not On Label (Bird Show Of North America Self-released)",
+      "country": "US",
+      "discogs_id": 1902317,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/YC3Yp9ZdL_4mWGoYkY3ZXdlfP9nDC9JncByi81DAT-0/rs:fit/g:sm/q:90/h:404/w:444/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDIz/MTctMTI2MDM5NTg1/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Nina Simone",
+      "title": "My Way",
+      "release_title": "Nina Simone - Here Comes The Sun",
+      "year": "1982",
+      "label": "RCA Victor",
+      "country": "US",
+      "discogs_id": 3764233,
+      "rating_avg": 4.36,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/YZ5ULbI7Qyp5pOwhwFOZguvYFGUYpa5GKdN-6_6L_zA/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjQy/MzMtMTYwMzA0MjA4/Mi0xOTYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sarah Vaughan",
+      "title": "It Shouldn't Happen To A Dream",
+      "release_title": "Sarah Vaughan - Verve Jazz Masters 18",
+      "year": "1994",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 16224995,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/KVPrZTJEe8JYzxK8WHcYEKveqsexfypY86HkVUR7Np0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MjI0/OTk1LTE2MzUxODk4/MzQtODI0MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stanley Clarke",
+      "title": "Hello Jeff",
+      "release_title": "Stanley Clarke - Journey To Love",
+      "year": "1975",
+      "label": "Nemperor Records",
+      "country": "US",
+      "discogs_id": 10049730,
+      "rating_avg": 4.05,
+      "rating_count": 19,
+      "cover_image": "https://i.discogs.com/gMfE1yV3GAPGjVHyIvwGdb4-vh3pLWTo4P7Anh4wLGs/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMDQ5/NzMwLTE0OTEzMzk5/NzktOTYxOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Daniel Rosenboom",
+      "title": "Colors You May Never See",
+      "release_title": "Daniel Rosenboom - Astral Transference / Seven Dreams",
+      "year": "2015",
+      "label": "Orenda Records",
+      "country": "US",
+      "discogs_id": 12899583,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/O6o2uMQJ4ZAtpFp3orJVPGP9QrFw2YhdVlLPMRMxgo0/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODk5/NTgzLTE3MzgxMDI1/MzMtMTc2OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carl Filipiak",
+      "title": "Mayberry",
+      "release_title": "Carl Filipiak - Hotel Real",
+      "year": "1997",
+      "label": "Geometric Records",
+      "country": "US",
+      "discogs_id": 10795495,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/wpO01tupYN7FDAANcYHH7u49RX0d4eZM2MeZ7XK0zBc/rs:fit/g:sm/q:90/h:600/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzk1/NDk1LTE2ODA1MjAx/OTItOTYxMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carl Filipiak",
+      "title": "Song For Irene",
+      "release_title": "Carl Filipiak - Hotel Real",
+      "year": "1997",
+      "label": "Geometric Records",
+      "country": "US",
+      "discogs_id": 10795495,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/wpO01tupYN7FDAANcYHH7u49RX0d4eZM2MeZ7XK0zBc/rs:fit/g:sm/q:90/h:600/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzk1/NDk1LTE2ODA1MjAx/OTItOTYxMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Al Di Meola Project",
+      "title": "Beijing Demons",
+      "release_title": "Al Di Meola Project - Tirami Su",
+      "year": "1987",
+      "label": "Manhattan Records",
+      "country": "US",
+      "discogs_id": 33268050,
+      "rating_avg": 5.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/GxFMOJZTEw6vou5TpcqXCrEhAzvlDFM6ud0uDH96Gaw/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjY4/MDUwLTE3NDA3MTA3/NTMtMTI1Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Various",
+      "title": "Badia",
+      "release_title": "Various - Celebrating The Music Of Weather Report",
+      "year": "2001",
+      "label": "Telarc Surround",
+      "country": "US",
+      "discogs_id": 5165268,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/VHd6JfYVTnh2RW5jLovodAlgXXFAaqkkBgyf7PacnLs/rs:fit/g:sm/q:90/h:573/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNjUy/NjgtMTM4NjI3MTY4/MS05MTU1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bird Show Of North America",
+      "title": "Goshawk (The Grey Ghost)",
+      "release_title": "Bird Show Of North America - Murder Over Moscow",
+      "year": "2007",
+      "label": "Not On Label (Bird Show Of North America Self-released)",
+      "country": "US",
+      "discogs_id": 1902317,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/YC3Yp9ZdL_4mWGoYkY3ZXdlfP9nDC9JncByi81DAT-0/rs:fit/g:sm/q:90/h:404/w:444/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDIz/MTctMTI2MDM5NTg1/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Daniel Rosenboom",
+      "title": "Throwing Fire At The Sky",
+      "release_title": "Daniel Rosenboom - Astral Transference / Seven Dreams",
+      "year": "2015",
+      "label": "Orenda Records",
+      "country": "US",
+      "discogs_id": 12899583,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/O6o2uMQJ4ZAtpFp3orJVPGP9QrFw2YhdVlLPMRMxgo0/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODk5/NTgzLTE3MzgxMDI1/MzMtMTc2OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ramsey Lewis",
+      "title": "A Song For Jan",
+      "release_title": "Ramsey Lewis - Appassionata",
+      "year": "1999",
+      "label": "Narada Jazz",
+      "country": "US",
+      "discogs_id": 13159118,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/faVyDL6eQtXgRwwhreDzoDeGvJcIdzvEUSTVvg1Arxg/rs:fit/g:sm/q:90/h:250/w:250/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTU5/MTE4LTE1NDkwODE5/ODctNzM5Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kazumi Watanabe",
+      "title": "Hiper K",
+      "release_title": "Kazumi Watanabe - The Spice Of Life",
+      "year": "1987",
+      "label": "Gramavision",
+      "country": "US",
+      "discogs_id": 8466005,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/OWPj4DX_TUPyCds-e7zKFGbeI99Aj2cSuok6kzapbIg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NjYw/MDUtMTQ2MjE0NTM5/Mi04NTUyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nina Simone",
+      "title": "How Long Must I Wander",
+      "release_title": "Nina Simone - Here Comes The Sun",
+      "year": "1982",
+      "label": "RCA Victor",
+      "country": "US",
+      "discogs_id": 3764233,
+      "rating_avg": 4.36,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/YZ5ULbI7Qyp5pOwhwFOZguvYFGUYpa5GKdN-6_6L_zA/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjQy/MzMtMTYwMzA0MjA4/Mi0xOTYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kazumi Watanabe",
+      "title": "City",
+      "release_title": "Kazumi Watanabe - The Spice Of Life",
+      "year": "1987",
+      "label": "Gramavision",
+      "country": "US",
+      "discogs_id": 8466005,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/OWPj4DX_TUPyCds-e7zKFGbeI99Aj2cSuok6kzapbIg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NjYw/MDUtMTQ2MjE0NTM5/Mi04NTUyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bird Show Of North America",
+      "title": "Peregrine Falcon",
+      "release_title": "Bird Show Of North America - Murder Over Moscow",
+      "year": "2007",
+      "label": "Not On Label (Bird Show Of North America Self-released)",
+      "country": "US",
+      "discogs_id": 1902317,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/YC3Yp9ZdL_4mWGoYkY3ZXdlfP9nDC9JncByi81DAT-0/rs:fit/g:sm/q:90/h:404/w:444/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDIz/MTctMTI2MDM5NTg1/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Various",
+      "title": "Elegant People",
+      "release_title": "Various - Celebrating The Music Of Weather Report",
+      "year": "2001",
+      "label": "Telarc Surround",
+      "country": "US",
+      "discogs_id": 5165268,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/VHd6JfYVTnh2RW5jLovodAlgXXFAaqkkBgyf7PacnLs/rs:fit/g:sm/q:90/h:573/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNjUy/NjgtMTM4NjI3MTY4/MS05MTU1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Carl Filipiak",
+      "title": "Cause We've Ended As Lovers",
+      "release_title": "Carl Filipiak - Hotel Real",
+      "year": "1997",
+      "label": "Geometric Records",
+      "country": "US",
+      "discogs_id": 10795495,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/wpO01tupYN7FDAANcYHH7u49RX0d4eZM2MeZ7XK0zBc/rs:fit/g:sm/q:90/h:600/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzk1/NDk1LTE2ODA1MjAx/OTItOTYxMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gene Harris & The Three Sounds",
+      "title": "Tammy's Breeze",
+      "release_title": "Gene Harris And The Three Sounds - Live At The 'It Club'",
+      "year": "1996",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 1955176,
+      "rating_avg": 4.17,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/ZUp4ujOUDJgC_502grC5WA1jQZtJ9Yb3f1jO6CAq6Mc/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTUx/NzYtMTI1NDgyMTA2/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gene Harris & The Three Sounds",
+      "title": "John Brown's Body",
+      "release_title": "Gene Harris And The Three Sounds - Live At The 'It Club'",
+      "year": "1996",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 1955176,
+      "rating_avg": 4.17,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/ZUp4ujOUDJgC_502grC5WA1jQZtJ9Yb3f1jO6CAq6Mc/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTUx/NzYtMTI1NDgyMTA2/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Various",
+      "title": "Pursuit Of The Woman With The Feathered Hat",
+      "release_title": "Various - Celebrating The Music Of Weather Report",
+      "year": "2001",
+      "label": "Telarc Surround",
+      "country": "US",
+      "discogs_id": 5165268,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/VHd6JfYVTnh2RW5jLovodAlgXXFAaqkkBgyf7PacnLs/rs:fit/g:sm/q:90/h:573/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNjUy/NjgtMTM4NjI3MTY4/MS05MTU1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Koinonia",
+      "title": "Chuncho",
+      "release_title": "Koinonia - Frontline",
+      "year": "1986",
+      "label": "Sparrow",
+      "country": "US",
+      "discogs_id": 7945331,
+      "rating_avg": 4.0,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/4vEIs1sh_XYsN0mPbwHHL_OfL42ZYTgTgQVcknfWAyE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NDUz/MzEtMTUwMTg5MDg5/MC02NjQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dick Bauerle Group",
+      "title": "Lullabye (Dreams Of You)",
+      "release_title": "The Dick Bauerle Group* - ...Measure For Measure",
+      "year": "1989",
+      "label": "Atlantic Jazz",
+      "country": "US",
+      "discogs_id": 1534110,
+      "rating_avg": 4.13,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/XjZ8O_RiLJ1f8WTs-yo9vN1i8iWNP3SRlPVUL545URY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzQx/MTAtMTYxNTY3Mzc0/Ny04ODU0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dick Bauerle Group",
+      "title": "...Measure For Measure",
+      "release_title": "The Dick Bauerle Group* - ...Measure For Measure",
+      "year": "1989",
+      "label": "Atlantic Jazz",
+      "country": "US",
+      "discogs_id": 1534110,
+      "rating_avg": 4.13,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/XjZ8O_RiLJ1f8WTs-yo9vN1i8iWNP3SRlPVUL545URY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzQx/MTAtMTYxNTY3Mzc0/Ny04ODU0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lee Ritenour & Larry Carlton",
+      "title": "Low Steppin'",
+      "release_title": "Lee Ritenour & Larry Carlton - Larry & Lee",
+      "year": "1996",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 13937227,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/pu7JDZSsRD_tz4GWr-dvE9FHf6NKvFc0PjPhW0ft1qw/rs:fit/g:sm/q:90/h:297/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTM3/MjI3LTE1NjQ0NDY5/MTktNTc0Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gene Harris & The Three Sounds",
+      "title": "On Green Dolphin Street",
+      "release_title": "Gene Harris And The Three Sounds - Live At The 'It Club'",
+      "year": "1996",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 1955176,
+      "rating_avg": 4.17,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/ZUp4ujOUDJgC_502grC5WA1jQZtJ9Yb3f1jO6CAq6Mc/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NTUx/NzYtMTI1NDgyMTA2/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Koinonia",
+      "title": "Greatest Love",
+      "release_title": "Koinonia - Frontline",
+      "year": "1986",
+      "label": "Sparrow",
+      "country": "US",
+      "discogs_id": 7945331,
+      "rating_avg": 4.0,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/4vEIs1sh_XYsN0mPbwHHL_OfL42ZYTgTgQVcknfWAyE/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NDUz/MzEtMTUwMTg5MDg5/MC02NjQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nina Simone",
+      "title": "Mr Bojangles",
+      "release_title": "Nina Simone - Here Comes The Sun",
+      "year": "1982",
+      "label": "RCA Victor",
+      "country": "US",
+      "discogs_id": 3764233,
+      "rating_avg": 4.36,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/YZ5ULbI7Qyp5pOwhwFOZguvYFGUYpa5GKdN-6_6L_zA/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjQy/MzMtMTYwMzA0MjA4/Mi0xOTYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Weather Report",
+      "title": "Rockin' In Rhythm",
+      "release_title": "Weather Report - Rockin' In Rhythm",
+      "year": "1980",
+      "label": "ARC",
+      "country": "US",
+      "discogs_id": 3603808,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/oJyOHaYBArRD8kP6OhQk3HlHmknlYUVEN6ITQh3sR1U/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDM4/MDgtMTYxMDIzNTky/OC0yNjA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Al Di Meola Project",
+      "title": "Arabella",
+      "release_title": "Al Di Meola Project - Tirami Su",
+      "year": "1987",
+      "label": "Manhattan Records",
+      "country": "US",
+      "discogs_id": 33268050,
+      "rating_avg": 5.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/GxFMOJZTEw6vou5TpcqXCrEhAzvlDFM6ud0uDH96Gaw/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjY4/MDUwLTE3NDA3MTA3/NTMtMTI1Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Various",
+      "title": "Man In The Green Shirt",
+      "release_title": "Various - Celebrating The Music Of Weather Report",
+      "year": "2001",
+      "label": "Telarc Surround",
+      "country": "US",
+      "discogs_id": 5165268,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/VHd6JfYVTnh2RW5jLovodAlgXXFAaqkkBgyf7PacnLs/rs:fit/g:sm/q:90/h:573/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNjUy/NjgtMTM4NjI3MTY4/MS05MTU1LmpwZWc.jpeg"
+    }
+  ]
+}
