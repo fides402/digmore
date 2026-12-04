@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Mantra",
+      "title": "Let's Get In Touch",
+      "release_title": "Mantra (54) - Let's Get In Touch",
+      "year": "1977",
+      "label": "American Gramaphone",
+      "country": "US",
+      "discogs_id": 6763776,
+      "rating_avg": 4.25,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/zS01SSxCjroTCgXgwWOXNz35TH9aSUUADq8V4TwfMbs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NjM3/NzYtMTQyNjExNzI5/NC0zMDgyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dusty Springfield",
+      "title": "Donnez Moi (Give It To Me)",
+      "release_title": "Dusty Springfield - Donnez Moi (Give It To Me)",
+      "year": "1982",
+      "label": "Casablanca",
+      "country": "US",
+      "discogs_id": 3991903,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/l2Q55GByQc_t8QtVszN3jn46kZcMWtl6NjawDsuDheY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5OTE5/MDMtMTQ5NTE0MTc2/My0xNzU3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Village People",
+      "title": "Go West",
+      "release_title": "Village People - In The Navy / Go West",
+      "year": "1979",
+      "label": "Casablanca",
+      "country": "US",
+      "discogs_id": 7951726,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/nDXZGAufZHI_YOGxC46U7ZRKvFsLtYFvmXYI7bvkddc/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTE3/MjYtMTQ1MjM5OTE3/NC01MzE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Domenic Troiano",
+      "title": "We All Need Love",
+      "release_title": "Various - Bits & Pieces (Disco 79 - Special Disco Mixer)",
+      "year": "1980",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 1843771,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/-94dmu_hUvBJRIlCQVVoJXATWu62lTJ6xjuFbV1pQ4g/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDM3/NzEtMTI0NzI5NDYx/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hiroshima",
+      "title": "Fortune Teller",
+      "release_title": "Hiroshima (3) - Odori",
+      "year": "1999",
+      "label": "Razor & Tie",
+      "country": "US",
+      "discogs_id": 37408359,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/-JceJKh6cGRHtAEpskhJE4rLT_Bx88yrfnF-UnvnCLg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDA4/MzU5LTE3Nzk0MjM1/NTItNzk4MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Charles Earland",
+      "title": "From My Heart To Yours",
+      "release_title": "Charles Earland - Odyssey",
+      "year": "1976",
+      "label": "Mercury",
+      "country": "US",
+      "discogs_id": 25631302,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/q1YWPRa0VK5Kt7g0scq6N_NPldXSvJZ7SzuCjs0Gypg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjMx/MzAyLTE2NzI1ODEy/NTctOTMxNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Peter Brötzmann & Bill Laswell",
+      "title": "Land One",
+      "release_title": "Brötzmann* / Laswell* - Low Life",
+      "year": "1993",
+      "label": "Celluloid",
+      "country": "US",
+      "discogs_id": 4327220,
+      "rating_avg": 4.27,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/FDXCFxc9OU5Ck1taD9cu9jjej8ez-bC6VZUNnxYCiKo/rs:fit/g:sm/q:90/h:475/w:484/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMjcy/MjAtMTM2MTgzMzg5/OS02NzAyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kiss",
+      "title": "I Was Made For Lovin' You",
+      "release_title": "Various - Bits & Pieces (Disco 79 - Special Disco Mixer)",
+      "year": "1980",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 1843771,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/-94dmu_hUvBJRIlCQVVoJXATWu62lTJ6xjuFbV1pQ4g/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDM3/NzEtMTI0NzI5NDYx/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Charles Earland",
+      "title": "Cosmic Fever",
+      "release_title": "Charles Earland - Odyssey",
+      "year": "1976",
+      "label": "Mercury",
+      "country": "US",
+      "discogs_id": 25631302,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/q1YWPRa0VK5Kt7g0scq6N_NPldXSvJZ7SzuCjs0Gypg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NjMx/MzAyLTE2NzI1ODEy/NTctOTMxNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Village People",
+      "title": "In The Navy",
+      "release_title": "Village People - In The Navy / Go West",
+      "year": "1979",
+      "label": "Casablanca",
+      "country": "US",
+      "discogs_id": 7951726,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/nDXZGAufZHI_YOGxC46U7ZRKvFsLtYFvmXYI7bvkddc/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTE3/MjYtMTQ1MjM5OTE3/NC01MzE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Russell's New Socks",
+      "title": "Russell's New Socks",
+      "release_title": "Russell's New Socks - Russell's New Socks ",
+      "year": "1989",
+      "label": "Orchid Records",
+      "country": "US",
+      "discogs_id": 8105908,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/HwGATtEMC7PqNMFzBTKTXEDiIK0c8nZRF_wJyIuGtHs/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMDU5/MDgtMTQ1NTI0Njk4/OC01MjQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mark Soskin",
+      "title": "Caribbean Party Stomp",
+      "release_title": "Mark Soskin - Rhythm Vision",
+      "year": "1980",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 28089736,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/542cb639ed45ee20fd11df39605b334135a74efd/images/spacer.gif"
+    },
+    {
+      "artist": "Harley Davis",
+      "title": "Hey Diddle Diddle",
+      "release_title": "Harley Davis - Hey Diddle Diddle",
+      "year": "1982",
+      "label": "Gee String Records",
+      "country": "US",
+      "discogs_id": 1193412,
+      "rating_avg": 4.33,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/4pt_WJIVYXUQM4EussqH5mUFpIqCLoDZW659PXBS3l4/rs:fit/g:sm/q:90/h:553/w:547/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTM0/MTItMTQ1NzA4OTY3/OS05MjQ2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "George Freeman",
+      "title": "Free Man",
+      "release_title": "George Freeman - Franticdiagnosis",
+      "year": "1992",
+      "label": "Luv N' Haight",
+      "country": "US",
+      "discogs_id": 526195,
+      "rating_avg": 4.68,
+      "rating_count": 34,
+      "cover_image": "https://i.discogs.com/nVKW2db0lsrndLv2VI_iJw99K0lucYeK5hzdSegxmsM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNjE5/NS0xNTgwNzM5NjYw/LTE1MzQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Witch Hunt",
+      "release_title": "Donald Byrd - Street Lady",
+      "year": "1980",
+      "label": "Pacific Jazz",
+      "country": "US",
+      "discogs_id": 11612229,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/V55BnsrXUDudhfK9mwd4koLTFr1cOBH-J7Ay6lzkALE/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjEy/MjI5LTE1MTk0MTI2/NjgtODUyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Don Grolnick & Michael Brecker",
+      "title": "Act Natural",
+      "release_title": "Don Grolnick Featuring Michael Brecker - Hearts And Numbers",
+      "year": "2010",
+      "label": "Art Of Life Records",
+      "country": "US",
+      "discogs_id": 5137270,
+      "rating_avg": 4.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/bUW-tn6wMSr0LHlc2XUjNhk8HqzHZGiBsbVEh3j9yLA/rs:fit/g:sm/q:90/h:288/w:288/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMzcy/NzAtMTM4NTQ5NjIw/Ni0xMTExLmpwZWc.jpeg"
+    },
+    {
+      "artist": "George Freeman",
+      "title": "Franticdiagnosis",
+      "release_title": "George Freeman - Franticdiagnosis",
+      "year": "1992",
+      "label": "Luv N' Haight",
+      "country": "US",
+      "discogs_id": 526195,
+      "rating_avg": 4.68,
+      "rating_count": 34,
+      "cover_image": "https://i.discogs.com/nVKW2db0lsrndLv2VI_iJw99K0lucYeK5hzdSegxmsM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNjE5/NS0xNTgwNzM5NjYw/LTE1MzQuanBlZw.jpeg"
+    },
+    {
+      "artist": "George Freeman",
+      "title": "God Bless The Child",
+      "release_title": "George Freeman - Franticdiagnosis",
+      "year": "1992",
+      "label": "Luv N' Haight",
+      "country": "US",
+      "discogs_id": 526195,
+      "rating_avg": 4.68,
+      "rating_count": 34,
+      "cover_image": "https://i.discogs.com/nVKW2db0lsrndLv2VI_iJw99K0lucYeK5hzdSegxmsM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNjE5/NS0xNTgwNzM5NjYw/LTE1MzQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Harley Davis",
+      "title": "Pin Ball Affair",
+      "release_title": "Harley Davis - Hey Diddle Diddle",
+      "year": "1982",
+      "label": "Gee String Records",
+      "country": "US",
+      "discogs_id": 1193412,
+      "rating_avg": 4.33,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/4pt_WJIVYXUQM4EussqH5mUFpIqCLoDZW659PXBS3l4/rs:fit/g:sm/q:90/h:553/w:547/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTM0/MTItMTQ1NzA4OTY3/OS05MjQ2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Don Grolnick & Michael Brecker",
+      "title": "Hearts And Numbers",
+      "release_title": "Don Grolnick Featuring Michael Brecker - Hearts And Numbers",
+      "year": "2010",
+      "label": "Art Of Life Records",
+      "country": "US",
+      "discogs_id": 5137270,
+      "rating_avg": 4.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/bUW-tn6wMSr0LHlc2XUjNhk8HqzHZGiBsbVEh3j9yLA/rs:fit/g:sm/q:90/h:288/w:288/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMzcy/NzAtMTM4NTQ5NjIw/Ni0xMTExLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Al Di Meola Project",
+      "title": "South Bound Traveler",
+      "release_title": "The Al Di Meola Project* - Kiss My Axe",
+      "year": "1991",
+      "label": "Tomato",
+      "country": "US",
+      "discogs_id": 5779738,
+      "rating_avg": 4.21,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/1HNKeTSThQJ31XHVo_zt8VCNq1zvZPdIZAyw2NVushI/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Nzk3/MzgtMTU1OTc2MjI1/Ny0yMTM2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Maynard Ferguson",
+      "title": "Stella By Starlight",
+      "release_title": "Maynard Ferguson - Carnival",
+      "year": "1978",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 17070123,
+      "rating_avg": 4.0,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/UTlzQhGPXZUNcgw2WUMWjvxOXGde6cxt22ZXDyR0CYM/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDcw/MTIzLTE2MTE0MzI3/MDUtNzcwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Russell's New Socks",
+      "title": "I Wish You Love",
+      "release_title": "Russell's New Socks - Russell's New Socks ",
+      "year": "1989",
+      "label": "Orchid Records",
+      "country": "US",
+      "discogs_id": 8105908,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/HwGATtEMC7PqNMFzBTKTXEDiIK0c8nZRF_wJyIuGtHs/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMDU5/MDgtMTQ1NTI0Njk4/OC01MjQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mark Soskin",
+      "title": "Mambo Mio",
+      "release_title": "Mark Soskin - Rhythm Vision",
+      "year": "1980",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 28089736,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/542cb639ed45ee20fd11df39605b334135a74efd/images/spacer.gif"
+    },
+    {
+      "artist": "Mantra",
+      "title": "(Here Come) The Boogie Man",
+      "release_title": "Mantra (54) - Let's Get In Touch",
+      "year": "1977",
+      "label": "American Gramaphone",
+      "country": "US",
+      "discogs_id": 6763776,
+      "rating_avg": 4.25,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/zS01SSxCjroTCgXgwWOXNz35TH9aSUUADq8V4TwfMbs/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NjM3/NzYtMTQyNjExNzI5/NC0zMDgyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Hiroshima",
+      "title": "Warriors",
+      "release_title": "Hiroshima (3) - Odori",
+      "year": "1999",
+      "label": "Razor & Tie",
+      "country": "US",
+      "discogs_id": 37408359,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/-JceJKh6cGRHtAEpskhJE4rLT_Bx88yrfnF-UnvnCLg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDA4/MzU5LTE3Nzk0MjM1/NTItNzk4MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Harley Davis",
+      "title": "Hey Diddle Diddle (Short Version)",
+      "release_title": "Harley Davis - Hey Diddle Diddle",
+      "year": "1982",
+      "label": "Gee String Records",
+      "country": "US",
+      "discogs_id": 1193412,
+      "rating_avg": 4.33,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/4pt_WJIVYXUQM4EussqH5mUFpIqCLoDZW659PXBS3l4/rs:fit/g:sm/q:90/h:553/w:547/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTM0/MTItMTQ1NzA4OTY3/OS05MjQ2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dusty Springfield",
+      "title": "I Am Curious",
+      "release_title": "Dusty Springfield - Donnez Moi (Give It To Me)",
+      "year": "1982",
+      "label": "Casablanca",
+      "country": "US",
+      "discogs_id": 3991903,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/l2Q55GByQc_t8QtVszN3jn46kZcMWtl6NjawDsuDheY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5OTE5/MDMtMTQ5NTE0MTc2/My0xNzU3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Esther Phillips",
+      "title": "I'll Close My Eyes",
+      "release_title": "Esther Phillips - Oo Oop Oo Oop",
+      "year": "1979",
+      "label": "Mercury",
+      "country": "US",
+      "discogs_id": 6172960,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/HNu5u7EQmw_3Q96QgcKkDYXVTzRL2Dk4Br6lT21f50I/rs:fit/g:sm/q:90/h:573/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNzI5/NjAtMTQ1MDEyMTM2/Ny04NDI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mark Soskin",
+      "title": "The Opening",
+      "release_title": "Mark Soskin - Rhythm Vision",
+      "year": "1980",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 28089736,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/542cb639ed45ee20fd11df39605b334135a74efd/images/spacer.gif"
+    },
+    {
+      "artist": "Al Di Meola Project",
+      "title": "The Prophet (Interlude #4)",
+      "release_title": "The Al Di Meola Project* - Kiss My Axe",
+      "year": "1991",
+      "label": "Tomato",
+      "country": "US",
+      "discogs_id": 5779738,
+      "rating_avg": 4.21,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/1HNKeTSThQJ31XHVo_zt8VCNq1zvZPdIZAyw2NVushI/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Nzk3/MzgtMTU1OTc2MjI1/Ny0yMTM2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Woman Of The World",
+      "release_title": "Donald Byrd - Street Lady",
+      "year": "1980",
+      "label": "Pacific Jazz",
+      "country": "US",
+      "discogs_id": 11612229,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/V55BnsrXUDudhfK9mwd4koLTFr1cOBH-J7Ay6lzkALE/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjEy/MjI5LTE1MTk0MTI2/NjgtODUyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Sister Love",
+      "release_title": "Donald Byrd - Street Lady",
+      "year": "1980",
+      "label": "Pacific Jazz",
+      "country": "US",
+      "discogs_id": 11612229,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/V55BnsrXUDudhfK9mwd4koLTFr1cOBH-J7Ay6lzkALE/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjEy/MjI5LTE1MTk0MTI2/NjgtODUyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hiroshima",
+      "title": "Echoes",
+      "release_title": "Hiroshima (3) - Odori",
+      "year": "1999",
+      "label": "Razor & Tie",
+      "country": "US",
+      "discogs_id": 37408359,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/-JceJKh6cGRHtAEpskhJE4rLT_Bx88yrfnF-UnvnCLg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDA4/MzU5LTE3Nzk0MjM1/NTItNzk4MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Diana Ross",
+      "title": "The Boss",
+      "release_title": "Various - Bits & Pieces (Disco 79 - Special Disco Mixer)",
+      "year": "1980",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 1843771,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/-94dmu_hUvBJRIlCQVVoJXATWu62lTJ6xjuFbV1pQ4g/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDM3/NzEtMTI0NzI5NDYx/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "George Freeman",
+      "title": "The Bump",
+      "release_title": "George Freeman - Franticdiagnosis",
+      "year": "1992",
+      "label": "Luv N' Haight",
+      "country": "US",
+      "discogs_id": 526195,
+      "rating_avg": 4.68,
+      "rating_count": 34,
+      "cover_image": "https://i.discogs.com/nVKW2db0lsrndLv2VI_iJw99K0lucYeK5hzdSegxmsM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNjE5/NS0xNTgwNzM5NjYw/LTE1MzQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Don Grolnick & Michael Brecker",
+      "title": "Regrets",
+      "release_title": "Don Grolnick Featuring Michael Brecker - Hearts And Numbers",
+      "year": "2010",
+      "label": "Art Of Life Records",
+      "country": "US",
+      "discogs_id": 5137270,
+      "rating_avg": 4.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/bUW-tn6wMSr0LHlc2XUjNhk8HqzHZGiBsbVEh3j9yLA/rs:fit/g:sm/q:90/h:288/w:288/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMzcy/NzAtMTM4NTQ5NjIw/Ni0xMTExLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Russell's New Socks",
+      "title": "Joey",
+      "release_title": "Russell's New Socks - Russell's New Socks ",
+      "year": "1989",
+      "label": "Orchid Records",
+      "country": "US",
+      "discogs_id": 8105908,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/HwGATtEMC7PqNMFzBTKTXEDiIK0c8nZRF_wJyIuGtHs/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMDU5/MDgtMTQ1NTI0Njk4/OC01MjQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Maynard Ferguson",
+      "title": "Birdland",
+      "release_title": "Maynard Ferguson - Carnival",
+      "year": "1978",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 17070123,
+      "rating_avg": 4.0,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/UTlzQhGPXZUNcgw2WUMWjvxOXGde6cxt22ZXDyR0CYM/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDcw/MTIzLTE2MTE0MzI3/MDUtNzcwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hiroshima",
+      "title": "Cruisin' J-Town",
+      "release_title": "Hiroshima (3) - Odori",
+      "year": "1999",
+      "label": "Razor & Tie",
+      "country": "US",
+      "discogs_id": 37408359,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/-JceJKh6cGRHtAEpskhJE4rLT_Bx88yrfnF-UnvnCLg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDA4/MzU5LTE3Nzk0MjM1/NTItNzk4MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Al Di Meola Project",
+      "title": "Global Safari",
+      "release_title": "The Al Di Meola Project* - Kiss My Axe",
+      "year": "1991",
+      "label": "Tomato",
+      "country": "US",
+      "discogs_id": 5779738,
+      "rating_avg": 4.21,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/1HNKeTSThQJ31XHVo_zt8VCNq1zvZPdIZAyw2NVushI/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Nzk3/MzgtMTU1OTc2MjI1/Ny0yMTM2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mark Soskin",
+      "title": "Walk Tall",
+      "release_title": "Mark Soskin - Rhythm Vision",
+      "year": "1980",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 28089736,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/542cb639ed45ee20fd11df39605b334135a74efd/images/spacer.gif"
+    },
+    {
+      "artist": "Peter Brötzmann & Bill Laswell",
+      "title": "Locomotive",
+      "release_title": "Brötzmann* / Laswell* - Low Life",
+      "year": "1993",
+      "label": "Celluloid",
+      "country": "US",
+      "discogs_id": 4327220,
+      "rating_avg": 4.27,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/FDXCFxc9OU5Ck1taD9cu9jjej8ez-bC6VZUNnxYCiKo/rs:fit/g:sm/q:90/h:475/w:484/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMjcy/MjAtMTM2MTgzMzg5/OS02NzAyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Maynard Ferguson",
+      "title": "Over The Rainbow",
+      "release_title": "Maynard Ferguson - Carnival",
+      "year": "1978",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 17070123,
+      "rating_avg": 4.0,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/UTlzQhGPXZUNcgw2WUMWjvxOXGde6cxt22ZXDyR0CYM/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDcw/MTIzLTE2MTE0MzI3/MDUtNzcwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Russell's New Socks",
+      "title": "Free Light",
+      "release_title": "Russell's New Socks - Russell's New Socks ",
+      "year": "1989",
+      "label": "Orchid Records",
+      "country": "US",
+      "discogs_id": 8105908,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/HwGATtEMC7PqNMFzBTKTXEDiIK0c8nZRF_wJyIuGtHs/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxMDU5/MDgtMTQ1NTI0Njk4/OC01MjQ1LmpwZWc.jpeg"
+    }
+  ]
+}
