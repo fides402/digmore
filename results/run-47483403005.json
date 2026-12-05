@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Anna Danes",
+      "title": "I Will Wait For You",
+      "release_title": "Anna Danes - Find Your Wings",
+      "year": "2016",
+      "label": "DLG Recordings",
+      "country": "US",
+      "discogs_id": 9550967,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/fB37TqHsQAxbSuW6tuZjM4ijmwbZrGyr5E1JZ_YZCpo/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1NTA5/NjctMTQ4MjU2MjIz/MS0zMjMyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rebirth Brass Band",
+      "title": "HBNS",
+      "release_title": "Rebirth Brass Band - Move Your Body",
+      "year": "2014",
+      "label": "Basin Street Records",
+      "country": "US",
+      "discogs_id": 6065145,
+      "rating_avg": 4.46,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/EdxX_h58rqxckDF9ILZe6BjmtM8a-bhzZGyim3Ep4Fg/rs:fit/g:sm/q:90/h:216/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNjUx/NDUtMTQxMDE2MTQx/OS0xNzg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jeff Lorber",
+      "title": "Iguassu Falls",
+      "release_title": "Jeff Lorber - West Side Stories",
+      "year": "1994",
+      "label": "Verve Forecast",
+      "country": "US",
+      "discogs_id": 2015673,
+      "rating_avg": 4.2,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/cHfrsqDKhNbCPrbadHBWygMenBKDvgTkqTHy-nNCNJc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTU2/NzMtMTM2ODQ3NTgz/MS0xMDgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Anna Danes",
+      "title": "Mr. OMG",
+      "release_title": "Anna Danes - Find Your Wings",
+      "year": "2016",
+      "label": "DLG Recordings",
+      "country": "US",
+      "discogs_id": 9550967,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/fB37TqHsQAxbSuW6tuZjM4ijmwbZrGyr5E1JZ_YZCpo/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1NTA5/NjctMTQ4MjU2MjIz/MS0zMjMyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jeff Lorber",
+      "title": "Toad's Place",
+      "release_title": "Jeff Lorber - West Side Stories",
+      "year": "1994",
+      "label": "Verve Forecast",
+      "country": "US",
+      "discogs_id": 2015673,
+      "rating_avg": 4.2,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/cHfrsqDKhNbCPrbadHBWygMenBKDvgTkqTHy-nNCNJc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTU2/NzMtMTM2ODQ3NTgz/MS0xMDgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "George Winston",
+      "title": "The Venice Dreamer (Part 2)",
+      "release_title": "George Winston - All The Seasons Of George Winston - Piano Solos (Collectors Edition)",
+      "year": "1998",
+      "label": "Dancing Cat Records",
+      "country": "US",
+      "discogs_id": 1663848,
+      "rating_avg": 4.27,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/W-LFe_q3e9y-iYbuvf0JeGgyHQE501DT7GJNemrYCj0/rs:fit/g:sm/q:90/h:452/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjM4/NDgtMTI5MTcwNzYy/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Little Denise Stevenson",
+      "title": "Hip Breakin",
+      "release_title": "Various - Bay Area Funk 2 (Funk And Soul From San Francisco, Oakland And The Bay Area)",
+      "year": "2006",
+      "label": "Luv N' Haight",
+      "country": "US",
+      "discogs_id": 741905,
+      "rating_avg": 4.19,
+      "rating_count": 26,
+      "cover_image": "https://i.discogs.com/Dcb5BAf9_dn8MvfQM9v58ynCs4RUIygZynSj3PEWMDU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MTkw/NS0xNjkyNTMwMzQw/LTgyNDUuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Bamboos",
+      "title": "Black Foot",
+      "release_title": "The Bamboos - Step It Up",
+      "year": "2006",
+      "label": "Ubiquity",
+      "country": "US",
+      "discogs_id": 868357,
+      "rating_avg": 4.49,
+      "rating_count": 43,
+      "cover_image": "https://i.discogs.com/qGHbDyZ29tuBj5miKuT9unli2aW72B1Mmu3KR54h-Ww/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2ODM1/Ny0xNzYzODIyMTYz/LTg4MDUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Clusone 3",
+      "title": "Ao Velho Pedro / Marie Pompoen",
+      "release_title": "Clusone Trio* - Love Henry",
+      "year": "1997",
+      "label": "Gramavision",
+      "country": "US",
+      "discogs_id": 5787582,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/HdGpwXuxcA_sIxigyTPPr4V69bMOAc1-65pnrnTYVsg/rs:fit/g:sm/q:90/h:599/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3ODc1/ODItMTQwMjY2NTYx/My03MDQwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "George Winston",
+      "title": "Thanksgiving",
+      "release_title": "George Winston - All The Seasons Of George Winston - Piano Solos (Collectors Edition)",
+      "year": "1998",
+      "label": "Dancing Cat Records",
+      "country": "US",
+      "discogs_id": 1663848,
+      "rating_avg": 4.27,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/W-LFe_q3e9y-iYbuvf0JeGgyHQE501DT7GJNemrYCj0/rs:fit/g:sm/q:90/h:452/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjM4/NDgtMTI5MTcwNzYy/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "El Michels Affair",
+      "title": "Behind The Blue Curtains",
+      "release_title": "El Michels Affair - Creation",
+      "year": "2005",
+      "label": "Truth & Soul",
+      "country": "US",
+      "discogs_id": 486752,
+      "rating_avg": 4.34,
+      "rating_count": 38,
+      "cover_image": "https://i.discogs.com/Xdj4sNOXCum_E_ndAjv1oXwTvnn4Q-8sNeYCMhLvukY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4Njc1/Mi0xMTYyMjY1ODc1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "San Francisco T.K.O.'s",
+      "title": "Acid Lady",
+      "release_title": "Various - Bay Area Funk 2 (Funk And Soul From San Francisco, Oakland And The Bay Area)",
+      "year": "2006",
+      "label": "Luv N' Haight",
+      "country": "US",
+      "discogs_id": 741905,
+      "rating_avg": 4.19,
+      "rating_count": 26,
+      "cover_image": "https://i.discogs.com/Dcb5BAf9_dn8MvfQM9v58ynCs4RUIygZynSj3PEWMDU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MTkw/NS0xNjkyNTMwMzQw/LTgyNDUuanBlZw.jpeg"
+    },
+    {
+      "artist": "James Carter Quartet",
+      "title": "Hour Of Parting",
+      "release_title": "James Carter Quartet - JC On The Set",
+      "year": "1994",
+      "label": "DIW",
+      "country": "US",
+      "discogs_id": 1315402,
+      "rating_avg": 4.24,
+      "rating_count": 25,
+      "cover_image": "https://i.discogs.com/Ac-e3YPlt5TTU6MrcUzFHo2imt4VOYUXwENEl3SWvrw/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTU0/MDItMTIwODk5NTU1/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "James Carter Quartet",
+      "title": "Blues For A Nomadic Princess",
+      "release_title": "James Carter Quartet - JC On The Set",
+      "year": "1994",
+      "label": "DIW",
+      "country": "US",
+      "discogs_id": 1315402,
+      "rating_avg": 4.24,
+      "rating_count": 25,
+      "cover_image": "https://i.discogs.com/Ac-e3YPlt5TTU6MrcUzFHo2imt4VOYUXwENEl3SWvrw/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTU0/MDItMTIwODk5NTU1/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "George Winston",
+      "title": "Northern Plains",
+      "release_title": "George Winston - All The Seasons Of George Winston - Piano Solos (Collectors Edition)",
+      "year": "1998",
+      "label": "Dancing Cat Records",
+      "country": "US",
+      "discogs_id": 1663848,
+      "rating_avg": 4.27,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/W-LFe_q3e9y-iYbuvf0JeGgyHQE501DT7GJNemrYCj0/rs:fit/g:sm/q:90/h:452/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjM4/NDgtMTI5MTcwNzYy/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jeff Lorber",
+      "title": "No Regrets",
+      "release_title": "Jeff Lorber - West Side Stories",
+      "year": "1994",
+      "label": "Verve Forecast",
+      "country": "US",
+      "discogs_id": 2015673,
+      "rating_avg": 4.2,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/cHfrsqDKhNbCPrbadHBWygMenBKDvgTkqTHy-nNCNJc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTU2/NzMtMTM2ODQ3NTgz/MS0xMDgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Betty Davis",
+      "title": "In The Meantime",
+      "release_title": "Betty Davis - Betty Davis",
+      "year": "2007",
+      "label": "Light In The Attic",
+      "country": "US",
+      "discogs_id": 7305685,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/yQkd7QR8Sw3w3TwkwC0wRMWbRp479e-K9psB9MJui7k/rs:fit/g:sm/q:90/h:600/w:374/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMDU2/ODUtMTQzODQ2NjEx/NS02Mzg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Victor Green",
+      "title": "Creole Girl",
+      "release_title": "Various - Bay Area Funk 2 (Funk And Soul From San Francisco, Oakland And The Bay Area)",
+      "year": "2006",
+      "label": "Luv N' Haight",
+      "country": "US",
+      "discogs_id": 741905,
+      "rating_avg": 4.19,
+      "rating_count": 26,
+      "cover_image": "https://i.discogs.com/Dcb5BAf9_dn8MvfQM9v58ynCs4RUIygZynSj3PEWMDU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MTkw/NS0xNjkyNTMwMzQw/LTgyNDUuanBlZw.jpeg"
+    },
+    {
+      "artist": "The Bamboos",
+      "title": "Step It Up",
+      "release_title": "The Bamboos - Step It Up",
+      "year": "2006",
+      "label": "Ubiquity",
+      "country": "US",
+      "discogs_id": 868357,
+      "rating_avg": 4.49,
+      "rating_count": 43,
+      "cover_image": "https://i.discogs.com/qGHbDyZ29tuBj5miKuT9unli2aW72B1Mmu3KR54h-Ww/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2ODM1/Ny0xNzYzODIyMTYz/LTg4MDUuanBlZw.jpeg"
+    },
+    {
+      "artist": "George Winston",
+      "title": "Variations On The Kanon By Pachelbel",
+      "release_title": "George Winston - All The Seasons Of George Winston - Piano Solos (Collectors Edition)",
+      "year": "1998",
+      "label": "Dancing Cat Records",
+      "country": "US",
+      "discogs_id": 1663848,
+      "rating_avg": 4.27,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/W-LFe_q3e9y-iYbuvf0JeGgyHQE501DT7GJNemrYCj0/rs:fit/g:sm/q:90/h:452/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjM4/NDgtMTI5MTcwNzYy/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Clusone 3",
+      "title": "White Hot",
+      "release_title": "Clusone Trio* - Love Henry",
+      "year": "1997",
+      "label": "Gramavision",
+      "country": "US",
+      "discogs_id": 5787582,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/HdGpwXuxcA_sIxigyTPPr4V69bMOAc1-65pnrnTYVsg/rs:fit/g:sm/q:90/h:599/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3ODc1/ODItMTQwMjY2NTYx/My03MDQwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Hubert Laws",
+      "title": "Land Of Passion Stereo",
+      "release_title": "Hubert Laws - Land Of Passion",
+      "year": "1979",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 2309736,
+      "rating_avg": 4.17,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/9MZ54IYY-xSqiKa4tK7Cg-2Gmgs7VyXG3XD-aLr73NA/rs:fit/g:sm/q:90/h:586/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDk3/MzYtMTI3NjAwMTU0/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kaoru",
+      "title": "How Long Did You Wait For Me?",
+      "release_title": "Kaoru (4) - Welcome To Our Breakfast",
+      "year": "1995",
+      "label": "Nine Winds Records",
+      "country": "US",
+      "discogs_id": 3071934,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/DIu_tAc7Z9x8qA59pgM3BxmR9NuTcC6chulp924YtKI/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzE5/MzQtMTY1NTA0OTEy/OS0yMzMwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "You And Music",
+      "release_title": "Donald Byrd - Blue Breakbeats",
+      "year": "1998",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 5380471,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/2d-_cvjq_LzLXAfFIL175eVrppI0LGCnJEA7IPljm9w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzODA0/NzEtMTU2Mjg1NDYw/MC02MzA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kaoru",
+      "title": "Moss Berry",
+      "release_title": "Kaoru (4) - Welcome To Our Breakfast",
+      "year": "1995",
+      "label": "Nine Winds Records",
+      "country": "US",
+      "discogs_id": 3071934,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/DIu_tAc7Z9x8qA59pgM3BxmR9NuTcC6chulp924YtKI/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzE5/MzQtMTY1NTA0OTEy/OS0yMzMwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "James Carter Quartet",
+      "title": "Sophisticated Lady",
+      "release_title": "James Carter Quartet - JC On The Set",
+      "year": "1994",
+      "label": "DIW",
+      "country": "US",
+      "discogs_id": 1315402,
+      "rating_avg": 4.24,
+      "rating_count": 25,
+      "cover_image": "https://i.discogs.com/Ac-e3YPlt5TTU6MrcUzFHo2imt4VOYUXwENEl3SWvrw/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTU0/MDItMTIwODk5NTU1/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Clusone 3",
+      "title": "Red Spots",
+      "release_title": "Clusone Trio* - Love Henry",
+      "year": "1997",
+      "label": "Gramavision",
+      "country": "US",
+      "discogs_id": 5787582,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/HdGpwXuxcA_sIxigyTPPr4V69bMOAc1-65pnrnTYVsg/rs:fit/g:sm/q:90/h:599/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3ODc1/ODItMTQwMjY2NTYx/My03MDQwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Bamboos",
+      "title": "Eel Oil",
+      "release_title": "The Bamboos - Step It Up",
+      "year": "2006",
+      "label": "Ubiquity",
+      "country": "US",
+      "discogs_id": 868357,
+      "rating_avg": 4.49,
+      "rating_count": 43,
+      "cover_image": "https://i.discogs.com/qGHbDyZ29tuBj5miKuT9unli2aW72B1Mmu3KR54h-Ww/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2ODM1/Ny0xNzYzODIyMTYz/LTg4MDUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Trama",
+      "title": "The Whip",
+      "release_title": "Trama (The Funk-N-Roll Drama)* - The Whip",
+      "year": "1982",
+      "label": "Spector Records International",
+      "country": "US",
+      "discogs_id": 2611649,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/QhBarMMMePWCVMWlpwLG_u6jvEnTJaGDI0bwqkRXD68/rs:fit/g:sm/q:90/h:454/w:457/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTE2/NDktMTQ1OTg1MzU2/OS01NjA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Clusone 3",
+      "title": "Cuckoo In The Clock",
+      "release_title": "Clusone Trio* - Love Henry",
+      "year": "1997",
+      "label": "Gramavision",
+      "country": "US",
+      "discogs_id": 5787582,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/HdGpwXuxcA_sIxigyTPPr4V69bMOAc1-65pnrnTYVsg/rs:fit/g:sm/q:90/h:599/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3ODc1/ODItMTQwMjY2NTYx/My03MDQwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rebirth Brass Band",
+      "title": "Move Your Body",
+      "release_title": "Rebirth Brass Band - Move Your Body",
+      "year": "2014",
+      "label": "Basin Street Records",
+      "country": "US",
+      "discogs_id": 6065145,
+      "rating_avg": 4.46,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/EdxX_h58rqxckDF9ILZe6BjmtM8a-bhzZGyim3Ep4Fg/rs:fit/g:sm/q:90/h:216/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNjUx/NDUtMTQxMDE2MTQx/OS0xNzg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Betty Davis",
+      "title": "Walkin Up The Road",
+      "release_title": "Betty Davis - Betty Davis",
+      "year": "2007",
+      "label": "Light In The Attic",
+      "country": "US",
+      "discogs_id": 7305685,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/yQkd7QR8Sw3w3TwkwC0wRMWbRp479e-K9psB9MJui7k/rs:fit/g:sm/q:90/h:600/w:374/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMDU2/ODUtMTQzODQ2NjEx/NS02Mzg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jeff Lorber",
+      "title": "Don't Forget The Love",
+      "release_title": "Jeff Lorber - West Side Stories",
+      "year": "1994",
+      "label": "Verve Forecast",
+      "country": "US",
+      "discogs_id": 2015673,
+      "rating_avg": 4.2,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/cHfrsqDKhNbCPrbadHBWygMenBKDvgTkqTHy-nNCNJc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMTU2/NzMtMTM2ODQ3NTgz/MS0xMDgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rebirth Brass Band",
+      "title": "Rebirth Makes You Dance",
+      "release_title": "Rebirth Brass Band - Move Your Body",
+      "year": "2014",
+      "label": "Basin Street Records",
+      "country": "US",
+      "discogs_id": 6065145,
+      "rating_avg": 4.46,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/EdxX_h58rqxckDF9ILZe6BjmtM8a-bhzZGyim3Ep4Fg/rs:fit/g:sm/q:90/h:216/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNjUx/NDUtMTQxMDE2MTQx/OS0xNzg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Lansana's Priestess",
+      "release_title": "Donald Byrd - Blue Breakbeats",
+      "year": "1998",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 5380471,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/2d-_cvjq_LzLXAfFIL175eVrppI0LGCnJEA7IPljm9w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzODA0/NzEtMTU2Mjg1NDYw/MC02MzA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "El Michels Affair",
+      "title": "Creation",
+      "release_title": "El Michels Affair - Creation",
+      "year": "2005",
+      "label": "Truth & Soul",
+      "country": "US",
+      "discogs_id": 486752,
+      "rating_avg": 4.34,
+      "rating_count": 38,
+      "cover_image": "https://i.discogs.com/Xdj4sNOXCum_E_ndAjv1oXwTvnn4Q-8sNeYCMhLvukY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4Njc1/Mi0xMTYyMjY1ODc1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Zapp",
+      "title": "Heartbreaker (Part II)",
+      "release_title": "Zapp - Heartbreaker",
+      "year": "1983",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 1706317,
+      "rating_avg": 3.82,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/le1zwQ-fHWm-RrYqLIq00kNczwLml48XH5Ir1fkrPL4/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDYz/MTctMTMyNjU5NzYz/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rebirth Brass Band",
+      "title": "Lord, Lord, Lord, You've Sure Been Good To Me",
+      "release_title": "Rebirth Brass Band - Move Your Body",
+      "year": "2014",
+      "label": "Basin Street Records",
+      "country": "US",
+      "discogs_id": 6065145,
+      "rating_avg": 4.46,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/EdxX_h58rqxckDF9ILZe6BjmtM8a-bhzZGyim3Ep4Fg/rs:fit/g:sm/q:90/h:216/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNjUx/NDUtMTQxMDE2MTQx/OS0xNzg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Betty Davis",
+      "title": "Anti Love Song",
+      "release_title": "Betty Davis - Betty Davis",
+      "year": "2007",
+      "label": "Light In The Attic",
+      "country": "US",
+      "discogs_id": 7305685,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/yQkd7QR8Sw3w3TwkwC0wRMWbRp479e-K9psB9MJui7k/rs:fit/g:sm/q:90/h:600/w:374/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczMDU2/ODUtMTQzODQ2NjEx/NS02Mzg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Zapp",
+      "title": "Heartbreaker (Part I)",
+      "release_title": "Zapp - Heartbreaker",
+      "year": "1983",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 1706317,
+      "rating_avg": 3.82,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/le1zwQ-fHWm-RrYqLIq00kNczwLml48XH5Ir1fkrPL4/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDYz/MTctMTMyNjU5NzYz/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Anna Danes",
+      "title": "When You Were My King",
+      "release_title": "Anna Danes - Find Your Wings",
+      "year": "2016",
+      "label": "DLG Recordings",
+      "country": "US",
+      "discogs_id": 9550967,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/fB37TqHsQAxbSuW6tuZjM4ijmwbZrGyr5E1JZ_YZCpo/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1NTA5/NjctMTQ4MjU2MjIz/MS0zMjMyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Wind Parade",
+      "release_title": "Donald Byrd - Blue Breakbeats",
+      "year": "1998",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 5380471,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/2d-_cvjq_LzLXAfFIL175eVrppI0LGCnJEA7IPljm9w/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzODA0/NzEtMTU2Mjg1NDYw/MC02MzA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Windjammers",
+      "title": "Poor Sad Child Pt. 1",
+      "release_title": "Various - Bay Area Funk 2 (Funk And Soul From San Francisco, Oakland And The Bay Area)",
+      "year": "2006",
+      "label": "Luv N' Haight",
+      "country": "US",
+      "discogs_id": 741905,
+      "rating_avg": 4.19,
+      "rating_count": 26,
+      "cover_image": "https://i.discogs.com/Dcb5BAf9_dn8MvfQM9v58ynCs4RUIygZynSj3PEWMDU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MTkw/NS0xNjkyNTMwMzQw/LTgyNDUuanBlZw.jpeg"
+    },
+    {
+      "artist": "Anna Danes",
+      "title": "It's Crazy",
+      "release_title": "Anna Danes - Find Your Wings",
+      "year": "2016",
+      "label": "DLG Recordings",
+      "country": "US",
+      "discogs_id": 9550967,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/fB37TqHsQAxbSuW6tuZjM4ijmwbZrGyr5E1JZ_YZCpo/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1NTA5/NjctMTQ4MjU2MjIz/MS0zMjMyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "James Carter Quartet",
+      "title": "Baby Girl Blues",
+      "release_title": "James Carter Quartet - JC On The Set",
+      "year": "1994",
+      "label": "DIW",
+      "country": "US",
+      "discogs_id": 1315402,
+      "rating_avg": 4.24,
+      "rating_count": 25,
+      "cover_image": "https://i.discogs.com/Ac-e3YPlt5TTU6MrcUzFHo2imt4VOYUXwENEl3SWvrw/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTU0/MDItMTIwODk5NTU1/Mi5qcGVn.jpeg"
+    }
+  ]
+}
