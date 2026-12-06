@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "The Mystic Moods Orchestra",
+      "title": "Fallen Angel",
+      "release_title": "Mystic Moods* - Erogenous",
+      "year": "1996",
+      "label": "High Definition Surround",
+      "country": "US",
+      "discogs_id": 1965271,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/2JMs4ceSaLzJ6-t-nLd2RIgWQTXBpu9TyeSN5cEOMDo/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjUy/NzEtMTI1NTQ2MDIz/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ray Charles",
+      "title": "I'll Be Home",
+      "release_title": "Ray Charles - Live At The Montreux Jazz Festival",
+      "year": "2002",
+      "label": "Pioneer",
+      "country": "US",
+      "discogs_id": 10690854,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ZgjKFGvNf1Hh1oeD1hMDn8Jlddmd5NRCDUdzMW6djtM/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjkw/ODU0LTE1MDI0ODk4/NjktOTg1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ray Charles",
+      "title": "Game Number Nine",
+      "release_title": "Ray Charles - Game Number Nine / A Peace That We Never Before Could Enjoy",
+      "year": "1978",
+      "label": "Crossover Records",
+      "country": "US",
+      "discogs_id": 1474213,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/xOj26s9b6CCskGrYjf0aIqA_IxFJ10xVVbJ49KsDA8s/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzQy/MTMtMTM0OTUyNzAz/OC0xNjQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bill Summers & Summers Heat",
+      "title": "Drum Affair",
+      "release_title": "Bill Summers & Summers Heat - At The Concert / Drum Affair",
+      "year": "1982",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 4065901,
+      "rating_avg": 4.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/jzuUMGw5tpeHNRjddyuELujIjMpcDZ4dvopAT5j4GO4/rs:fit/g:sm/q:90/h:505/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNjU5/MDEtMTM2Mjc5ODE1/OS0zNTcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Boz Scaggs",
+      "title": "Sophisticated Lady",
+      "release_title": "Boz Scaggs - But Beautiful",
+      "year": "2003",
+      "label": "Gray Cat Records",
+      "country": "US",
+      "discogs_id": 14395708,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/oy42baGGFJ9apLVI4sD_YJQ3t6dSiCDk2fqAoY7wH9U/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mzk1/NzA4LTE1ODUwMTcy/MzQtOTExOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lee Ritenour",
+      "title": "Feel Like Makin’ Love",
+      "release_title": "Lee Ritenour - Lee Ritenour & His Gentle Thoughts",
+      "year": "1991",
+      "label": "JVC",
+      "country": "US",
+      "discogs_id": 37742430,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/uGCfNfYDPDSy4_SXhiZ1WNS6tYfh76gk-6r1_BVovUM/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzQy/NDMwLTE3ODI2NjMw/NTgtNTczNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Boz Scaggs",
+      "title": "For All We Know",
+      "release_title": "Boz Scaggs - But Beautiful",
+      "year": "2003",
+      "label": "Gray Cat Records",
+      "country": "US",
+      "discogs_id": 14395708,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/oy42baGGFJ9apLVI4sD_YJQ3t6dSiCDk2fqAoY7wH9U/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mzk1/NzA4LTE1ODUwMTcy/MzQtOTExOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mixed Company",
+      "title": "Pillow To Post (Harrd Dance)",
+      "release_title": "Mixed Company - Pillow To Post",
+      "year": "1988",
+      "label": "Tone Table Records",
+      "country": "US",
+      "discogs_id": 11011622,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/CnIRhy5R3mEsLl_HZCJWBEtsz287jLgoI9hd3B9Z2QQ/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDEx/NjIyLTE1MDgxOTEw/NzctMjEzMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "King Curtis",
+      "title": "Firefly",
+      "release_title": "King Curtis - Night Train",
+      "year": "1995",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 1328424,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/ldhFAyolJ_wdBpYkYnaAXRPqaZLYizOCYJloNJT3cdY/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjg0/MjQtMTQ0MzY2MjEw/NS00NDU1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jeff McCarthy",
+      "title": "I'll Be By Your Side",
+      "release_title": "Jeff McCarthy (3) - I'll Be By Your Side",
+      "year": "1985",
+      "label": "Tallulah Records",
+      "country": "US",
+      "discogs_id": 8251713,
+      "rating_avg": 4.0,
+      "rating_count": 4,
+      "cover_image": "https://st.discogs.com/9075befcbb41f41e61e743e52a7f5acf575a2dec/images/spacer.gif"
+    },
+    {
+      "artist": "The Mystic Moods Orchestra",
+      "title": "Midnight Snack",
+      "release_title": "Mystic Moods* - Erogenous",
+      "year": "1996",
+      "label": "High Definition Surround",
+      "country": "US",
+      "discogs_id": 1965271,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/2JMs4ceSaLzJ6-t-nLd2RIgWQTXBpu9TyeSN5cEOMDo/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjUy/NzEtMTI1NTQ2MDIz/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stanley Turrentine",
+      "title": "Shake",
+      "release_title": "Stanley Turrentine - Rough 'N' Tumble",
+      "year": "2000",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 1463352,
+      "rating_avg": 4.25,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/5Pdt9DFzfqz5qVry4sV2yp1tqqkFQFftyVWsbRS3vw4/rs:fit/g:sm/q:90/h:572/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjMz/NTItMTI0NTk1NjE1/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Naima",
+      "title": "Future Imperfect",
+      "release_title": "Naima (13) - Bye",
+      "year": "2016",
+      "label": "Cuneiform Records",
+      "country": "US",
+      "discogs_id": 9645801,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/Fnserpz_PYHaWnmujCu5Z-7dwnsfz5uIBKgHkH_A-4A/rs:fit/g:sm/q:90/h:442/w:493/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NDU4/MDEtMTU1NzczMjI4/MS03ODIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lanyard",
+      "title": "Realms Part 2",
+      "release_title": "Lanyard - Realms",
+      "year": "1997",
+      "label": "One Percent Records",
+      "country": "US",
+      "discogs_id": 15008777,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/_jJZ_CIRmX0k1OeGMozXM4Agbt_kRxA-yiHuqBZscFY/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDA4/Nzc3LTE1ODU0Mzk5/NzgtNDIxNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bill Summers & Summers Heat",
+      "title": "At The Concert",
+      "release_title": "Bill Summers & Summers Heat - At The Concert / Drum Affair",
+      "year": "1982",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 4065901,
+      "rating_avg": 4.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/jzuUMGw5tpeHNRjddyuELujIjMpcDZ4dvopAT5j4GO4/rs:fit/g:sm/q:90/h:505/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNjU5/MDEtMTM2Mjc5ODE1/OS0zNTcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lou Donaldson",
+      "title": "Peepin'",
+      "release_title": "Lou Donaldson - Mr. Shing-A-Ling",
+      "year": "1997",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 2637876,
+      "rating_avg": 4.27,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/WvQPZDDy-1dE_9KSQfLTbpcTx0EIv4L3EqPeoSsUccM/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mzc4/NzYtMTUwMTE5MTc0/NC03MDE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "King Curtis",
+      "title": "Easy-like",
+      "release_title": "King Curtis - Night Train",
+      "year": "1995",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 1328424,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/ldhFAyolJ_wdBpYkYnaAXRPqaZLYizOCYJloNJT3cdY/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjg0/MjQtMTQ0MzY2MjEw/NS00NDU1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lou Donaldson",
+      "title": "The Shadow Of Your Smile (Love Theme From \"The Sandpiper\")",
+      "release_title": "Lou Donaldson - Mr. Shing-A-Ling",
+      "year": "1997",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 2637876,
+      "rating_avg": 4.27,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/WvQPZDDy-1dE_9KSQfLTbpcTx0EIv4L3EqPeoSsUccM/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mzc4/NzYtMTUwMTE5MTc0/NC03MDE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jeff McCarthy",
+      "title": "I'll Be By Your Side (Instrumental)",
+      "release_title": "Jeff McCarthy (3) - I'll Be By Your Side",
+      "year": "1985",
+      "label": "Tallulah Records",
+      "country": "US",
+      "discogs_id": 8251713,
+      "rating_avg": 4.0,
+      "rating_count": 4,
+      "cover_image": "https://st.discogs.com/9075befcbb41f41e61e743e52a7f5acf575a2dec/images/spacer.gif"
+    },
+    {
+      "artist": "Mixed Company",
+      "title": "Pillow To Post (Instrumental)",
+      "release_title": "Mixed Company - Pillow To Post",
+      "year": "1988",
+      "label": "Tone Table Records",
+      "country": "US",
+      "discogs_id": 11011622,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/CnIRhy5R3mEsLl_HZCJWBEtsz287jLgoI9hd3B9Z2QQ/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDEx/NjIyLTE1MDgxOTEw/NzctMjEzMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pat Metheny",
+      "title": "Goin' Ahead",
+      "release_title": "Pat Metheny - 80/81",
+      "year": "1980",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 5537306,
+      "rating_avg": 4.1,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/ySma_3rbYjHsNedt7SmzML3ZBVV1I6hsYTHsw5qGv2A/rs:fit/g:sm/q:90/h:480/w:481/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1Mzcz/MDYtMTM5NTkzNzE1/Ni02NTA3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sadao Watanabe",
+      "title": "Turning Pages Of Wind",
+      "release_title": "Sadao Watanabe - Morning Island",
+      "year": "1986",
+      "label": "ProJazz",
+      "country": "US",
+      "discogs_id": 6731233,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/yBJAdT0LNcTNEm3xrGvj2Xv57TihQrcVX-UWSxuTOYA/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MzEy/MzMtMTQ1NTE4OTUx/Ni0yNDY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Circuit II",
+      "title": "Fool For You",
+      "release_title": "Circuit II - Fool For You",
+      "year": "1985",
+      "label": "Elektra",
+      "country": "US",
+      "discogs_id": 6351831,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/Y8EPS0cUyTDWfJHyr_UxMwYChi-WGSXD8IMdMJeRxh8/rs:fit/g:sm/q:90/h:600/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYzNTE4/MzEtMTQxNzk4ODgw/MC05NDk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ray Charles",
+      "title": "A Peace That We Never Before Could Enjoy",
+      "release_title": "Ray Charles - Game Number Nine / A Peace That We Never Before Could Enjoy",
+      "year": "1978",
+      "label": "Crossover Records",
+      "country": "US",
+      "discogs_id": 1474213,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/xOj26s9b6CCskGrYjf0aIqA_IxFJ10xVVbJ49KsDA8s/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzQy/MTMtMTM0OTUyNzAz/OC0xNjQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Mystic Moods Orchestra",
+      "title": "Get It While The Gettin' Is Good",
+      "release_title": "Mystic Moods* - Erogenous",
+      "year": "1996",
+      "label": "High Definition Surround",
+      "country": "US",
+      "discogs_id": 1965271,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/2JMs4ceSaLzJ6-t-nLd2RIgWQTXBpu9TyeSN5cEOMDo/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjUy/NzEtMTI1NTQ2MDIz/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Wayne Shorter",
+      "title": "Yamanja",
+      "release_title": "Wayne Shorter - Phantom Navigator",
+      "year": "1987",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 6717182,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ZETrn9fueYcjeMeUIfzxWGwRTto_KC0asZ2y7ppGFfk/rs:fit/g:sm/q:90/h:504/w:504/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MTcx/ODItMTQyNTIzMjQz/NS04MDE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stanley Turrentine",
+      "title": "Feeling Good",
+      "release_title": "Stanley Turrentine - Rough 'N' Tumble",
+      "year": "2000",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 1463352,
+      "rating_avg": 4.25,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/5Pdt9DFzfqz5qVry4sV2yp1tqqkFQFftyVWsbRS3vw4/rs:fit/g:sm/q:90/h:572/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjMz/NTItMTI0NTk1NjE1/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lanyard",
+      "title": "Realms Part 1",
+      "release_title": "Lanyard - Realms",
+      "year": "1997",
+      "label": "One Percent Records",
+      "country": "US",
+      "discogs_id": 15008777,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/_jJZ_CIRmX0k1OeGMozXM4Agbt_kRxA-yiHuqBZscFY/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDA4/Nzc3LTE1ODU0Mzk5/NzgtNDIxNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "King Curtis",
+      "title": "The Party Time Twist",
+      "release_title": "King Curtis - Night Train",
+      "year": "1995",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 1328424,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/ldhFAyolJ_wdBpYkYnaAXRPqaZLYizOCYJloNJT3cdY/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjg0/MjQtMTQ0MzY2MjEw/NS00NDU1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lou Donaldson",
+      "title": "Ode To Billie Joe",
+      "release_title": "Lou Donaldson - Mr. Shing-A-Ling",
+      "year": "1997",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 2637876,
+      "rating_avg": 4.27,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/WvQPZDDy-1dE_9KSQfLTbpcTx0EIv4L3EqPeoSsUccM/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mzc4/NzYtMTUwMTE5MTc0/NC03MDE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pat Metheny",
+      "title": "Turnaround",
+      "release_title": "Pat Metheny - 80/81",
+      "year": "1980",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 5537306,
+      "rating_avg": 4.1,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/ySma_3rbYjHsNedt7SmzML3ZBVV1I6hsYTHsw5qGv2A/rs:fit/g:sm/q:90/h:480/w:481/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1Mzcz/MDYtMTM5NTkzNzE1/Ni02NTA3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Mystic Moods Orchestra",
+      "title": "Any Way You Want It",
+      "release_title": "Mystic Moods* - Erogenous",
+      "year": "1996",
+      "label": "High Definition Surround",
+      "country": "US",
+      "discogs_id": 1965271,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/2JMs4ceSaLzJ6-t-nLd2RIgWQTXBpu9TyeSN5cEOMDo/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjUy/NzEtMTI1NTQ2MDIz/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lee Ritenour",
+      "title": "Gentle Thoughts",
+      "release_title": "Lee Ritenour - Lee Ritenour & His Gentle Thoughts",
+      "year": "1991",
+      "label": "JVC",
+      "country": "US",
+      "discogs_id": 37742430,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/uGCfNfYDPDSy4_SXhiZ1WNS6tYfh76gk-6r1_BVovUM/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzQy/NDMwLTE3ODI2NjMw/NTgtNTczNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pat Metheny",
+      "title": "The Bat",
+      "release_title": "Pat Metheny - 80/81",
+      "year": "1980",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 5537306,
+      "rating_avg": 4.1,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/ySma_3rbYjHsNedt7SmzML3ZBVV1I6hsYTHsw5qGv2A/rs:fit/g:sm/q:90/h:480/w:481/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1Mzcz/MDYtMTM5NTkzNzE1/Ni02NTA3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Wayne Shorter",
+      "title": "Condition Red",
+      "release_title": "Wayne Shorter - Phantom Navigator",
+      "year": "1987",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 6717182,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ZETrn9fueYcjeMeUIfzxWGwRTto_KC0asZ2y7ppGFfk/rs:fit/g:sm/q:90/h:504/w:504/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MTcx/ODItMTQyNTIzMjQz/NS04MDE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sadao Watanabe",
+      "title": "Samba Do Marcos",
+      "release_title": "Sadao Watanabe - Morning Island",
+      "year": "1986",
+      "label": "ProJazz",
+      "country": "US",
+      "discogs_id": 6731233,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/yBJAdT0LNcTNEm3xrGvj2Xv57TihQrcVX-UWSxuTOYA/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MzEy/MzMtMTQ1NTE4OTUx/Ni0yNDY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Boz Scaggs",
+      "title": "But Beautiful",
+      "release_title": "Boz Scaggs - But Beautiful",
+      "year": "2003",
+      "label": "Gray Cat Records",
+      "country": "US",
+      "discogs_id": 14395708,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/oy42baGGFJ9apLVI4sD_YJQ3t6dSiCDk2fqAoY7wH9U/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mzk1/NzA4LTE1ODUwMTcy/MzQtOTExOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mixed Company",
+      "title": "Pillow To Post (Radio Play)",
+      "release_title": "Mixed Company - Pillow To Post",
+      "year": "1988",
+      "label": "Tone Table Records",
+      "country": "US",
+      "discogs_id": 11011622,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/CnIRhy5R3mEsLl_HZCJWBEtsz287jLgoI9hd3B9Z2QQ/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDEx/NjIyLTE1MDgxOTEw/NzctMjEzMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ray Charles",
+      "title": "Do It To Me Now (Rayettes Intro)",
+      "release_title": "Ray Charles - Live At The Montreux Jazz Festival",
+      "year": "2002",
+      "label": "Pioneer",
+      "country": "US",
+      "discogs_id": 10690854,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ZgjKFGvNf1Hh1oeD1hMDn8Jlddmd5NRCDUdzMW6djtM/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjkw/ODU0LTE1MDI0ODk4/NjktOTg1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Naima",
+      "title": "Animal Chin",
+      "release_title": "Naima (13) - Bye",
+      "year": "2016",
+      "label": "Cuneiform Records",
+      "country": "US",
+      "discogs_id": 9645801,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/Fnserpz_PYHaWnmujCu5Z-7dwnsfz5uIBKgHkH_A-4A/rs:fit/g:sm/q:90/h:442/w:493/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2NDU4/MDEtMTU1NzczMjI4/MS03ODIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sadao Watanabe",
+      "title": "Inner Balance",
+      "release_title": "Sadao Watanabe - Morning Island",
+      "year": "1986",
+      "label": "ProJazz",
+      "country": "US",
+      "discogs_id": 6731233,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/yBJAdT0LNcTNEm3xrGvj2Xv57TihQrcVX-UWSxuTOYA/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MzEy/MzMtMTQ1NTE4OTUx/Ni0yNDY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ray Charles",
+      "title": "Watch Them Dogs",
+      "release_title": "Ray Charles - Live At The Montreux Jazz Festival",
+      "year": "2002",
+      "label": "Pioneer",
+      "country": "US",
+      "discogs_id": 10690854,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ZgjKFGvNf1Hh1oeD1hMDn8Jlddmd5NRCDUdzMW6djtM/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjkw/ODU0LTE1MDI0ODk4/NjktOTg1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Wayne Shorter",
+      "title": "Remote Control",
+      "release_title": "Wayne Shorter - Phantom Navigator",
+      "year": "1987",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 6717182,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ZETrn9fueYcjeMeUIfzxWGwRTto_KC0asZ2y7ppGFfk/rs:fit/g:sm/q:90/h:504/w:504/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MTcx/ODItMTQyNTIzMjQz/NS04MDE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lee Ritenour",
+      "title": "Captain Caribe - Getaway",
+      "release_title": "Lee Ritenour - Lee Ritenour & His Gentle Thoughts",
+      "year": "1991",
+      "label": "JVC",
+      "country": "US",
+      "discogs_id": 37742430,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/uGCfNfYDPDSy4_SXhiZ1WNS6tYfh76gk-6r1_BVovUM/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzQy/NDMwLTE3ODI2NjMw/NTgtNTczNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "King Curtis",
+      "title": "Fever",
+      "release_title": "King Curtis - Night Train",
+      "year": "1995",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 1328424,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/ldhFAyolJ_wdBpYkYnaAXRPqaZLYizOCYJloNJT3cdY/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjg0/MjQtMTQ0MzY2MjEw/NS00NDU1LmpwZWc.jpeg"
+    }
+  ]
+}
