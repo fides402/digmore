@@ -1,0 +1,398 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-0",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": ""
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1970,
+    "year_to": 2016,
+    "target": 10,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": false,
+    "coverage": {
+      "artists_asked": 40,
+      "artists_found": 37,
+      "fresh_lookups": 0,
+      "styles_considered": 108
+    }
+  },
+  "results": [
+    {
+      "artist": "Joshua Redman",
+      "title": "Make Sure You're Sure",
+      "release_title": "Joshua Redman - Wish",
+      "year": "1993",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 530401,
+      "rating_avg": 4.3,
+      "rating_count": 64,
+      "cover_image": "https://i.discogs.com/LrFQGLD3Z9iBXg1ZyaWsqo9aEa66StdiNReBGS3Zpoc/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMDQw/MS0xNDc1MzU1MTI1/LTE4NTguanBlZw.jpeg"
+    },
+    {
+      "artist": "Erskine Hawkins And His Orchestra",
+      "title": "Midnight Stroll",
+      "release_title": "Various - Big Band Jazz (From The Beginnings To The Fifties)",
+      "year": "1983",
+      "label": "Smithsonian Collection",
+      "country": "US",
+      "discogs_id": 4557252,
+      "rating_avg": 4.47,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/nbwfQVnr87ODeF0lvenwgPjUP1jYOnKS7RKaUTlOz58/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NTcy/NTItMTQ3MzA0Nzk2/Ni03MzkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pat Metheny Group",
+      "title": "San Lorenzo",
+      "release_title": "Pat Metheny Group - Pat Metheny Group",
+      "year": "1978",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 19068664,
+      "rating_avg": 4.67,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/2MOf9R9WPXeJEBnFP1BJBP5KxuRHDSh3b2u6hgvn1KQ/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDY4/NjY0LTE2MjMxODQ0/MzMtODgwMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Louis Armstrong",
+      "title": "I Still Get Jealous",
+      "release_title": "Louis Armstrong - The Best Of Louis Armstrong",
+      "year": "1999",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 3191847,
+      "rating_avg": 4.21,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/0PgFG-WWpidyPR3JvSjUTrrwb9HeXZdhzlVi5ezis0s/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTE4/NDctMTM2Njg2MDAz/MC04ODE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Booker Little",
+      "title": "Moods In Free Time",
+      "release_title": "Booker Little - Out Front",
+      "year": "1978",
+      "label": "Barnaby Records",
+      "country": "US",
+      "discogs_id": 2872958,
+      "rating_avg": 4.47,
+      "rating_count": 60,
+      "cover_image": "https://i.discogs.com/ZZZE2r9d-cQDY_QHl3xLUrtaLW3PgdFixARRwJziKIc/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzI5/NTgtMTMxNDM1ODA5/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kurt Rosenwinkel",
+      "title": "All Way To Rajasthan",
+      "release_title": "Kurt Rosenwinkel - Heartcore",
+      "year": "2003",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 4771879,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/hsLgfzuxu4YtmeKNj0JZ-SHJBYufBS20zPSWSyatbqk/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NzE4/NzktMTcxODc0NTEx/NC05NjIxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dave Weckl",
+      "title": "Hard-Wired",
+      "release_title": "Dave Weckl - Hard-Wired",
+      "year": "1994",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 38272626,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/9075befcbb41f41e61e743e52a7f5acf575a2dec/images/spacer.gif"
+    },
+    {
+      "artist": "John Klemmer",
+      "title": "How Cum Ya Gotta Rip Off Your Brothers?",
+      "release_title": "John Klemmer - Magic And Movement",
+      "year": "1974",
+      "label": "ABC Impulse!",
+      "country": "US",
+      "discogs_id": 1185113,
+      "rating_avg": 4.24,
+      "rating_count": 62,
+      "cover_image": "https://i.discogs.com/MO6fwh25B1N2b6pxwGEDrPrNgszHi6oBXGfUjbDSZ3A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODUx/MTMtMTQ0MzE5NjMx/NC05NjE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jimmy Smith",
+      "title": "Root Down (And Get It)",
+      "release_title": "Jimmy Smith - Root Down (Jimmy Smith Live!)",
+      "year": "1972",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 8180585,
+      "rating_avg": 4.44,
+      "rating_count": 18,
+      "cover_image": "https://i.discogs.com/a-skkf7CR8oi6fXXty3JwUxwVSUoZubzqqX5-5ju1zY/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxODA1/ODUtMTQ1NjY1Mjc0/OS01NDM0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Louis Armstrong",
+      "title": "A Kiss To Build A Dream On",
+      "release_title": "Louis Armstrong - The Best Of Louis Armstrong",
+      "year": "1999",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 3191847,
+      "rating_avg": 4.21,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/0PgFG-WWpidyPR3JvSjUTrrwb9HeXZdhzlVi5ezis0s/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTE4/NDctMTM2Njg2MDAz/MC04ODE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pat Metheny Group",
+      "title": "Jaco",
+      "release_title": "Pat Metheny Group - Pat Metheny Group",
+      "year": "1978",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 19068664,
+      "rating_avg": 4.67,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/2MOf9R9WPXeJEBnFP1BJBP5KxuRHDSh3b2u6hgvn1KQ/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDY4/NjY0LTE2MjMxODQ0/MzMtODgwMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Booker Little",
+      "title": "A New Day",
+      "release_title": "Booker Little - Out Front",
+      "year": "1978",
+      "label": "Barnaby Records",
+      "country": "US",
+      "discogs_id": 2872958,
+      "rating_avg": 4.47,
+      "rating_count": 60,
+      "cover_image": "https://i.discogs.com/ZZZE2r9d-cQDY_QHl3xLUrtaLW3PgdFixARRwJziKIc/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NzI5/NTgtMTMxNDM1ODA5/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Joshua Redman",
+      "title": "Soul Dance",
+      "release_title": "Joshua Redman - Wish",
+      "year": "1993",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 530401,
+      "rating_avg": 4.3,
+      "rating_count": 64,
+      "cover_image": "https://i.discogs.com/LrFQGLD3Z9iBXg1ZyaWsqo9aEa66StdiNReBGS3Zpoc/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMDQw/MS0xNDc1MzU1MTI1/LTE4NTguanBlZw.jpeg"
+    },
+    {
+      "artist": "Joe Farrell",
+      "title": "Animal",
+      "release_title": "Joe Farrell - Canned Funk",
+      "year": "1975",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 28385911,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/qOJVtLj8cpWamqfQLyPCzwlD9A54YFwmskO_w64YEkA/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzg1/OTExLTE2OTU2ODM5/ODgtNDg3Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Oakdale-Bohemia RD. JR. H.S. Ensemble 1971-1972",
+      "title": "Cobalt",
+      "release_title": "Oakdale-Bohemia RD. JR. H.S. Ensemble 1971-1972 - Jazz In The Junior H.S.",
+      "year": "1972",
+      "label": "Sound by St. James, Inc.",
+      "country": "US",
+      "discogs_id": 25272817,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/9F1t_LxKcmzVFYiH8oR2HFN0btBMrJEXWLZmyDxhjzs/rs:fit/g:sm/q:90/h:600/w:580/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mjcy/ODE3LTE2NjkzNDM4/MDQtMTE0OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Straight Ahead",
+      "title": "7 Minutes 2-4",
+      "release_title": "Straight Ahead (2) - Look Straight Ahead",
+      "year": "1992",
+      "label": "Atlantic Jazz",
+      "country": "US",
+      "discogs_id": 32875338,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/3Ujik0mZo-mtovTLpy5QZJWP2-kSGXOrk55o4vPiF9Q/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyODc1/MzM4LTE3MzcxNzQ3/OTktODAwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mark Egan & Bill Evans & Mitchel Forman & Vinnie Colaiuta",
+      "title": "Gargoyle",
+      "release_title": "Mark Egan Featuring Bill Evans (3), Mitch Forman*, Vinnie Colaiuta - Truth Be Told",
+      "year": "2010",
+      "label": "Wavetone Records",
+      "country": "US",
+      "discogs_id": 5100410,
+      "rating_avg": 4.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/sndZF10dY2zsRBNQF47sr35Zj_aL79B1A1hdyqWC0JY/rs:fit/g:sm/q:90/h:450/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMDA0/MTAtMTQwNTE5NDQ2/MC02MDUwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Azar Lawrence",
+      "title": "Novo Ano",
+      "release_title": "Azar Lawrence - Summer Solstice",
+      "year": "1975",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 1309139,
+      "rating_avg": 4.5,
+      "rating_count": 54,
+      "cover_image": "https://i.discogs.com/hO1h77uqRZjtseqchmn6or0Q-4U9r0DSso1mZijJ2uw/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDkx/MzktMTUyMTUwNzcx/OS0yODAzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jimmy Smith",
+      "title": "After Hours",
+      "release_title": "Jimmy Smith - Root Down (Jimmy Smith Live!)",
+      "year": "1972",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 8180585,
+      "rating_avg": 4.44,
+      "rating_count": 18,
+      "cover_image": "https://i.discogs.com/a-skkf7CR8oi6fXXty3JwUxwVSUoZubzqqX5-5ju1zY/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxODA1/ODUtMTQ1NjY1Mjc0/OS01NDM0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dave Weckl",
+      "title": "Where's Tom?",
+      "release_title": "Dave Weckl - Hard-Wired",
+      "year": "1994",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 38272626,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/9075befcbb41f41e61e743e52a7f5acf575a2dec/images/spacer.gif"
+    },
+    {
+      "artist": "Mark Egan & Bill Evans & Mitchel Forman & Vinnie Colaiuta",
+      "title": "Blue Launch",
+      "release_title": "Mark Egan Featuring Bill Evans (3), Mitch Forman*, Vinnie Colaiuta - Truth Be Told",
+      "year": "2010",
+      "label": "Wavetone Records",
+      "country": "US",
+      "discogs_id": 5100410,
+      "rating_avg": 4.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/sndZF10dY2zsRBNQF47sr35Zj_aL79B1A1hdyqWC0JY/rs:fit/g:sm/q:90/h:450/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMDA0/MTAtMTQwNTE5NDQ2/MC02MDUwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Crusaders",
+      "title": "Hallucinate",
+      "release_title": "The Crusaders - Chain Reaction",
+      "year": "1978",
+      "label": "Mobile Fidelity Sound Lab",
+      "country": "US",
+      "discogs_id": 2446103,
+      "rating_avg": 4.26,
+      "rating_count": 110,
+      "cover_image": "https://i.discogs.com/D6yxLuI9omr2YW5PYdLEyz2B92-G7Yz0VmML--W68DQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDYx/MDMtMTI4NDQ5MjM1/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Azar Lawrence",
+      "title": "From The Point Of Light",
+      "release_title": "Azar Lawrence - Summer Solstice",
+      "year": "1975",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 1309139,
+      "rating_avg": 4.5,
+      "rating_count": 54,
+      "cover_image": "https://i.discogs.com/hO1h77uqRZjtseqchmn6or0Q-4U9r0DSso1mZijJ2uw/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDkx/MzktMTUyMTUwNzcx/OS0yODAzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "George Zack",
+      "title": "In The Barrel Pt. 1",
+      "release_title": "Various - The Complete Commodore Jazz Recordings Volume II",
+      "year": "1989",
+      "label": "Mosaic Records",
+      "country": "US",
+      "discogs_id": 8460405,
+      "rating_avg": 4.78,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/dtIpUT3RnBv8hbwNRJfjEhxmHMvZlO4fBglnMsfVt68/rs:fit/g:sm/q:90/h:300/w:291/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0NjA0/MDUtMTQ2MjA0ODg3/MS0zODg5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Oakdale-Bohemia RD. JR. H.S. Ensemble 1971-1972",
+      "title": "Peace On Earth",
+      "release_title": "Oakdale-Bohemia RD. JR. H.S. Ensemble 1971-1972 - Jazz In The Junior H.S.",
+      "year": "1972",
+      "label": "Sound by St. James, Inc.",
+      "country": "US",
+      "discogs_id": 25272817,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/9F1t_LxKcmzVFYiH8oR2HFN0btBMrJEXWLZmyDxhjzs/rs:fit/g:sm/q:90/h:600/w:580/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mjcy/ODE3LTE2NjkzNDM4/MDQtMTE0OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Glen Gray & The Casa Loma Orchestra",
+      "title": "Casa Loma Stomp",
+      "release_title": "Various - Big Band Jazz (From The Beginnings To The Fifties)",
+      "year": "1983",
+      "label": "Smithsonian Collection",
+      "country": "US",
+      "discogs_id": 4557252,
+      "rating_avg": 4.47,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/nbwfQVnr87ODeF0lvenwgPjUP1jYOnKS7RKaUTlOz58/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NTcy/NTItMTQ3MzA0Nzk2/Ni03MzkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dave Weckl",
+      "title": "Afrique",
+      "release_title": "Dave Weckl - Hard-Wired",
+      "year": "1994",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 38272626,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/9075befcbb41f41e61e743e52a7f5acf575a2dec/images/spacer.gif"
+    },
+    {
+      "artist": "Weather Report",
+      "title": "Nubian Sundance",
+      "release_title": "Weather Report - Mysterious Traveller",
+      "year": "1984",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 15957001,
+      "rating_avg": 4.6,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/IzcVRzB7YPbvsDpf_25R13w6XnfrK060gCBllsxAS2c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTU3/MDAxLTE3NzIyMjQ0/MDEtOTIyNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Crusaders",
+      "title": "Mellow Out",
+      "release_title": "The Crusaders - Chain Reaction",
+      "year": "1978",
+      "label": "Mobile Fidelity Sound Lab",
+      "country": "US",
+      "discogs_id": 2446103,
+      "rating_avg": 4.26,
+      "rating_count": 110,
+      "cover_image": "https://i.discogs.com/D6yxLuI9omr2YW5PYdLEyz2B92-G7Yz0VmML--W68DQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDYx/MDMtMTI4NDQ5MjM1/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Louis Armstrong",
+      "title": "Cabaret",
+      "release_title": "Louis Armstrong - The Best Of Louis Armstrong",
+      "year": "1999",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 3191847,
+      "rating_avg": 4.21,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/0PgFG-WWpidyPR3JvSjUTrrwb9HeXZdhzlVi5ezis0s/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxOTE4/NDctMTM2Njg2MDAz/MC04ODE0LmpwZWc.jpeg"
+    }
+  ]
+}
