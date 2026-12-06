@@ -1,0 +1,406 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-2",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Latin Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      }
+    ],
+    "countries": [
+      "Italy"
+    ],
+    "year_from": 1966,
+    "year_to": 2020,
+    "target": 10,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": false,
+    "coverage": {
+      "artists_asked": 20,
+      "artists_found": 18,
+      "fresh_lookups": 0,
+      "styles_considered": 84
+    }
+  },
+  "results": [
+    {
+      "artist": "João Gilberto & Astrud Gilberto & Stan Getz",
+      "title": "Samba De Minha Terra",
+      "release_title": "João* & Astrud Gilberto Meet Stan Getz - João & Astrud Gilberto Meet Stan Getz",
+      "year": "1988",
+      "label": "The Entertainers",
+      "country": "Italy",
+      "discogs_id": 13107836,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/_SHLA2Uyzbp2nW9uPW7aZBlk6kYzjPJT0ZnsMHtzl4Q/rs:fit/g:sm/q:90/h:600/w:386/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTA3/ODM2LTE1NDgyNzkx/NDgtOTA0Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "João Gilberto & Astrud Gilberto & Stan Getz",
+      "title": "Only Trust Your Heart",
+      "release_title": "João* & Astrud Gilberto Meet Stan Getz - João & Astrud Gilberto Meet Stan Getz",
+      "year": "1988",
+      "label": "The Entertainers",
+      "country": "Italy",
+      "discogs_id": 13107836,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/_SHLA2Uyzbp2nW9uPW7aZBlk6kYzjPJT0ZnsMHtzl4Q/rs:fit/g:sm/q:90/h:600/w:386/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTA3/ODM2LTE1NDgyNzkx/NDgtOTA0Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Various",
+      "title": "Leaving West",
+      "release_title": "Various - California Concert - The Hollywood Palladium",
+      "year": "1980",
+      "label": "Record Bazaar",
+      "country": "Italy",
+      "discogs_id": 1311966,
+      "rating_avg": 4.6,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/Ze_W0rTMOw9qhlgjJ-vzUg8Nuo9lqb_8p3ESmqMvuTg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTE5/NjYtMTU4NzU2OTUz/MS03ODUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Hank Marr",
+      "title": "The Squash",
+      "release_title": "Various - Rare Tunes Chapter Four \"From Latin... To Jazz Dance\"",
+      "year": "1995",
+      "label": "Rare Groove Recordings",
+      "country": "Italy",
+      "discogs_id": 2437704,
+      "rating_avg": 4.17,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/sRfR2aqJBzJT4paY29Jl0gHfXYMmboDOIhlKKkCCSGg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mzc3/MDQtMTQ2NDk1OTc0/NC0yNTUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ray Mantilla",
+      "title": "Mantilla's Blues",
+      "release_title": "Ray Mantilla - Ray Mantilla",
+      "year": "2019",
+      "label": "Red Record",
+      "country": "Italy",
+      "discogs_id": 16278232,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/OYP2ziOZIBTL93GTOorobYJlFtq2RDjinLoZO3vwD8Y/rs:fit/g:sm/q:90/h:515/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Mjc4/MjMyLTE2NDY5MjUw/MTAtNDAxNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Al Di Meola & John McLaughlin & Paco De Lucía",
+      "title": "Guardian Angel",
+      "release_title": "Al Di Meola, John McLaughlin, Paco De Lucía - Friday Night In San Francisco Live",
+      "year": "1981",
+      "label": "Philips",
+      "country": "Italy",
+      "discogs_id": 6523046,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/_pqbE_Qq7P7jIhEuH9CSP493QuRIzE25GF4gm5HUwJc/rs:fit/g:sm/q:90/h:600/w:391/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MjMw/NDYtMTU3OTExNjY5/NS0xNzIxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Natalie Cole",
+      "title": "La Costa",
+      "release_title": "Nick The Nightfly - Stretch - New Visions & Jazz With Nick The Nightfly",
+      "year": "1998",
+      "label": "EMI",
+      "country": "Italy",
+      "discogs_id": 15696430,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/PIK2SllcToILFci3pnm0er0ndbs42EZdbrCuMxWLZVE/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Njk2/NDMwLTE1OTYxMTk5/OTgtMjI3Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Al Di Meola & John McLaughlin & Paco De Lucía",
+      "title": "Short Tales Of The Black Forest",
+      "release_title": "Al Di Meola, John McLaughlin, Paco De Lucía - Friday Night In San Francisco Live",
+      "year": "1981",
+      "label": "Philips",
+      "country": "Italy",
+      "discogs_id": 6523046,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/_pqbE_Qq7P7jIhEuH9CSP493QuRIzE25GF4gm5HUwJc/rs:fit/g:sm/q:90/h:600/w:391/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MjMw/NDYtMTU3OTExNjY5/NS0xNzIxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "João Gilberto & Astrud Gilberto & Stan Getz",
+      "title": "Um Abraco No Bonfa",
+      "release_title": "João* & Astrud Gilberto Meet Stan Getz - João & Astrud Gilberto Meet Stan Getz",
+      "year": "1988",
+      "label": "The Entertainers",
+      "country": "Italy",
+      "discogs_id": 13107836,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/_SHLA2Uyzbp2nW9uPW7aZBlk6kYzjPJT0ZnsMHtzl4Q/rs:fit/g:sm/q:90/h:600/w:386/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTA3/ODM2LTE1NDgyNzkx/NDgtOTA0Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stan Getz & João Gilberto & Astrud Gilberto & Antonio Carlos Jobim",
+      "title": "O Grande Amor",
+      "release_title": "Stan Getz / Joao Gilberto* Featuring Astrud Gilberto / Antonio Carlos Jobim - Getz / Gilberto",
+      "year": "1968",
+      "label": "Verve Records",
+      "country": "Italy",
+      "discogs_id": 12690286,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/aJkzbEtRN5ECR7X_-JXa8Vr21V1I7girSHBo0RhCPrI/rs:fit/g:sm/q:90/h:600/w:372/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjkw/Mjg2LTE1NDAxMjA0/NzctODUyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jimmy Smith",
+      "title": "Who's Afraid Of Virginia Woolf? (Part. 2)",
+      "release_title": "Various - Rare Tunes Chapter Four \"From Latin... To Jazz Dance\"",
+      "year": "1995",
+      "label": "Rare Groove Recordings",
+      "country": "Italy",
+      "discogs_id": 2437704,
+      "rating_avg": 4.17,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/sRfR2aqJBzJT4paY29Jl0gHfXYMmboDOIhlKKkCCSGg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mzc3/MDQtMTQ2NDk1OTc0/NC0yNTUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Baden Powell",
+      "title": "Deixa",
+      "release_title": "Irio De Paula Trio - Samba Jazz",
+      "year": "2007",
+      "label": "Azzurra Music",
+      "country": "Italy",
+      "discogs_id": 25486183,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/SWn8Rz6oRfuVgzCg7I9eF3YqnlJZCgfxVpo-FjPIhlo/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NDg2/MTgzLTE2NzEyMjg5/OTMtMTM1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Midnight Lilacs",
+      "title": "Jurame",
+      "release_title": "Midnight Lilacs - Midnight Lilacs + Marc Ribot",
+      "year": "2013",
+      "label": "Tannen Records",
+      "country": "Italy",
+      "discogs_id": 4506644,
+      "rating_avg": 4.57,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/Hv5CUIj7zKbplAn7yaS5IvoZ0mTeMnTub9d7RQLmp5o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MDY2/NDQtMTM2NjgyMTUz/MS05MjQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Patrizia Di Malta",
+      "title": "Come La Notte",
+      "release_title": "Nick The Nightfly - Stretch - New Visions & Jazz With Nick The Nightfly",
+      "year": "1998",
+      "label": "EMI",
+      "country": "Italy",
+      "discogs_id": 15696430,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/PIK2SllcToILFci3pnm0er0ndbs42EZdbrCuMxWLZVE/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Njk2/NDMwLTE1OTYxMTk5/OTgtMjI3Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stan Getz & Luiz Bonfá & Maria Toledo",
+      "title": "Um Abraco No Getz (A Tribute To Getz)",
+      "release_title": "Stan Getz, Luiz Bonfa* Featuring Maria Toledo - Jazz Samba Encore!",
+      "year": "1969",
+      "label": "Verve Records",
+      "country": "Italy",
+      "discogs_id": 4074166,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/G3CqrsW_cfAMvEbti0-5JDPte3YKl2ZH7KQ7oQuJDRc/rs:fit/g:sm/q:90/h:482/w:501/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNzQx/NjYtMTM1NDM3MDAy/NC0xMzE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mark Murphy",
+      "title": "Milestones",
+      "release_title": "Various - Rare Tunes Chapter Four \"From Latin... To Jazz Dance\"",
+      "year": "1995",
+      "label": "Rare Groove Recordings",
+      "country": "Italy",
+      "discogs_id": 2437704,
+      "rating_avg": 4.17,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/sRfR2aqJBzJT4paY29Jl0gHfXYMmboDOIhlKKkCCSGg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mzc3/MDQtMTQ2NDk1OTc0/NC0yNTUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Herbie Mann",
+      "title": "Chain Of Fools",
+      "release_title": "Herbie Mann - Memphis Underground",
+      "year": "1969",
+      "label": "Atlantic",
+      "country": "Italy",
+      "discogs_id": 3503145,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/xu9acMieZe83xJlUxiyQqC8pDEfnGvYUsW4JFYfkWHY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDMx/NDUtMTQxOTYzMTU2/OS02OTA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Toco",
+      "title": "Bate",
+      "release_title": "Toco - Memoria",
+      "year": "2014",
+      "label": "Schema",
+      "country": "Italy",
+      "discogs_id": 5952321,
+      "rating_avg": 4.58,
+      "rating_count": 24,
+      "cover_image": "https://i.discogs.com/JQzVBc8jTHEg8DJkTDgOnJmkX8Ij4S_aV1wKkaPVVZU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTIz/MjEtMTY3MjEzMTE3/OS0zNjU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Various",
+      "title": "Red Clay (Part 2)",
+      "release_title": "Various - California Concert - The Hollywood Palladium",
+      "year": "1980",
+      "label": "Record Bazaar",
+      "country": "Italy",
+      "discogs_id": 1311966,
+      "rating_avg": 4.6,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/Ze_W0rTMOw9qhlgjJ-vzUg8Nuo9lqb_8p3ESmqMvuTg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTE5/NjYtMTU4NzU2OTUz/MS03ODUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ray Mantilla",
+      "title": "Ella Dunham",
+      "release_title": "Ray Mantilla - Ray Mantilla",
+      "year": "2019",
+      "label": "Red Record",
+      "country": "Italy",
+      "discogs_id": 16278232,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/OYP2ziOZIBTL93GTOorobYJlFtq2RDjinLoZO3vwD8Y/rs:fit/g:sm/q:90/h:515/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Mjc4/MjMyLTE2NDY5MjUw/MTAtNDAxNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Herbie Mann",
+      "title": "New Orleans",
+      "release_title": "Herbie Mann - Memphis Underground",
+      "year": "1969",
+      "label": "Atlantic",
+      "country": "Italy",
+      "discogs_id": 3503145,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/xu9acMieZe83xJlUxiyQqC8pDEfnGvYUsW4JFYfkWHY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDMx/NDUtMTQxOTYzMTU2/OS02OTA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eumir Deodato",
+      "title": "Baubles, Bangles And Beads",
+      "release_title": "Deodato* - Prelude",
+      "year": "1980",
+      "label": "Record Bazaar",
+      "country": "Italy",
+      "discogs_id": 26311181,
+      "rating_avg": 4.75,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/BBYb9GYm4lu_W6fXP_1HHqWuM45eIGOQSPrO-ndade0/rs:fit/g:sm/q:90/h:521/w:537/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MzEx/MTgxLTE2NzgwMTU1/OTYtNzg5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Toco",
+      "title": "Divino",
+      "release_title": "Toco - Memoria",
+      "year": "2014",
+      "label": "Schema",
+      "country": "Italy",
+      "discogs_id": 5952321,
+      "rating_avg": 4.58,
+      "rating_count": 24,
+      "cover_image": "https://i.discogs.com/JQzVBc8jTHEg8DJkTDgOnJmkX8Ij4S_aV1wKkaPVVZU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NTIz/MjEtMTY3MjEzMTE3/OS0zNjU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Midnight Lilacs",
+      "title": "Beranche",
+      "release_title": "Midnight Lilacs - Midnight Lilacs + Marc Ribot",
+      "year": "2013",
+      "label": "Tannen Records",
+      "country": "Italy",
+      "discogs_id": 4506644,
+      "rating_avg": 4.57,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/Hv5CUIj7zKbplAn7yaS5IvoZ0mTeMnTub9d7RQLmp5o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MDY2/NDQtMTM2NjgyMTUz/MS05MjQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eumir Deodato",
+      "title": "Spirit Of Summer",
+      "release_title": "Deodato* - Prelude",
+      "year": "1980",
+      "label": "Record Bazaar",
+      "country": "Italy",
+      "discogs_id": 26311181,
+      "rating_avg": 4.75,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/BBYb9GYm4lu_W6fXP_1HHqWuM45eIGOQSPrO-ndade0/rs:fit/g:sm/q:90/h:521/w:537/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MzEx/MTgxLTE2NzgwMTU1/OTYtNzg5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stan Getz & Luiz Bonfá & Maria Toledo",
+      "title": "Menina Flor",
+      "release_title": "Stan Getz, Luiz Bonfa* Featuring Maria Toledo - Jazz Samba Encore!",
+      "year": "1969",
+      "label": "Verve Records",
+      "country": "Italy",
+      "discogs_id": 4074166,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/G3CqrsW_cfAMvEbti0-5JDPte3YKl2ZH7KQ7oQuJDRc/rs:fit/g:sm/q:90/h:482/w:501/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNzQx/NjYtMTM1NDM3MDAy/NC0xMzE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stan Getz & Luiz Bonfá & Maria Toledo",
+      "title": "So Danco Samba",
+      "release_title": "Stan Getz, Luiz Bonfa* Featuring Maria Toledo - Jazz Samba Encore!",
+      "year": "1969",
+      "label": "Verve Records",
+      "country": "Italy",
+      "discogs_id": 4074166,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/G3CqrsW_cfAMvEbti0-5JDPte3YKl2ZH7KQ7oQuJDRc/rs:fit/g:sm/q:90/h:482/w:501/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNzQx/NjYtMTM1NDM3MDAy/NC0xMzE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Alta Madera & Gabriele Mirabassi",
+      "title": "El Malecon",
+      "release_title": "Alta Madera & Gabriele Mirabassi - En Vivo!",
+      "year": "2008",
+      "label": "Materiali Sonori Associated",
+      "country": "Italy",
+      "discogs_id": 13241948,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ui40gplvXPPQD7WbME2SSp58ynYJuNxbqsNFsIW-6v4/rs:fit/g:sm/q:90/h:587/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjQx/OTQ4LTE1NTA1Nzky/MTktNDAxMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Herbie Mann",
+      "title": "Memphis Underground",
+      "release_title": "Herbie Mann - Memphis Underground",
+      "year": "1969",
+      "label": "Atlantic",
+      "country": "Italy",
+      "discogs_id": 3503145,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/xu9acMieZe83xJlUxiyQqC8pDEfnGvYUsW4JFYfkWHY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDMx/NDUtMTQxOTYzMTU2/OS02OTA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jaco Pastorius",
+      "title": "(Used To Be A) Cha-Cha",
+      "release_title": "Jaco Pastorius - Jaco Pastorius",
+      "year": "2014",
+      "label": "Epic",
+      "country": "Italy",
+      "discogs_id": 5993804,
+      "rating_avg": 4.73,
+      "rating_count": 15,
+      "cover_image": "https://i.discogs.com/7anDwfNzJ-ALAihiKS0r44jVR1FpX6e5Ty-ssFur41g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5OTM4/MDQtMTU3Nzg4NTc3/OC00NzM4LmpwZWc.jpeg"
+    }
+  ]
+}
