@@ -1,0 +1,402 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-3",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1969,
+    "year_to": 2022,
+    "target": 10,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": false,
+    "coverage": {
+      "artists_asked": 19,
+      "artists_found": 18,
+      "fresh_lookups": 0,
+      "styles_considered": 91
+    }
+  },
+  "results": [
+    {
+      "artist": "Ray Charles",
+      "title": "Shadows Of My Mind",
+      "release_title": "Ray Charles - Live At The Montreux Jazz Festival",
+      "year": "2002",
+      "label": "Pioneer Artists",
+      "country": "US",
+      "discogs_id": 9899266,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/J5UmNrH6sUGaLV0GMk84QLjohxuw1ZFRpWhtVpdroDs/rs:fit/g:sm/q:90/h:600/w:444/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4OTky/NjYtMTQ4ODE4MjA1/OC04MTYyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Grant Green",
+      "title": "I Don't Want Nobody To Give Me Nothing (Open Up The Door I'll Get It Myself)",
+      "release_title": "Grant Green - Carryin' On",
+      "year": "1970",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 12083047,
+      "rating_avg": 4.2,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/JeF1aV4aohM2hWugNtnGwgn0ozGWeJsr-UIet3yVfM4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDgz/MDQ3LTE1Mjg0Njkz/OTktNDQzNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Diana Krall",
+      "title": "A Blossom Fell",
+      "release_title": "Diana Krall - All For You (A Dedication To The Nat King Cole Trio)",
+      "year": "1996",
+      "label": "Impulse!",
+      "country": "US",
+      "discogs_id": 6218392,
+      "rating_avg": 4.33,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/Hzq9bJCA8IEHs5zPVPZGbuHnh9g3QxgTi_X8rrbUAE8/rs:fit/g:sm/q:90/h:408/w:452/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMTgz/OTItMTQxMzk5NDU2/NC02ODk4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Michel Petrucciani",
+      "title": "She Did It Again",
+      "release_title": "Michel Petrucciani - Michel Plays Petrucciani",
+      "year": "1988",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 7585730,
+      "rating_avg": 4.14,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/mRNxOTMMODb3JEYpl5Misv7BO3UTgGqQkpH2WQrxjTk/rs:fit/g:sm/q:90/h:493/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1ODU3/MzAtMTQ0NDU4MDIy/MS0yNDQwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stuff",
+      "title": "And Here You Are",
+      "release_title": "Stuff (2) - More Stuff",
+      "year": "1977",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 10488851,
+      "rating_avg": 4.17,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/Cyl_SXtt4Fd8B0cWeZvRB_tK5q_EORSZqI7NNeQfMnA/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDg4/ODUxLTE2MDY4MTgx/MDctMzkxNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stuff",
+      "title": "Need Somebody",
+      "release_title": "Stuff (2) - More Stuff",
+      "year": "1977",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 10488851,
+      "rating_avg": 4.17,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/Cyl_SXtt4Fd8B0cWeZvRB_tK5q_EORSZqI7NNeQfMnA/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDg4/ODUxLTE2MDY4MTgx/MDctMzkxNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "J.J. Johnson & Kai Winding",
+      "title": "Bach Invention #1",
+      "release_title": "J* & K* - Betwixt & Between",
+      "year": "1969",
+      "label": "A&M Records",
+      "country": "US",
+      "discogs_id": 7432914,
+      "rating_avg": 4.0,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/Tfd00_jgZBhLJK9S_-Y84jPuSoL5NZs37Cn1Ra-T8wg/rs:fit/g:sm/q:90/h:571/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MzI5/MTQtMTc0NDkzMjYy/OC0yMzQzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Herbie Mann",
+      "title": "Respect Yourself",
+      "release_title": "Herbie Mann - Respect Yourself",
+      "year": "1972",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 12739796,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/G5fGRU02N9Z-ZCpgEYQQvpQt_f4UKZAY1rd4Qu6aGJU/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzM5/Nzk2LTE1NDEwNDY1/MTctNzE1MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Michel Petrucciani",
+      "title": "Brazilian Suite",
+      "release_title": "Michel Petrucciani - Michel Plays Petrucciani",
+      "year": "1988",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 7585730,
+      "rating_avg": 4.14,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/mRNxOTMMODb3JEYpl5Misv7BO3UTgGqQkpH2WQrxjTk/rs:fit/g:sm/q:90/h:493/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1ODU3/MzAtMTQ0NDU4MDIy/MS0yNDQwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jimmy Smith",
+      "title": "Recession Or Depression",
+      "release_title": "Jimmy Smith - In A Plain Brown Wrapper",
+      "year": "1971",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 1045478,
+      "rating_avg": 4.12,
+      "rating_count": 33,
+      "cover_image": "https://i.discogs.com/3pdfmuBlcV46qmsJPm84bOTfg7AMdv4GppdBwJPnFaw/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDU0/NzgtMTUyNjgzNDcx/MC03OTU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "J.J. Johnson & Kai Winding",
+      "title": "Willie, Come Home",
+      "release_title": "J* & K* - Betwixt & Between",
+      "year": "1969",
+      "label": "A&M Records",
+      "country": "US",
+      "discogs_id": 7432914,
+      "rating_avg": 4.0,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/Tfd00_jgZBhLJK9S_-Y84jPuSoL5NZs37Cn1Ra-T8wg/rs:fit/g:sm/q:90/h:571/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MzI5/MTQtMTc0NDkzMjYy/OC0yMzQzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Crusaders",
+      "title": "Free As The Wind",
+      "release_title": "The Crusaders - Free As The Wind",
+      "year": "1977",
+      "label": "ABC Blue Thumb",
+      "country": "US",
+      "discogs_id": 11022373,
+      "rating_avg": 4.31,
+      "rating_count": 29,
+      "cover_image": "https://i.discogs.com/nOXOBL9pr39lkBQIaR_A94pHg81Sd-RhcvujOeDUeoo/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDIy/MzczLTE1MjY4MjEy/NDYtNzA3NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hubert Laws",
+      "title": "Morning Star",
+      "release_title": "Hubert Laws - Morning Star",
+      "year": "1972",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 19814179,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/fumnpFeDXZt5HlglGCL-LbCL8GPE4wEOSWTtX9UOe4Y/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODE0/MTc5LTE2Mjg2MTUx/MzAtNDQ2Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Diana Krall",
+      "title": "Baby Baby All The Time",
+      "release_title": "Diana Krall - All For You (A Dedication To The Nat King Cole Trio)",
+      "year": "1996",
+      "label": "Impulse!",
+      "country": "US",
+      "discogs_id": 6218392,
+      "rating_avg": 4.33,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/Hzq9bJCA8IEHs5zPVPZGbuHnh9g3QxgTi_X8rrbUAE8/rs:fit/g:sm/q:90/h:408/w:452/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMTgz/OTItMTQxMzk5NDU2/NC02ODk4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sonny Stitt & Brother Jack McDuff",
+      "title": "'Nother Fu'ther",
+      "release_title": "Sonny Stitt With Jack McDuff* - Stitt Meets Brother Jack",
+      "year": "1992",
+      "label": "Original Jazz Classics",
+      "country": "US",
+      "discogs_id": 5010269,
+      "rating_avg": 4.25,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/Ra75DhfKP0BZMSFkdm0dN1Ojge9_FABoi3VX-NMir5U/rs:fit/g:sm/q:90/h:387/w:386/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTAy/NjktMTM4MjIwNjUx/Ni03Mjk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Crusaders",
+      "title": "Nite Crawler",
+      "release_title": "The Crusaders - Free As The Wind",
+      "year": "1977",
+      "label": "ABC Blue Thumb",
+      "country": "US",
+      "discogs_id": 11022373,
+      "rating_avg": 4.31,
+      "rating_count": 29,
+      "cover_image": "https://i.discogs.com/nOXOBL9pr39lkBQIaR_A94pHg81Sd-RhcvujOeDUeoo/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDIy/MzczLTE1MjY4MjEy/NDYtNzA3NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Joan Carroll",
+      "title": "Very Early",
+      "release_title": "Joan Carroll & Footprints* - Boplicity ",
+      "year": "2004",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 24453980,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/f1C8aIoPMgdSOWPJubIh0HIIiZy0II1M44eiQ83OjLk/rs:fit/g:sm/q:90/h:523/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDUz/OTgwLTE2NjI2NjA1/NjAtMzMwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "J.J. Johnson & Kai Winding",
+      "title": "Wichita Lineman",
+      "release_title": "J* & K* - Betwixt & Between",
+      "year": "1969",
+      "label": "A&M Records",
+      "country": "US",
+      "discogs_id": 7432914,
+      "rating_avg": 4.0,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/Tfd00_jgZBhLJK9S_-Y84jPuSoL5NZs37Cn1Ra-T8wg/rs:fit/g:sm/q:90/h:571/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0MzI5/MTQtMTc0NDkzMjYy/OC0yMzQzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Joan Carroll",
+      "title": "Joy Spring",
+      "release_title": "Joan Carroll & Footprints* - Boplicity ",
+      "year": "2004",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 24453980,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/f1C8aIoPMgdSOWPJubIh0HIIiZy0II1M44eiQ83OjLk/rs:fit/g:sm/q:90/h:523/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDUz/OTgwLTE2NjI2NjA1/NjAtMzMwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sonny Stitt & Brother Jack McDuff",
+      "title": "When Sonny Gets Blue",
+      "release_title": "Sonny Stitt With Jack McDuff* - Stitt Meets Brother Jack",
+      "year": "1992",
+      "label": "Original Jazz Classics",
+      "country": "US",
+      "discogs_id": 5010269,
+      "rating_avg": 4.25,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/Ra75DhfKP0BZMSFkdm0dN1Ojge9_FABoi3VX-NMir5U/rs:fit/g:sm/q:90/h:387/w:386/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTAy/NjktMTM4MjIwNjUx/Ni03Mjk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Joan Carroll",
+      "title": "Orange Blossoms In Summertime",
+      "release_title": "Joan Carroll & Footprints* - Boplicity ",
+      "year": "2004",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 24453980,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/f1C8aIoPMgdSOWPJubIh0HIIiZy0II1M44eiQ83OjLk/rs:fit/g:sm/q:90/h:523/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDUz/OTgwLTE2NjI2NjA1/NjAtMzMwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ray Charles",
+      "title": "I Can't Stop Loving You",
+      "release_title": "Ray Charles - Live At The Montreux Jazz Festival",
+      "year": "2002",
+      "label": "Pioneer Artists",
+      "country": "US",
+      "discogs_id": 9899266,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/J5UmNrH6sUGaLV0GMk84QLjohxuw1ZFRpWhtVpdroDs/rs:fit/g:sm/q:90/h:600/w:444/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4OTky/NjYtMTQ4ODE4MjA1/OC04MTYyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Herbie Mann",
+      "title": "Ooh Baby",
+      "release_title": "Herbie Mann - Live At The Whisky A Go Go",
+      "year": "1969",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 15336427,
+      "rating_avg": 4.13,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/ChrAYuDNVVrT3uNs9OeBxnTdbaw234jfCyy9zYBu7gg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzM2/NDI3LTE1ODk5MjA3/MTItNzE3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Grant Green",
+      "title": "Upshot",
+      "release_title": "Grant Green - Carryin' On",
+      "year": "1970",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 12083047,
+      "rating_avg": 4.2,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/JeF1aV4aohM2hWugNtnGwgn0ozGWeJsr-UIet3yVfM4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDgz/MDQ3LTE1Mjg0Njkz/OTktNDQzNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sonny Stitt & Brother Jack McDuff",
+      "title": "All Of Me",
+      "release_title": "Sonny Stitt With Jack McDuff* - Stitt Meets Brother Jack",
+      "year": "1992",
+      "label": "Original Jazz Classics",
+      "country": "US",
+      "discogs_id": 5010269,
+      "rating_avg": 4.25,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/Ra75DhfKP0BZMSFkdm0dN1Ojge9_FABoi3VX-NMir5U/rs:fit/g:sm/q:90/h:387/w:386/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTAy/NjktMTM4MjIwNjUx/Ni03Mjk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stanley Turrentine",
+      "title": "They Can't Take That Away From Me",
+      "release_title": "Stanley Turrentine - Never Let Me Go",
+      "year": "2004",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 36012658,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/Ii0Fw-uymM3WeipwdPP9lsCTjm141axc3mimOoPEjmw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MDEy/NjU4LTE3NjY2MzY4/NjgtMzkzOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Cristo Redentor",
+      "release_title": "Donald Byrd - A New Perspective",
+      "year": "1973",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 12962882,
+      "rating_avg": 4.33,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/NIqim6h1siFBDAuuyrUuREXby4U5GMV1vnLjJFNec6Q/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTYy/ODgyLTE1NDU0MTg4/NTktODk5Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hubert Laws",
+      "title": "What Do You Think Of This World Now?",
+      "release_title": "Hubert Laws - Morning Star",
+      "year": "1972",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 19814179,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/fumnpFeDXZt5HlglGCL-LbCL8GPE4wEOSWTtX9UOe4Y/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODE0/MTc5LTE2Mjg2MTUx/MzAtNDQ2Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Joan Carroll",
+      "title": "Infant Eyes",
+      "release_title": "Joan Carroll & Footprints* - Boplicity ",
+      "year": "2004",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 24453980,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/f1C8aIoPMgdSOWPJubIh0HIIiZy0II1M44eiQ83OjLk/rs:fit/g:sm/q:90/h:523/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDUz/OTgwLTE2NjI2NjA1/NjAtMzMwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hubert Laws",
+      "title": "Amazing Grace",
+      "release_title": "Hubert Laws - Morning Star",
+      "year": "1972",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 19814179,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/fumnpFeDXZt5HlglGCL-LbCL8GPE4wEOSWTtX9UOe4Y/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5ODE0/MTc5LTE2Mjg2MTUx/MzAtNDQ2Ni5qcGVn.jpeg"
+    }
+  ]
+}
