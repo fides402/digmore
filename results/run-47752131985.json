@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Eddie Daniels",
+      "title": "Old Folks",
+      "release_title": "Eddie Daniels - To Bird With Love",
+      "year": "1987",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 11841286,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/hoIWabgzDJ8m8yjK5G2-EixjvII6othi_LE4yzfjr80/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODQx/Mjg2LTE1MjMyODkx/OTEtMjc1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "MCB",
+      "title": "Can't Fight The Feelin'",
+      "release_title": "MCB (5) - Can't Fight The Feelin'",
+      "year": "1983",
+      "label": "Epic",
+      "country": "US",
+      "discogs_id": 2841227,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/M78bzgISjMyPyF6sy5OZ9VfwVSv8VLdpJW-H81E9ags/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDEy/MjctMTUzMjUwMDcw/Ni0yMTk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Jimmy Castor Bunch",
+      "title": "Goodbye (Part 2)",
+      "release_title": "The Jimmy Castor Bunch - The Jimmy Castor Bunch",
+      "year": "1979",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 4219376,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ihaIo0bKhtxumtux2i9C8QNMbZvps88hCXVKJyFseoo/rs:fit/g:sm/q:90/h:600/w:488/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTkz/NzYtMTYxNDEyOTM1/Ni0xNDQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mike Metheny",
+      "title": "Farmer's Trust",
+      "release_title": "Mike Metheny - Street Of Dreams",
+      "year": "1996",
+      "label": "Altenburgh Records",
+      "country": "US",
+      "discogs_id": 8781891,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/jbU7BDHgyi5a3dXRBgjvOlTF98xOo215tREaAhr0F7Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3ODE4/OTEtMTQ2ODY2Mjgx/MC00NTQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Milt Ward & Virgo Spectrum",
+      "title": "Juneboy's Frismas",
+      "release_title": "Milt Ward And Virgo Spectrum - Milt Ward And Virgo Spectrum",
+      "year": "1977",
+      "label": "Twin Quest",
+      "country": "US",
+      "discogs_id": 7844826,
+      "rating_avg": 4.71,
+      "rating_count": 35,
+      "cover_image": "https://i.discogs.com/0x30zIxGvQI6RoflTNJH7CfwUsc2cjIkaKfNrfyeDxE/rs:fit/g:sm/q:90/h:600/w:572/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NDQ4/MjYtMTUyODE5MjYw/Ny0xNjI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Grant Green",
+      "title": "Lullaby Of The Leaves",
+      "release_title": "Grant Green - Grant's First Stand",
+      "year": "1999",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 7047640,
+      "rating_avg": 4.67,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/MWP-mteISWkVWE8HnovVPpqLobVqnDmlZywgRD07dIg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNDc2/NDAtMTQzMjQ4OTQ0/OS04MjQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dinah Washington",
+      "title": "Nobody Knows The Way I Feel This Morning",
+      "release_title": "Dinah Washington - Dinah Washington",
+      "year": "1975",
+      "label": "Emus",
+      "country": "US",
+      "discogs_id": 3089370,
+      "rating_avg": 4.45,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/m1g67vBkm3ByN85SzrxB5lZjC-hyqtZmDh8UjO8_SyI/rs:fit/g:sm/q:90/h:558/w:560/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODkz/NzAtMTM5MTI3Njg0/NS02Njc0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ca$hflow",
+      "title": "Reach Out",
+      "release_title": "Ca$hflow - Reach Out",
+      "year": "1986",
+      "label": "Atlanta Artists",
+      "country": "US",
+      "discogs_id": 4581412,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/89J_KfFAq_XmBRJIhfVqNV5HZE1pyoaF0SlbawaQdiw/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODE0/MTItMTY1OTgxMzk1/MS05NzcyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ray Bryant",
+      "title": "Joy",
+      "release_title": "Ray Bryant - Alone With The Blues",
+      "year": "1987",
+      "label": "New Jazz",
+      "country": "US",
+      "discogs_id": 12192113,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/dCVll8XIn5df4KO9jmvi1XTu-95AgEUlMJ77vWWXkHc/rs:fit/g:sm/q:90/h:600/w:377/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTky/MTEzLTE1MzAxNDg0/MDctMjUwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mike Metheny",
+      "title": "Deceptive Resolution",
+      "release_title": "Mike Metheny - Street Of Dreams",
+      "year": "1996",
+      "label": "Altenburgh Records",
+      "country": "US",
+      "discogs_id": 8781891,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/jbU7BDHgyi5a3dXRBgjvOlTF98xOo215tREaAhr0F7Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3ODE4/OTEtMTQ2ODY2Mjgx/MC00NTQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eddie Daniels",
+      "title": "Little Suede Shoes",
+      "release_title": "Eddie Daniels - To Bird With Love",
+      "year": "1987",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 11841286,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/hoIWabgzDJ8m8yjK5G2-EixjvII6othi_LE4yzfjr80/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODQx/Mjg2LTE1MjMyODkx/OTEtMjc1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Les McCann",
+      "title": "New Blues",
+      "release_title": "Les McCann - On The Soul Side",
+      "year": "1994",
+      "label": "MusicMasters Jazz",
+      "country": "US",
+      "discogs_id": 9737862,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/yZv62MW_WNFp1cvP6JZ-3aFTaKCWNuyNoaXI_8yhjUY/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3Mzc4/NjItMTQ4NTU5NDQz/OC01NTg0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Philip Catherine",
+      "title": "Chinese Lamp",
+      "release_title": "Philip Catherine - Guitar Groove",
+      "year": "1998",
+      "label": "Dreyfus Jazz",
+      "country": "US",
+      "discogs_id": 23241986,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/96xQXNob6KlCfW7nzE-Y-JlZH1Td7MYr-JZXgMZvdmE/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjQx/OTg2LTE2NTI2NTkx/MjUtNTU3Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lonnie Smith",
+      "title": "Turning Point",
+      "release_title": "Lonnie Smith - Turning Point",
+      "year": "2009",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 2429868,
+      "rating_avg": 4.43,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/cVQ6Kb-NWVKhord6HcvpfbQPYK5RISqZf5HjvLA9jpc/rs:fit/g:sm/q:90/h:442/w:448/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mjk4/NjgtMTI4MzYwODAy/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eddie Daniels",
+      "title": "Just Friends",
+      "release_title": "Eddie Daniels - To Bird With Love",
+      "year": "1987",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 11841286,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/hoIWabgzDJ8m8yjK5G2-EixjvII6othi_LE4yzfjr80/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODQx/Mjg2LTE1MjMyODkx/OTEtMjc1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Les McCann",
+      "title": "The Children",
+      "release_title": "Les McCann - On The Soul Side",
+      "year": "1994",
+      "label": "MusicMasters Jazz",
+      "country": "US",
+      "discogs_id": 9737862,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/yZv62MW_WNFp1cvP6JZ-3aFTaKCWNuyNoaXI_8yhjUY/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3Mzc4/NjItMTQ4NTU5NDQz/OC01NTg0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eddie Daniels",
+      "title": "Passport",
+      "release_title": "Eddie Daniels - To Bird With Love",
+      "year": "1987",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 11841286,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/hoIWabgzDJ8m8yjK5G2-EixjvII6othi_LE4yzfjr80/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODQx/Mjg2LTE1MjMyODkx/OTEtMjc1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lonnie Smith",
+      "title": "People Sure Act Funny",
+      "release_title": "Lonnie Smith - Turning Point",
+      "year": "2009",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 2429868,
+      "rating_avg": 4.43,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/cVQ6Kb-NWVKhord6HcvpfbQPYK5RISqZf5HjvLA9jpc/rs:fit/g:sm/q:90/h:442/w:448/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mjk4/NjgtMTI4MzYwODAy/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Jimmy Castor Bunch",
+      "title": "Goodbye (Part 1)",
+      "release_title": "The Jimmy Castor Bunch - The Jimmy Castor Bunch",
+      "year": "1979",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 4219376,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ihaIo0bKhtxumtux2i9C8QNMbZvps88hCXVKJyFseoo/rs:fit/g:sm/q:90/h:600/w:488/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTkz/NzYtMTYxNDEyOTM1/Ni0xNDQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dinah Washington",
+      "title": "A Stranger On Earth",
+      "release_title": "Dinah Washington - Dinah Washington",
+      "year": "1975",
+      "label": "Emus",
+      "country": "US",
+      "discogs_id": 3089370,
+      "rating_avg": 4.45,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/m1g67vBkm3ByN85SzrxB5lZjC-hyqtZmDh8UjO8_SyI/rs:fit/g:sm/q:90/h:558/w:560/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODkz/NzAtMTM5MTI3Njg0/NS02Njc0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Hebert",
+      "title": "70's And 80's Remix",
+      "release_title": "John Hébert* - Rambling Confessions",
+      "year": "2015",
+      "label": "Sunnyside",
+      "country": "US",
+      "discogs_id": 8079217,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ldWb9AgGdNUyxHAIb-t4-_dCMotcUEipDGPuYM8ANcs/rs:fit/g:sm/q:90/h:541/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNzky/MTctMTQ1NDc0MjYy/My0yODcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Grant Green",
+      "title": "Baby's Minor Lope",
+      "release_title": "Grant Green - Grant's First Stand",
+      "year": "1999",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 7047640,
+      "rating_avg": 4.67,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/MWP-mteISWkVWE8HnovVPpqLobVqnDmlZywgRD07dIg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNDc2/NDAtMTQzMjQ4OTQ0/OS04MjQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Les McCann",
+      "title": "Lift Every Voice And Sing / God Bless America",
+      "release_title": "Les McCann - On The Soul Side",
+      "year": "1994",
+      "label": "MusicMasters Jazz",
+      "country": "US",
+      "discogs_id": 9737862,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/yZv62MW_WNFp1cvP6JZ-3aFTaKCWNuyNoaXI_8yhjUY/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3Mzc4/NjItMTQ4NTU5NDQz/OC01NTg0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Milt Ward & Virgo Spectrum",
+      "title": "Mr. Cheese",
+      "release_title": "Milt Ward And Virgo Spectrum - Milt Ward And Virgo Spectrum",
+      "year": "1977",
+      "label": "Twin Quest",
+      "country": "US",
+      "discogs_id": 7844826,
+      "rating_avg": 4.71,
+      "rating_count": 35,
+      "cover_image": "https://i.discogs.com/0x30zIxGvQI6RoflTNJH7CfwUsc2cjIkaKfNrfyeDxE/rs:fit/g:sm/q:90/h:600/w:572/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NDQ4/MjYtMTUyODE5MjYw/Ny0xNjI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eddie Harris",
+      "title": "Without You",
+      "release_title": "Eddie Harris - Mean Greens",
+      "year": "2002",
+      "label": "Collectables",
+      "country": "US",
+      "discogs_id": 8852093,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/dBDyvvOv93EuEqYktr-g1WPJS4ptWdiIaIEpKML-Rm0/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4NTIw/OTMtMTQ3MDExNDIz/OC0xMTEzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eddie Harris",
+      "title": "Gone Home",
+      "release_title": "Eddie Harris - Mean Greens",
+      "year": "2002",
+      "label": "Collectables",
+      "country": "US",
+      "discogs_id": 8852093,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/dBDyvvOv93EuEqYktr-g1WPJS4ptWdiIaIEpKML-Rm0/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4NTIw/OTMtMTQ3MDExNDIz/OC0xMTEzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dinah Washington",
+      "title": "Don't Say Nothing At All",
+      "release_title": "Dinah Washington - Dinah Washington",
+      "year": "1975",
+      "label": "Emus",
+      "country": "US",
+      "discogs_id": 3089370,
+      "rating_avg": 4.45,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/m1g67vBkm3ByN85SzrxB5lZjC-hyqtZmDh8UjO8_SyI/rs:fit/g:sm/q:90/h:558/w:560/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODkz/NzAtMTM5MTI3Njg0/NS02Njc0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Philip Catherine",
+      "title": "Nuances",
+      "release_title": "Philip Catherine - Guitar Groove",
+      "year": "1998",
+      "label": "Dreyfus Jazz",
+      "country": "US",
+      "discogs_id": 23241986,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/96xQXNob6KlCfW7nzE-Y-JlZH1Td7MYr-JZXgMZvdmE/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjQx/OTg2LTE2NTI2NTkx/MjUtNTU3Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mike Metheny",
+      "title": "Infinite Delay",
+      "release_title": "Mike Metheny - Street Of Dreams",
+      "year": "1996",
+      "label": "Altenburgh Records",
+      "country": "US",
+      "discogs_id": 8781891,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/jbU7BDHgyi5a3dXRBgjvOlTF98xOo215tREaAhr0F7Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3ODE4/OTEtMTQ2ODY2Mjgx/MC00NTQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Jimmy Castor Bunch",
+      "title": "I Just Wanna Stop",
+      "release_title": "The Jimmy Castor Bunch - The Jimmy Castor Bunch",
+      "year": "1979",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 4219376,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ihaIo0bKhtxumtux2i9C8QNMbZvps88hCXVKJyFseoo/rs:fit/g:sm/q:90/h:600/w:488/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTkz/NzYtMTYxNDEyOTM1/Ni0xNDQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Milt Ward & Virgo Spectrum",
+      "title": "Morning Glories",
+      "release_title": "Milt Ward And Virgo Spectrum - Milt Ward And Virgo Spectrum",
+      "year": "1977",
+      "label": "Twin Quest",
+      "country": "US",
+      "discogs_id": 7844826,
+      "rating_avg": 4.71,
+      "rating_count": 35,
+      "cover_image": "https://i.discogs.com/0x30zIxGvQI6RoflTNJH7CfwUsc2cjIkaKfNrfyeDxE/rs:fit/g:sm/q:90/h:600/w:572/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NDQ4/MjYtMTUyODE5MjYw/Ny0xNjI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Budos Band",
+      "title": "Budos Theme",
+      "release_title": "The Budos Band - The Budos Band",
+      "year": "2005",
+      "label": "Daptone Records",
+      "country": "US",
+      "discogs_id": 20224555,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/68UpwoSwaOS4r7rehJHRFYiUKOsX6Q0GOmz2mi523I0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjI0/NTU1LTE2MzE1ODM3/MjgtMzc1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "John Hebert",
+      "title": "When You Love",
+      "release_title": "John Hébert* - Rambling Confessions",
+      "year": "2015",
+      "label": "Sunnyside",
+      "country": "US",
+      "discogs_id": 8079217,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ldWb9AgGdNUyxHAIb-t4-_dCMotcUEipDGPuYM8ANcs/rs:fit/g:sm/q:90/h:541/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNzky/MTctMTQ1NDc0MjYy/My0yODcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Hebert",
+      "title": "September Song",
+      "release_title": "John Hébert* - Rambling Confessions",
+      "year": "2015",
+      "label": "Sunnyside",
+      "country": "US",
+      "discogs_id": 8079217,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ldWb9AgGdNUyxHAIb-t4-_dCMotcUEipDGPuYM8ANcs/rs:fit/g:sm/q:90/h:541/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwNzky/MTctMTQ1NDc0MjYy/My0yODcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Philip Catherine",
+      "title": "Sunset Shuffle",
+      "release_title": "Philip Catherine - Guitar Groove",
+      "year": "1998",
+      "label": "Dreyfus Jazz",
+      "country": "US",
+      "discogs_id": 23241986,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/96xQXNob6KlCfW7nzE-Y-JlZH1Td7MYr-JZXgMZvdmE/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjQx/OTg2LTE2NTI2NTkx/MjUtNTU3Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Budos Band",
+      "title": "King Charles",
+      "release_title": "The Budos Band - The Budos Band",
+      "year": "2005",
+      "label": "Daptone Records",
+      "country": "US",
+      "discogs_id": 20224555,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/68UpwoSwaOS4r7rehJHRFYiUKOsX6Q0GOmz2mi523I0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjI0/NTU1LTE2MzE1ODM3/MjgtMzc1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ray Bryant",
+      "title": "Lover Man",
+      "release_title": "Ray Bryant - Alone With The Blues",
+      "year": "1987",
+      "label": "New Jazz",
+      "country": "US",
+      "discogs_id": 12192113,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/dCVll8XIn5df4KO9jmvi1XTu-95AgEUlMJ77vWWXkHc/rs:fit/g:sm/q:90/h:600/w:377/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTky/MTEzLTE1MzAxNDg0/MDctMjUwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dinah Washington",
+      "title": "If I Never Get To Heaven",
+      "release_title": "Dinah Washington - Dinah Washington",
+      "year": "1975",
+      "label": "Emus",
+      "country": "US",
+      "discogs_id": 3089370,
+      "rating_avg": 4.45,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/m1g67vBkm3ByN85SzrxB5lZjC-hyqtZmDh8UjO8_SyI/rs:fit/g:sm/q:90/h:558/w:560/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODkz/NzAtMTM5MTI3Njg0/NS02Njc0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Jimmy Castor Bunch",
+      "title": "Psych Out",
+      "release_title": "The Jimmy Castor Bunch - The Jimmy Castor Bunch",
+      "year": "1979",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 4219376,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ihaIo0bKhtxumtux2i9C8QNMbZvps88hCXVKJyFseoo/rs:fit/g:sm/q:90/h:600/w:488/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTkz/NzYtMTYxNDEyOTM1/Ni0xNDQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lonnie Smith",
+      "title": "Eleanor Rigby",
+      "release_title": "Lonnie Smith - Turning Point",
+      "year": "2009",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 2429868,
+      "rating_avg": 4.43,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/cVQ6Kb-NWVKhord6HcvpfbQPYK5RISqZf5HjvLA9jpc/rs:fit/g:sm/q:90/h:442/w:448/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mjk4/NjgtMTI4MzYwODAy/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Philip Catherine",
+      "title": "Guitar Groove",
+      "release_title": "Philip Catherine - Guitar Groove",
+      "year": "1998",
+      "label": "Dreyfus Jazz",
+      "country": "US",
+      "discogs_id": 23241986,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/96xQXNob6KlCfW7nzE-Y-JlZH1Td7MYr-JZXgMZvdmE/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjQx/OTg2LTE2NTI2NTkx/MjUtNTU3Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mike Metheny",
+      "title": "Angel Eyes",
+      "release_title": "Mike Metheny - Street Of Dreams",
+      "year": "1996",
+      "label": "Altenburgh Records",
+      "country": "US",
+      "discogs_id": 8781891,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/jbU7BDHgyi5a3dXRBgjvOlTF98xOo215tREaAhr0F7Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3ODE4/OTEtMTQ2ODY2Mjgx/MC00NTQxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ray Bryant",
+      "title": "Blues #3",
+      "release_title": "Ray Bryant - Alone With The Blues",
+      "year": "1987",
+      "label": "New Jazz",
+      "country": "US",
+      "discogs_id": 12192113,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/dCVll8XIn5df4KO9jmvi1XTu-95AgEUlMJ77vWWXkHc/rs:fit/g:sm/q:90/h:600/w:377/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTky/MTEzLTE1MzAxNDg0/MDctMjUwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Grant Green",
+      "title": "'Tain't Nobody's Business If I Do",
+      "release_title": "Grant Green - Grant's First Stand",
+      "year": "1999",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 7047640,
+      "rating_avg": 4.67,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/MWP-mteISWkVWE8HnovVPpqLobVqnDmlZywgRD07dIg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNDc2/NDAtMTQzMjQ4OTQ0/OS04MjQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ray Bryant",
+      "title": "Stocking Feet",
+      "release_title": "Ray Bryant - Alone With The Blues",
+      "year": "1987",
+      "label": "New Jazz",
+      "country": "US",
+      "discogs_id": 12192113,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/dCVll8XIn5df4KO9jmvi1XTu-95AgEUlMJ77vWWXkHc/rs:fit/g:sm/q:90/h:600/w:377/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTky/MTEzLTE1MzAxNDg0/MDctMjUwOS5qcGVn.jpeg"
+    }
+  ]
+}
