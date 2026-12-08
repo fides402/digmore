@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Brother Jack McDuff",
+      "title": "Redwood City",
+      "release_title": "Jack McDuff* - The Soulful Drums",
+      "year": "2001",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 15552531,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ZSYXjpbjLa87-ggoG3QpuT2-VSpvg_RVu3kc60_0noo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTUy/NTMxLTE3Nzk4NDk2/NDYtOTI3MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Jimmy Giuffre Trio",
+      "title": "River Chant",
+      "release_title": "Jimmy Giuffre Three* - River Chant",
+      "year": "1975",
+      "label": "Choice",
+      "country": "US",
+      "discogs_id": 2278958,
+      "rating_avg": 4.5,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/sVpK1AnUEBAehZCX0SKugSpQN_AA4L0FCsLMv72RuIQ/rs:fit/g:sm/q:90/h:488/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzg5/NTgtMTI5Mjg3NDU0/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mace Man & Infinious Funk Mob",
+      "title": "Who's That",
+      "release_title": "Mace Man And The  Infinious Funk Mob - Reclaiming The Funk",
+      "year": "1998",
+      "label": "Mace Man Entertainment",
+      "country": "US",
+      "discogs_id": 15300792,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/jys3CLLCS9n-QJid3t7rX7maQ_S3-HLxRqKKd8h7-PQ/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzAw/NzkyLTE1ODk0MDA5/MzktMjQwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stanley Turrentine",
+      "title": "Sara's Dance",
+      "release_title": "Stanley Turrentine - Never Let Me Go",
+      "year": "1977",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 8311043,
+      "rating_avg": 4.69,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/2kZa-vU3nieAru2E2VJg7kdrP6QaJIPWKqeSokX-uRI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMTEw/NDMtMTQ3NjIxMTc1/MS04NjI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "95th Congress",
+      "title": "The World Today",
+      "release_title": "95th Congress - The World Today / Fiddle De De",
+      "year": "2016",
+      "label": "Gr8-Heights Records",
+      "country": "US",
+      "discogs_id": 10905961,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/_OB4NibrupVobQqeiLksU2R84gHFojsxYHWUKXbo0LM/rs:fit/g:sm/q:90/h:600/w:557/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTA1/OTYxLTE1MDYzMDkw/MTgtNjQ4OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ralph Towner & Gary Burton",
+      "title": "The Donkey Jamboree",
+      "release_title": "Ralph Towner, Gary Burton - Slide Show",
+      "year": "1986",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 4099564,
+      "rating_avg": 4.16,
+      "rating_count": 32,
+      "cover_image": "https://i.discogs.com/bAsniplaHgXvlnRL_M2UNbtC8NofNYKfj8unllxrS1o/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTk1/NjQtMTYyNjYwMTQw/NC0yNjgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Jimmy Giuffre Trio",
+      "title": "Om",
+      "release_title": "Jimmy Giuffre Three* - River Chant",
+      "year": "1975",
+      "label": "Choice",
+      "country": "US",
+      "discogs_id": 2278958,
+      "rating_avg": 4.5,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/sVpK1AnUEBAehZCX0SKugSpQN_AA4L0FCsLMv72RuIQ/rs:fit/g:sm/q:90/h:488/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzg5/NTgtMTI5Mjg3NDU0/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ralph Towner & Gary Burton",
+      "title": "Around The Bend",
+      "release_title": "Ralph Towner, Gary Burton - Slide Show",
+      "year": "1986",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 4099564,
+      "rating_avg": 4.16,
+      "rating_count": 32,
+      "cover_image": "https://i.discogs.com/bAsniplaHgXvlnRL_M2UNbtC8NofNYKfj8unllxrS1o/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTk1/NjQtMTYyNjYwMTQw/NC0yNjgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Joshua Redman Quartet",
+      "title": "Before",
+      "release_title": "Joshua Redman Quartet - Passage Of Time",
+      "year": "2001",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 9721566,
+      "rating_avg": 4.54,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/u_6D-DL6TQJho1y1cD_HgwYi1PwzzINxIFiJ8jcZB1s/rs:fit/g:sm/q:90/h:413/w:415/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MjE1/NjYtMTQ4NTMyNDIx/MC05MzUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Patricia Barber",
+      "title": "Or Not To Be",
+      "release_title": "Patricia Barber - A Distortion Of Love",
+      "year": "1992",
+      "label": "Antilles",
+      "country": "US",
+      "discogs_id": 35620465,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/vis-y1foJ0-Js9BH7ihE3Yi6DQN3Y8dINTB9yzgubTE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjIw/NDY1LTE3ODUxMDAz/MzEtNTMyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dewey Erney",
+      "title": "Dream",
+      "release_title": "Dewey Erney - I Remember You, Johnny Mercer!",
+      "year": "2007",
+      "label": "Dewsong Music",
+      "country": "US",
+      "discogs_id": 38674320,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/-dbHcPSAkvL1wNhDX38hjpoA-OT-4G2WZCFmFkeL-UM/rs:fit/g:sm/q:90/h:516/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njc0/MzIwLTE3OTE3NjE1/ODgtNDE1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sonny Stitt & Brother Jack McDuff",
+      "title": "'Nother Fu'ther",
+      "release_title": "Sonny Stitt With Jack McDuff* - Stitt Meets Brother Jack",
+      "year": "1992",
+      "label": "Original Jazz Classics",
+      "country": "US",
+      "discogs_id": 5010269,
+      "rating_avg": 4.4,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/Ra75DhfKP0BZMSFkdm0dN1Ojge9_FABoi3VX-NMir5U/rs:fit/g:sm/q:90/h:387/w:386/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTAy/NjktMTM4MjIwNjUx/Ni03Mjk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Charles Bubeck Quartet",
+      "title": "The Ventilator",
+      "release_title": "Charles Bubeck Quartet - The Ventilator",
+      "year": "1996",
+      "label": "Not On Label (Charles Bubeck Quartet Self-released)",
+      "country": "US",
+      "discogs_id": 33577977,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/Uxddgf4qx-W6WN17ZVH3RvSCib1MrkhMER5YPOGt44A/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNTc3/OTc3LTE3NDM1MzU4/ODAtNDA4NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Donny Hathaway",
+      "title": "Little Ghetto Boy",
+      "release_title": "Donny Hathaway - Live",
+      "year": "2001",
+      "label": "ATCO Records",
+      "country": "US",
+      "discogs_id": 8823359,
+      "rating_avg": 4.46,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/mFh0fhoGTHJ4ruLQacP0NrLG65F7a6fQvO2fuqb8n-I/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MjMz/NTktMTU5MTM3NTM3/Mi0zNDgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dewey Erney",
+      "title": "I Thought About You",
+      "release_title": "Dewey Erney - I Remember You, Johnny Mercer!",
+      "year": "2007",
+      "label": "Dewsong Music",
+      "country": "US",
+      "discogs_id": 38674320,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/-dbHcPSAkvL1wNhDX38hjpoA-OT-4G2WZCFmFkeL-UM/rs:fit/g:sm/q:90/h:516/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njc0/MzIwLTE3OTE3NjE1/ODgtNDE1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mace Man & Infinious Funk Mob",
+      "title": "Maceman's Dark Colored Room",
+      "release_title": "Mace Man And The  Infinious Funk Mob - Reclaiming The Funk",
+      "year": "1998",
+      "label": "Mace Man Entertainment",
+      "country": "US",
+      "discogs_id": 15300792,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/jys3CLLCS9n-QJid3t7rX7maQ_S3-HLxRqKKd8h7-PQ/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzAw/NzkyLTE1ODk0MDA5/MzktMjQwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sonny Stitt & Brother Jack McDuff",
+      "title": "When Sonny Gets Blue",
+      "release_title": "Sonny Stitt With Jack McDuff* - Stitt Meets Brother Jack",
+      "year": "1992",
+      "label": "Original Jazz Classics",
+      "country": "US",
+      "discogs_id": 5010269,
+      "rating_avg": 4.4,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/Ra75DhfKP0BZMSFkdm0dN1Ojge9_FABoi3VX-NMir5U/rs:fit/g:sm/q:90/h:387/w:386/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTAy/NjktMTM4MjIwNjUx/Ni03Mjk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Freddie McCoy",
+      "title": "Harlem Nocturne",
+      "release_title": "Freddie McCoy - The Best Of Freddie McCoy",
+      "year": "1980",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 12248467,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://st.discogs.com/ecaad0369b1b0c59b6f6a7b51618f2b73d26354d/images/spacer.gif"
+    },
+    {
+      "artist": "Reuben Wilson",
+      "title": "Blue Mode",
+      "release_title": "Reuben Wilson - Blue Mode",
+      "year": "1997",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3569011,
+      "rating_avg": 4.38,
+      "rating_count": 26,
+      "cover_image": "https://i.discogs.com/d28AaK6sJkqg8O3HIKRwV81FQNb4z0Koc-IETNwlqrY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Njkw/MTEtMTU5ODg1MTAy/My05NjY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dewey Erney",
+      "title": "Midnight Sun",
+      "release_title": "Dewey Erney - I Remember You, Johnny Mercer!",
+      "year": "2007",
+      "label": "Dewsong Music",
+      "country": "US",
+      "discogs_id": 38674320,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/-dbHcPSAkvL1wNhDX38hjpoA-OT-4G2WZCFmFkeL-UM/rs:fit/g:sm/q:90/h:516/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njc0/MzIwLTE3OTE3NjE1/ODgtNDE1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Patricia Barber",
+      "title": "Yellow Car",
+      "release_title": "Patricia Barber - A Distortion Of Love",
+      "year": "1992",
+      "label": "Antilles",
+      "country": "US",
+      "discogs_id": 35620465,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/vis-y1foJ0-Js9BH7ihE3Yi6DQN3Y8dINTB9yzgubTE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjIw/NDY1LTE3ODUxMDAz/MzEtNTMyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Joshua Redman Quartet",
+      "title": "Enemies Within",
+      "release_title": "Joshua Redman Quartet - Passage Of Time",
+      "year": "2001",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 9721566,
+      "rating_avg": 4.54,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/u_6D-DL6TQJho1y1cD_HgwYi1PwzzINxIFiJ8jcZB1s/rs:fit/g:sm/q:90/h:413/w:415/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3MjE1/NjYtMTQ4NTMyNDIx/MC05MzUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stanley Turrentine",
+      "title": "Trouble",
+      "release_title": "Stanley Turrentine - Never Let Me Go",
+      "year": "1977",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 8311043,
+      "rating_avg": 4.69,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/2kZa-vU3nieAru2E2VJg7kdrP6QaJIPWKqeSokX-uRI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMTEw/NDMtMTQ3NjIxMTc1/MS04NjI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Charles Bubeck Quartet",
+      "title": "Shut Up And Drive",
+      "release_title": "Charles Bubeck Quartet - The Ventilator",
+      "year": "1996",
+      "label": "Not On Label (Charles Bubeck Quartet Self-released)",
+      "country": "US",
+      "discogs_id": 33577977,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/Uxddgf4qx-W6WN17ZVH3RvSCib1MrkhMER5YPOGt44A/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNTc3/OTc3LTE3NDM1MzU4/ODAtNDA4NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mace Man & Infinious Funk Mob",
+      "title": "They Keep On Look-N For Me",
+      "release_title": "Mace Man And The  Infinious Funk Mob - Reclaiming The Funk",
+      "year": "1998",
+      "label": "Mace Man Entertainment",
+      "country": "US",
+      "discogs_id": 15300792,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/jys3CLLCS9n-QJid3t7rX7maQ_S3-HLxRqKKd8h7-PQ/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MzAw/NzkyLTE1ODk0MDA5/MzktMjQwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Jimmy Giuffre Trio",
+      "title": "Elephant",
+      "release_title": "Jimmy Giuffre Three* - River Chant",
+      "year": "1975",
+      "label": "Choice",
+      "country": "US",
+      "discogs_id": 2278958,
+      "rating_avg": 4.5,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/sVpK1AnUEBAehZCX0SKugSpQN_AA4L0FCsLMv72RuIQ/rs:fit/g:sm/q:90/h:488/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzg5/NTgtMTI5Mjg3NDU0/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Reuben Wilson",
+      "title": "Bus Ride",
+      "release_title": "Reuben Wilson - Blue Mode",
+      "year": "1997",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3569011,
+      "rating_avg": 4.38,
+      "rating_count": 26,
+      "cover_image": "https://i.discogs.com/d28AaK6sJkqg8O3HIKRwV81FQNb4z0Koc-IETNwlqrY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Njkw/MTEtMTU5ODg1MTAy/My05NjY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rotorious",
+      "title": "Psychedelic Worlld",
+      "release_title": "Rotorious - Psychedelic World",
+      "year": "1987",
+      "label": "Rotorious Records",
+      "country": "US",
+      "discogs_id": 11274416,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/MPgbV5CDSTlEMZ2JeJ-qnkIlK5Fj0cc4a6NNMAByepE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjc0/NDE2LTE1NTkzMzc0/MTEtMTQ3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Attitude",
+      "title": "Pump The Nation",
+      "release_title": "Attitude - Pump The Nation",
+      "year": "1983",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 22234510,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/MUbWaVsfYfR9cpZ031xyLb9P0UGFAnBdI_PCxBU6_eo/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjM0/NTEwLTE2NDgwNDI3/ODYtMjUzOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Charles Bubeck Quartet",
+      "title": "Essex Ave",
+      "release_title": "Charles Bubeck Quartet - The Ventilator",
+      "year": "1996",
+      "label": "Not On Label (Charles Bubeck Quartet Self-released)",
+      "country": "US",
+      "discogs_id": 33577977,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/Uxddgf4qx-W6WN17ZVH3RvSCib1MrkhMER5YPOGt44A/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNTc3/OTc3LTE3NDM1MzU4/ODAtNDA4NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Jimmy Giuffre Trio",
+      "title": "The Listening",
+      "release_title": "Jimmy Giuffre Three* - River Chant",
+      "year": "1975",
+      "label": "Choice",
+      "country": "US",
+      "discogs_id": 2278958,
+      "rating_avg": 4.5,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/sVpK1AnUEBAehZCX0SKugSpQN_AA4L0FCsLMv72RuIQ/rs:fit/g:sm/q:90/h:488/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNzg5/NTgtMTI5Mjg3NDU0/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stanley Turrentine",
+      "title": "Without A Song",
+      "release_title": "Stanley Turrentine - Never Let Me Go",
+      "year": "1977",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 8311043,
+      "rating_avg": 4.69,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/2kZa-vU3nieAru2E2VJg7kdrP6QaJIPWKqeSokX-uRI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMTEw/NDMtMTQ3NjIxMTc1/MS04NjI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "95th Congress",
+      "title": "Fiddle De De",
+      "release_title": "95th Congress - The World Today / Fiddle De De",
+      "year": "2016",
+      "label": "Gr8-Heights Records",
+      "country": "US",
+      "discogs_id": 10905961,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/_OB4NibrupVobQqeiLksU2R84gHFojsxYHWUKXbo0LM/rs:fit/g:sm/q:90/h:600/w:557/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwOTA1/OTYxLTE1MDYzMDkw/MTgtNjQ4OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Patricia Barber",
+      "title": "You Stepped Out Of A Dream",
+      "release_title": "Patricia Barber - A Distortion Of Love",
+      "year": "1992",
+      "label": "Antilles",
+      "country": "US",
+      "discogs_id": 35620465,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/vis-y1foJ0-Js9BH7ihE3Yi6DQN3Y8dINTB9yzgubTE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjIw/NDY1LTE3ODUxMDAz/MzEtNTMyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dewey Erney",
+      "title": "Blues in the Night",
+      "release_title": "Dewey Erney - I Remember You, Johnny Mercer!",
+      "year": "2007",
+      "label": "Dewsong Music",
+      "country": "US",
+      "discogs_id": 38674320,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/-dbHcPSAkvL1wNhDX38hjpoA-OT-4G2WZCFmFkeL-UM/rs:fit/g:sm/q:90/h:516/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Njc0/MzIwLTE3OTE3NjE1/ODgtNDE1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sonny Stitt & Brother Jack McDuff",
+      "title": "Ringin' In",
+      "release_title": "Sonny Stitt With Jack McDuff* - Stitt Meets Brother Jack",
+      "year": "1992",
+      "label": "Original Jazz Classics",
+      "country": "US",
+      "discogs_id": 5010269,
+      "rating_avg": 4.4,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/Ra75DhfKP0BZMSFkdm0dN1Ojge9_FABoi3VX-NMir5U/rs:fit/g:sm/q:90/h:387/w:386/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTAy/NjktMTM4MjIwNjUx/Ni03Mjk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Freddie McCoy",
+      "title": "Beans 'N Greens",
+      "release_title": "Freddie McCoy - The Best Of Freddie McCoy",
+      "year": "1980",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 12248467,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://st.discogs.com/ecaad0369b1b0c59b6f6a7b51618f2b73d26354d/images/spacer.gif"
+    },
+    {
+      "artist": "Reuben Wilson",
+      "title": "Knock On Wood",
+      "release_title": "Reuben Wilson - Blue Mode",
+      "year": "1997",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3569011,
+      "rating_avg": 4.38,
+      "rating_count": 26,
+      "cover_image": "https://i.discogs.com/d28AaK6sJkqg8O3HIKRwV81FQNb4z0Koc-IETNwlqrY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Njkw/MTEtMTU5ODg1MTAy/My05NjY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rotorious",
+      "title": "Psychedelic World",
+      "release_title": "Rotorious - Psychedelic World",
+      "year": "1987",
+      "label": "Rotorious Records",
+      "country": "US",
+      "discogs_id": 11274416,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/MPgbV5CDSTlEMZ2JeJ-qnkIlK5Fj0cc4a6NNMAByepE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjc0/NDE2LTE1NTkzMzc0/MTEtMTQ3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Patricia Barber",
+      "title": "Summertime",
+      "release_title": "Patricia Barber - A Distortion Of Love",
+      "year": "1992",
+      "label": "Antilles",
+      "country": "US",
+      "discogs_id": 35620465,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/vis-y1foJ0-Js9BH7ihE3Yi6DQN3Y8dINTB9yzgubTE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjIw/NDY1LTE3ODUxMDAz/MzEtNTMyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Donny Hathaway",
+      "title": "Voices Inside (Everything Is Everything)",
+      "release_title": "Donny Hathaway - Live",
+      "year": "2001",
+      "label": "ATCO Records",
+      "country": "US",
+      "discogs_id": 8823359,
+      "rating_avg": 4.46,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/mFh0fhoGTHJ4ruLQacP0NrLG65F7a6fQvO2fuqb8n-I/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MjMz/NTktMTU5MTM3NTM3/Mi0zNDgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Brother Jack McDuff",
+      "title": "Hippy Dip",
+      "release_title": "Jack McDuff* - The Soulful Drums",
+      "year": "2001",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 15552531,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ZSYXjpbjLa87-ggoG3QpuT2-VSpvg_RVu3kc60_0noo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTUy/NTMxLTE3Nzk4NDk2/NDYtOTI3MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Freddie McCoy",
+      "title": "Listen Here",
+      "release_title": "Freddie McCoy - The Best Of Freddie McCoy",
+      "year": "1980",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 12248467,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://st.discogs.com/ecaad0369b1b0c59b6f6a7b51618f2b73d26354d/images/spacer.gif"
+    },
+    {
+      "artist": "Ralph Towner & Gary Burton",
+      "title": "Innocenti",
+      "release_title": "Ralph Towner, Gary Burton - Slide Show",
+      "year": "1986",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 4099564,
+      "rating_avg": 4.16,
+      "rating_count": 32,
+      "cover_image": "https://i.discogs.com/bAsniplaHgXvlnRL_M2UNbtC8NofNYKfj8unllxrS1o/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTk1/NjQtMTYyNjYwMTQw/NC0yNjgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Donny Hathaway",
+      "title": "What's Goin' On",
+      "release_title": "Donny Hathaway - Live",
+      "year": "2001",
+      "label": "ATCO Records",
+      "country": "US",
+      "discogs_id": 8823359,
+      "rating_avg": 4.46,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/mFh0fhoGTHJ4ruLQacP0NrLG65F7a6fQvO2fuqb8n-I/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4MjMz/NTktMTU5MTM3NTM3/Mi0zNDgxLmpwZWc.jpeg"
+    }
+  ]
+}
