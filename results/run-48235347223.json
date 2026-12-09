@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Miles Davis",
+      "title": "Great Expectations",
+      "release_title": "Miles Davis - Bitches Brew - The Singles",
+      "year": "1998",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 1235496,
+      "rating_avg": 4.71,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/SnQT0OEsyRTY74IFb-tcXvGO8dTIOGvfd0VH1WDEzr4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzU0/OTYtMTUwNzQyMjA2/NS0xNTEyLnBuZw.jpeg"
+    },
+    {
+      "artist": "Ian Dogole Unit",
+      "title": "Funk and Games",
+      "release_title": "Ian Dogole Unit - Funk And Games",
+      "year": "1983",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 24476543,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/8KeuXhJjsJDGIw-JL_S8UcRuZwtEaXfq_A4jzHvJ_cU/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDc2/NTQzLTE2NjI4NTMw/NDItMTAxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Vulfpeck",
+      "title": "It Gets Funkier",
+      "release_title": "Vulfpeck - Mit Peck / Vollmilch",
+      "year": "2015",
+      "label": "Vulf Records",
+      "country": "US",
+      "discogs_id": 17156539,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/EDIjsQ7HLLkr1weNmB2-FyjJgHKyUkfgiRz-avYzRw0/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTU2/NTM5LTE2MTE5MDIy/MTEtNjIzMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Guitar Garden",
+      "title": "China Rose",
+      "release_title": "Guitar Garden - China Rose",
+      "year": "2005",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 5293806,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/0DMI82tD-fl1JQnPnaYmbFnHvVKkBxKcfaQ-ceG-wyY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyOTM4/MDYtMTM4OTgwOTM4/Ny05Mjg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Tropea",
+      "title": "Tamborine",
+      "release_title": "John Tropea - NY Cats Direct",
+      "year": "1986",
+      "label": "DMP",
+      "country": "US",
+      "discogs_id": 21360493,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/kOTvcZZ35seTtqdIU1pClY9gglwzRrDjGL053QP1X1A/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzYw/NDkzLTE2Mzk1ODMx/NDUtMzc0Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Highrise",
+      "title": "Rewind",
+      "release_title": "Highrise (4) - Highrise",
+      "year": "1977",
+      "label": "Brown Door Records",
+      "country": "US",
+      "discogs_id": 8487734,
+      "rating_avg": 4.5,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/FN1kZ4Cl4QCHZs69tA0u-DMsis99XxKfxJn9aEz7VZk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0ODc3/MzQtMTY0MzA3MTY3/NC05NDUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rick James",
+      "title": "Unity",
+      "release_title": "Rick James - Cold Blooded",
+      "year": "1983",
+      "label": "Gordy",
+      "country": "US",
+      "discogs_id": 21602539,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/6ugH1aqC1u3iROj_mkhrVbIj7-2feDXCnsMsoOIz6aU/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjAy/NTM5LTE2NDEzMTIz/NDctNzM3MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "James \"D-Train\" Williams",
+      "title": "Stand Up And Fight",
+      "release_title": "James \"D-Train\" Williams - Miracles Of The Heart",
+      "year": "2011",
+      "label": "Funkytowngrooves",
+      "country": "US",
+      "discogs_id": 3127680,
+      "rating_avg": 4.86,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/TQqsWvKtVMvsdsK4HyEztUMjZBxX87Uj7zjpya7dFRY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMjc2/ODAtMTY0MzMyNDQ1/Ni0zMTY4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Tropea",
+      "title": "The Chant",
+      "release_title": "John Tropea - NY Cats Direct",
+      "year": "1986",
+      "label": "DMP",
+      "country": "US",
+      "discogs_id": 21360493,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/kOTvcZZ35seTtqdIU1pClY9gglwzRrDjGL053QP1X1A/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzYw/NDkzLTE2Mzk1ODMx/NDUtMzc0Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Vulfpeck",
+      "title": "Cars Too",
+      "release_title": "Vulfpeck - Mit Peck / Vollmilch",
+      "year": "2015",
+      "label": "Vulf Records",
+      "country": "US",
+      "discogs_id": 17156539,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/EDIjsQ7HLLkr1weNmB2-FyjJgHKyUkfgiRz-avYzRw0/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTU2/NTM5LTE2MTE5MDIy/MTEtNjIzMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Frank Gambale",
+      "title": "Spending Sunday With You",
+      "release_title": "Frank Gambale - Brave New Guitar",
+      "year": "1992",
+      "label": "Legato",
+      "country": "US",
+      "discogs_id": 9878537,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/CyXEr--luM4pJbhar0iqHxq4URbgyXb-u_pvbxj5iMU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4Nzg1/MzctMTQ4NzgzNjk4/My01OTA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mike Nock",
+      "title": "Mind Bind",
+      "release_title": "Mike Nock - Succubus",
+      "year": "1981",
+      "label": "Sutra Records",
+      "country": "US",
+      "discogs_id": 3775355,
+      "rating_avg": 4.07,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/RSDB063qcpaZgRkODGnJBe_hI-IHP31Hc8qQ-R7gT44/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzUz/NTUtMTM0MzkzMTc3/NS0yMjMxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Snarky Puppy",
+      "title": "Tour Footage",
+      "release_title": "Snarky Puppy - groundUP",
+      "year": "2012",
+      "label": "GroundUP Music",
+      "country": "US",
+      "discogs_id": 18566917,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/ujcMRy7gbyOT1z1q_WIR9DwD93ZyycXE8DTfjkaRXXg/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTY2/OTE3LTE3NzM3MDgw/OTQtMzM1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rick James",
+      "title": "P.I.M.P. The S.I.M.P.",
+      "release_title": "Rick James - Cold Blooded",
+      "year": "1983",
+      "label": "Gordy",
+      "country": "US",
+      "discogs_id": 21602539,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/6ugH1aqC1u3iROj_mkhrVbIj7-2feDXCnsMsoOIz6aU/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjAy/NTM5LTE2NDEzMTIz/NDctNzM3MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rick James",
+      "title": "Doin' It",
+      "release_title": "Rick James - Cold Blooded",
+      "year": "1983",
+      "label": "Gordy",
+      "country": "US",
+      "discogs_id": 21602539,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/6ugH1aqC1u3iROj_mkhrVbIj7-2feDXCnsMsoOIz6aU/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjAy/NTM5LTE2NDEzMTIz/NDctNzM3MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Vulfpeck",
+      "title": "A Walk To Remember",
+      "release_title": "Vulfpeck - Mit Peck / Vollmilch",
+      "year": "2015",
+      "label": "Vulf Records",
+      "country": "US",
+      "discogs_id": 17156539,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/EDIjsQ7HLLkr1weNmB2-FyjJgHKyUkfgiRz-avYzRw0/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTU2/NTM5LTE2MTE5MDIy/MTEtNjIzMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Guitar Garden",
+      "title": "Lotus",
+      "release_title": "Guitar Garden - China Rose",
+      "year": "2005",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 5293806,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/0DMI82tD-fl1JQnPnaYmbFnHvVKkBxKcfaQ-ceG-wyY/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyOTM4/MDYtMTM4OTgwOTM4/Ny05Mjg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Vulfpeck",
+      "title": "Outro",
+      "release_title": "Vulfpeck - Mit Peck / Vollmilch",
+      "year": "2015",
+      "label": "Vulf Records",
+      "country": "US",
+      "discogs_id": 17156539,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/EDIjsQ7HLLkr1weNmB2-FyjJgHKyUkfgiRz-avYzRw0/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTU2/NTM5LTE2MTE5MDIy/MTEtNjIzMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Highrise",
+      "title": "Passing Steps",
+      "release_title": "Highrise (4) - Highrise",
+      "year": "1977",
+      "label": "Brown Door Records",
+      "country": "US",
+      "discogs_id": 8487734,
+      "rating_avg": 4.5,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/FN1kZ4Cl4QCHZs69tA0u-DMsis99XxKfxJn9aEz7VZk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0ODc3/MzQtMTY0MzA3MTY3/NC05NDUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Snarky Puppy",
+      "title": "Young Stuff",
+      "release_title": "Snarky Puppy - groundUP",
+      "year": "2012",
+      "label": "GroundUP Music",
+      "country": "US",
+      "discogs_id": 18566917,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/ujcMRy7gbyOT1z1q_WIR9DwD93ZyycXE8DTfjkaRXXg/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTY2/OTE3LTE3NzM3MDgw/OTQtMzM1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Frank Gambale",
+      "title": "Blues For Hollywood",
+      "release_title": "Frank Gambale - Brave New Guitar",
+      "year": "1992",
+      "label": "Legato",
+      "country": "US",
+      "discogs_id": 9878537,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/CyXEr--luM4pJbhar0iqHxq4URbgyXb-u_pvbxj5iMU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4Nzg1/MzctMTQ4NzgzNjk4/My01OTA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bob James",
+      "title": "Far From Turtle",
+      "release_title": "Bob James - Grand Piano Canyon",
+      "year": "1990",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 3416765,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/lxcF-2Tm7k5uGjhy6jyhLgVVmcPHBKtpUnsGftCt9Jk/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MTY3/NjUtMTMyOTU4ODYw/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Bomb Squad",
+      "title": "Over the Edge",
+      "release_title": "The Bomb Squad (11) - The Bomb Squad II",
+      "year": "2005",
+      "label": "Starbangin' Entertainment",
+      "country": "US",
+      "discogs_id": 12877405,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/_U6hzi2te5JEvLYCZHyAqOiUSKFAGOJNC-92VEWrx5Q/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyODc3/NDA1LTE1NDM2ODg1/MDctMzg0MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jean-Luc Ponty",
+      "title": "No Strings Attached",
+      "release_title": "Jean-Luc Ponty - Live",
+      "year": "1979",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 32223381,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/UjsGhh7nzeDZXYq-ztfJc_9JJys4FYHBbvw2hXjSZgE/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMjIz/MzgxLTE3MzEwMDA5/MDUtMzk2Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "John Tropea",
+      "title": "Mr. Music",
+      "release_title": "John Tropea - NY Cats Direct",
+      "year": "1986",
+      "label": "DMP",
+      "country": "US",
+      "discogs_id": 21360493,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/kOTvcZZ35seTtqdIU1pClY9gglwzRrDjGL053QP1X1A/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMzYw/NDkzLTE2Mzk1ODMx/NDUtMzc0Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "James \"D-Train\" Williams",
+      "title": "Oh How I Love You (Girl) (12\" Extended Mix)",
+      "release_title": "James \"D-Train\" Williams - Miracles Of The Heart",
+      "year": "2011",
+      "label": "Funkytowngrooves",
+      "country": "US",
+      "discogs_id": 3127680,
+      "rating_avg": 4.86,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/TQqsWvKtVMvsdsK4HyEztUMjZBxX87Uj7zjpya7dFRY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMjc2/ODAtMTY0MzMyNDQ1/Ni0zMTY4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "James \"D-Train\" Williams",
+      "title": "I Got Your Number",
+      "release_title": "James \"D-Train\" Williams - Miracles Of The Heart",
+      "year": "2011",
+      "label": "Funkytowngrooves",
+      "country": "US",
+      "discogs_id": 3127680,
+      "rating_avg": 4.86,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/TQqsWvKtVMvsdsK4HyEztUMjZBxX87Uj7zjpya7dFRY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMjc2/ODAtMTY0MzMyNDQ1/Ni0zMTY4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Snarky Puppy",
+      "title": "Quarter Master",
+      "release_title": "Snarky Puppy - groundUP",
+      "year": "2012",
+      "label": "GroundUP Music",
+      "country": "US",
+      "discogs_id": 18566917,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/ujcMRy7gbyOT1z1q_WIR9DwD93ZyycXE8DTfjkaRXXg/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NTY2/OTE3LTE3NzM3MDgw/OTQtMzM1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Miles Davis",
+      "title": "The Little Blue Frog",
+      "release_title": "Miles Davis - Bitches Brew - The Singles",
+      "year": "1998",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 1235496,
+      "rating_avg": 4.71,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/SnQT0OEsyRTY74IFb-tcXvGO8dTIOGvfd0VH1WDEzr4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzU0/OTYtMTUwNzQyMjA2/NS0xNTEyLnBuZw.jpeg"
+    },
+    {
+      "artist": "Al Garcia",
+      "title": "The Red Queen's Race",
+      "release_title": "Al Garcia (4) - Alternate Realities",
+      "year": "2006",
+      "label": "Wandlar Productions",
+      "country": "US",
+      "discogs_id": 13094789,
+      "rating_avg": 4.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/TZ-FkfgFnCoHuRAXPr5fxkI4ud3wx2Y9I-yKSKpfuCw/rs:fit/g:sm/q:90/h:349/w:355/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDk0/Nzg5LTE1NDc5NjQ2/MTYtNTk4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rick Bishop",
+      "title": "Pent Up House",
+      "release_title": "Rick Bishop (2) - Mister Hide",
+      "year": "1982",
+      "label": "Pep Records",
+      "country": "US",
+      "discogs_id": 5238347,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/HR3MvYdEC8olEQ6WM0Dq9TC2EyCAS5Aa9XuhS04cnWg/rs:fit/g:sm/q:90/h:600/w:577/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyMzgz/NDctMTQzMzg2NjY1/Mi05ODYzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mike Nock",
+      "title": "Love Child",
+      "release_title": "Mike Nock - Succubus",
+      "year": "1981",
+      "label": "Sutra Records",
+      "country": "US",
+      "discogs_id": 3775355,
+      "rating_avg": 4.07,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/RSDB063qcpaZgRkODGnJBe_hI-IHP31Hc8qQ-R7gT44/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzUz/NTUtMTM0MzkzMTc3/NS0yMjMxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rick Bishop",
+      "title": "Dorsai",
+      "release_title": "Rick Bishop (2) - Mister Hide",
+      "year": "1982",
+      "label": "Pep Records",
+      "country": "US",
+      "discogs_id": 5238347,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/HR3MvYdEC8olEQ6WM0Dq9TC2EyCAS5Aa9XuhS04cnWg/rs:fit/g:sm/q:90/h:600/w:577/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyMzgz/NDctMTQzMzg2NjY1/Mi05ODYzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Al Garcia",
+      "title": "A Place in the Sun",
+      "release_title": "Al Garcia (4) - Alternate Realities",
+      "year": "2006",
+      "label": "Wandlar Productions",
+      "country": "US",
+      "discogs_id": 13094789,
+      "rating_avg": 4.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/TZ-FkfgFnCoHuRAXPr5fxkI4ud3wx2Y9I-yKSKpfuCw/rs:fit/g:sm/q:90/h:349/w:355/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDk0/Nzg5LTE1NDc5NjQ2/MTYtNTk4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Highrise",
+      "title": "Probe",
+      "release_title": "Highrise (4) - Highrise",
+      "year": "1977",
+      "label": "Brown Door Records",
+      "country": "US",
+      "discogs_id": 8487734,
+      "rating_avg": 4.5,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/FN1kZ4Cl4QCHZs69tA0u-DMsis99XxKfxJn9aEz7VZk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg0ODc3/MzQtMTY0MzA3MTY3/NC05NDUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mike Nock",
+      "title": "Recollections",
+      "release_title": "Mike Nock - Succubus",
+      "year": "1981",
+      "label": "Sutra Records",
+      "country": "US",
+      "discogs_id": 3775355,
+      "rating_avg": 4.07,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/RSDB063qcpaZgRkODGnJBe_hI-IHP31Hc8qQ-R7gT44/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NzUz/NTUtMTM0MzkzMTc3/NS0yMjMxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bob James",
+      "title": "Bare Bones",
+      "release_title": "Bob James - Grand Piano Canyon",
+      "year": "1990",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 3416765,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/lxcF-2Tm7k5uGjhy6jyhLgVVmcPHBKtpUnsGftCt9Jk/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MTY3/NjUtMTMyOTU4ODYw/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Miles Davis",
+      "title": "Miles Runs The Voodoo Down",
+      "release_title": "Miles Davis - Bitches Brew - The Singles",
+      "year": "1998",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 1235496,
+      "rating_avg": 4.71,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/SnQT0OEsyRTY74IFb-tcXvGO8dTIOGvfd0VH1WDEzr4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzU0/OTYtMTUwNzQyMjA2/NS0xNTEyLnBuZw.jpeg"
+    },
+    {
+      "artist": "Frank Gambale",
+      "title": "Fe Fi Fo Funk",
+      "release_title": "Frank Gambale - Brave New Guitar",
+      "year": "1992",
+      "label": "Legato",
+      "country": "US",
+      "discogs_id": 9878537,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/CyXEr--luM4pJbhar0iqHxq4URbgyXb-u_pvbxj5iMU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4Nzg1/MzctMTQ4NzgzNjk4/My01OTA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Frank Gambale",
+      "title": "Song For Family",
+      "release_title": "Frank Gambale - Brave New Guitar",
+      "year": "1992",
+      "label": "Legato",
+      "country": "US",
+      "discogs_id": 9878537,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/CyXEr--luM4pJbhar0iqHxq4URbgyXb-u_pvbxj5iMU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4Nzg1/MzctMTQ4NzgzNjk4/My01OTA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bob James",
+      "title": "Svengali",
+      "release_title": "Bob James - Grand Piano Canyon",
+      "year": "1990",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 3416765,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/lxcF-2Tm7k5uGjhy6jyhLgVVmcPHBKtpUnsGftCt9Jk/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MTY3/NjUtMTMyOTU4ODYw/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Love Healer",
+      "title": "Sister Sheila",
+      "release_title": "The Love Healer - Sister Sheila",
+      "year": "1975",
+      "label": "Sal / Wa Records",
+      "country": "US",
+      "discogs_id": 11787370,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/tOTy5HmS7gkx9_6HBzsBtiLfAwJ-vQ4qDuYf0sqpk6U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzg3/MzcwLTE1MjIzODEz/NDUtODExMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Miles Davis",
+      "title": "Spanish Key",
+      "release_title": "Miles Davis - Bitches Brew - The Singles",
+      "year": "1998",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 1235496,
+      "rating_avg": 4.71,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/SnQT0OEsyRTY74IFb-tcXvGO8dTIOGvfd0VH1WDEzr4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzU0/OTYtMTUwNzQyMjA2/NS0xNTEyLnBuZw.jpeg"
+    },
+    {
+      "artist": "Bob James",
+      "title": "\"...Stop That!\"",
+      "release_title": "Bob James - Grand Piano Canyon",
+      "year": "1990",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 3416765,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/lxcF-2Tm7k5uGjhy6jyhLgVVmcPHBKtpUnsGftCt9Jk/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MTY3/NjUtMTMyOTU4ODYw/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jean-Luc Ponty",
+      "title": "Aurora Part II",
+      "release_title": "Jean-Luc Ponty - Live",
+      "year": "1979",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 32223381,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/UjsGhh7nzeDZXYq-ztfJc_9JJys4FYHBbvw2hXjSZgE/rs:fit/g:sm/q:90/h:600/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMjIz/MzgxLTE3MzEwMDA5/MDUtMzk2Ni5qcGVn.jpeg"
+    }
+  ]
+}
