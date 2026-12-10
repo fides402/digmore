@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "John Klemmer",
+      "title": "Utopia: Man's Dream, Part 1",
+      "release_title": "John Klemmer - Waterfalls",
+      "year": "1977",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 25973752,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/81L-6u7n7eHf__dLjC0CjCRtDp_zwLldWo5crJVgcZU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTcz/NzUyLTE2NzU2NDU3/NjMtODA5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Miles Davis",
+      "title": "Red China Blues",
+      "release_title": "Miles Davis - Get Up With It",
+      "year": "2000",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 11936134,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/xT1je8XKrIcqbVsAAYQnHhaQPz8mP6imiRvg1E-ZJaU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTM2/MTM0LTE1ODg4NDU0/NjQtMjQzOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Johnny Guitar Watson",
+      "title": "Johnny G. Is Back",
+      "release_title": "Johnny \"Guitar\" Watson* - The Funk Anthology",
+      "year": "2005",
+      "label": "Shout! Factory",
+      "country": "US",
+      "discogs_id": 4947099,
+      "rating_avg": 4.3,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/QzmVF-p-nVvfL-nNmjWpAhvD_a7EQ2rotEH0HtxS_Lc/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NDcw/OTktMTM4MDI2MTYw/My05NjQ3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Klemmer",
+      "title": "Centrifugal Force",
+      "release_title": "John Klemmer - Waterfalls",
+      "year": "1977",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 25973752,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/81L-6u7n7eHf__dLjC0CjCRtDp_zwLldWo5crJVgcZU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTcz/NzUyLTE2NzU2NDU3/NjMtODA5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "The Black Disciple",
+      "release_title": "Donald Byrd - A New Perspective",
+      "year": "1985",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3515486,
+      "rating_avg": 4.8,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/gwYNfLedvD4axohh4BlUj7c3sKLqhuwOepep4jARfiM/rs:fit/g:sm/q:90/h:586/w:371/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTU0/ODYtMTM2NDM3NzQ1/OC03MTA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cam Newton",
+      "title": "Shimmering Waters",
+      "release_title": "Cam Newton - The Motive Behind The Smile",
+      "year": "1979",
+      "label": "Inner City Records",
+      "country": "US",
+      "discogs_id": 2800832,
+      "rating_avg": 4.25,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/rodghXdt-hXiA3eCtz_R0rNeLqpR6GEBq4588fkfLhY/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDA4/MzItMTM3ODQ1MDY5/OS0xNzM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lou Rawls",
+      "title": "Since I Met You Baby",
+      "release_title": "Lou Rawls - The Jazz Channel Presents Lou Rawls",
+      "year": "2000",
+      "label": "Image Entertainment",
+      "country": "US",
+      "discogs_id": 14681038,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/upJp6yzVJEKAWY8uipEik32KEUOKH4K4VZM82BN6V0c/rs:fit/g:sm/q:90/h:551/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njgx/MDM4LTE1Nzk1MjAy/NjEtNDcwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Weather Report",
+      "title": "Palladium",
+      "release_title": "Weather Report - Heavy Weather",
+      "year": "1997",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 24214697,
+      "rating_avg": 4.54,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/_MiipdfSa-X446_YCWVWPrvfQ9ojnET2FD51HYErCEM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjE0/Njk3LTE2NjA2MTEz/OTItOTcwMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lou Rawls",
+      "title": "Stormy Monday",
+      "release_title": "Lou Rawls - The Jazz Channel Presents Lou Rawls",
+      "year": "2000",
+      "label": "Image Entertainment",
+      "country": "US",
+      "discogs_id": 14681038,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/upJp6yzVJEKAWY8uipEik32KEUOKH4K4VZM82BN6V0c/rs:fit/g:sm/q:90/h:551/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njgx/MDM4LTE1Nzk1MjAy/NjEtNDcwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cam Newton",
+      "title": "Leo's Mode",
+      "release_title": "Cam Newton - The Motive Behind The Smile",
+      "year": "1979",
+      "label": "Inner City Records",
+      "country": "US",
+      "discogs_id": 2800832,
+      "rating_avg": 4.25,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/rodghXdt-hXiA3eCtz_R0rNeLqpR6GEBq4588fkfLhY/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDA4/MzItMTM3ODQ1MDY5/OS0xNzM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Karl Hector & The Malcouns",
+      "title": "J.B. Rip",
+      "release_title": "Karl Hector And The Malcouns - J.B. Rip / Popcorn With A Feeling",
+      "year": "2008",
+      "label": "Now-Again Records",
+      "country": "US",
+      "discogs_id": 1403984,
+      "rating_avg": 4.46,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/4NG11_0hDvz6Be3v3cVdjXtepihvIK1aMneM736tBqk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDM5/ODQtMTU5NTQxMzIx/NC02MTAzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Weather Report",
+      "title": "Birdland",
+      "release_title": "Weather Report - Heavy Weather",
+      "year": "1997",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 24214697,
+      "rating_avg": 4.54,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/_MiipdfSa-X446_YCWVWPrvfQ9ojnET2FD51HYErCEM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjE0/Njk3LTE2NjA2MTEz/OTItOTcwMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Unknown Artist",
+      "title": "Beat 3 - On The Go (Rough Funk)",
+      "release_title": "Unknown Artist - Educational Series Vol.1 (Drums)",
+      "year": "2001",
+      "label": "Soul Fire",
+      "country": "US",
+      "discogs_id": 1126801,
+      "rating_avg": 4.43,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/N94he_-jbSbBV9WuD6Z2x4mCw0nIiS91aMJZG2lSAWg/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjY4/MDEtMTUyNDk0MzQ5/NS05NDY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Cristo Redentor",
+      "release_title": "Donald Byrd - A New Perspective",
+      "year": "1985",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3515486,
+      "rating_avg": 4.8,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/gwYNfLedvD4axohh4BlUj7c3sKLqhuwOepep4jARfiM/rs:fit/g:sm/q:90/h:586/w:371/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTU0/ODYtMTM2NDM3NzQ1/OC03MTA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Johnny Guitar Watson",
+      "title": "A Real Mother For Ya",
+      "release_title": "Johnny \"Guitar\" Watson* - The Funk Anthology",
+      "year": "2005",
+      "label": "Shout! Factory",
+      "country": "US",
+      "discogs_id": 4947099,
+      "rating_avg": 4.3,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/QzmVF-p-nVvfL-nNmjWpAhvD_a7EQ2rotEH0HtxS_Lc/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NDcw/OTktMTM4MDI2MTYw/My05NjQ3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Miles Davis",
+      "title": "Honky Tonk",
+      "release_title": "Miles Davis - Get Up With It",
+      "year": "2000",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 11936134,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/xT1je8XKrIcqbVsAAYQnHhaQPz8mP6imiRvg1E-ZJaU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTM2/MTM0LTE1ODg4NDU0/NjQtMjQzOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ian Dogole Unit",
+      "title": "Funk and Games",
+      "release_title": "Ian Dogole Unit - Funk And Games",
+      "year": "1983",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 24476543,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/8KeuXhJjsJDGIw-JL_S8UcRuZwtEaXfq_A4jzHvJ_cU/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDc2/NTQzLTE2NjI4NTMw/NDItMTAxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lou Rawls",
+      "title": "Tobacco Road",
+      "release_title": "Lou Rawls - The Jazz Channel Presents Lou Rawls",
+      "year": "2000",
+      "label": "Image Entertainment",
+      "country": "US",
+      "discogs_id": 14681038,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/upJp6yzVJEKAWY8uipEik32KEUOKH4K4VZM82BN6V0c/rs:fit/g:sm/q:90/h:551/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njgx/MDM4LTE1Nzk1MjAy/NjEtNDcwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Juanita Fleming",
+      "title": "Thank You Lord",
+      "release_title": "Juanita Fleming - Blessed Be Your Nane",
+      "year": "1997",
+      "label": "Baka Music",
+      "country": "US",
+      "discogs_id": 25197760,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/fb652f3de4ded60f22b2a2a0cad569a245f5625d/images/spacer.gif"
+    },
+    {
+      "artist": "Herbie Hancock",
+      "title": "Trust Me",
+      "release_title": "Herbie Hancock - Ready Or Not / Trust Me",
+      "year": "1979",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 1298447,
+      "rating_avg": 4.07,
+      "rating_count": 15,
+      "cover_image": "https://i.discogs.com/RWFgURfdxndVkBQKwAyZBxO3SNoiKPb4Zbyy1ZoYLEI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTg0/NDctMTI4Mjg4OTU4/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Phil Woods & Chris Swansen",
+      "title": "Doxy For Snoops",
+      "release_title": "Phil Woods / Chris Swansen - Crazy Horse",
+      "year": "1981",
+      "label": "Sea Breeze Jazz",
+      "country": "US",
+      "discogs_id": 3828099,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/Y-6iKR2xfi9eH28iwJL8p8KkQ-S54MTUY2tDeDHNAns/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjgw/OTktMTQ3NzU1MjM1/Ni00Mjk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Johnny Guitar Watson",
+      "title": "I Don't Want To Be President",
+      "release_title": "Johnny \"Guitar\" Watson* - The Funk Anthology",
+      "year": "2005",
+      "label": "Shout! Factory",
+      "country": "US",
+      "discogs_id": 4947099,
+      "rating_avg": 4.3,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/QzmVF-p-nVvfL-nNmjWpAhvD_a7EQ2rotEH0HtxS_Lc/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5NDcw/OTktMTM4MDI2MTYw/My05NjQ3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ca$hflow",
+      "title": "Love Education (7\" Remix)",
+      "release_title": "Ca$hflow - Love Education (7\" Remix)",
+      "year": "1988",
+      "label": "Mercury",
+      "country": "US",
+      "discogs_id": 6404581,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/0fmg01HH7XZ69qjDtj9kFEsHY9wunL600L_atdd_x-Y/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDQ1/ODEtMTY3MjE4NDk0/OC01NzM2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ian Dogole Unit",
+      "title": "Essence Of Eucalyptus",
+      "release_title": "Ian Dogole Unit - Funk And Games",
+      "year": "1983",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 24476543,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/8KeuXhJjsJDGIw-JL_S8UcRuZwtEaXfq_A4jzHvJ_cU/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDc2/NTQzLTE2NjI4NTMw/NDItMTAxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ron Boustead",
+      "title": "When Love Comes Back",
+      "release_title": "Ron Boustead - Blend",
+      "year": "2006",
+      "label": "Art-Rock Music",
+      "country": "US",
+      "discogs_id": 7073921,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/dlmyhwSTZtGtlic8VWFB61Kua3N9Kna1XawO--hBl4E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNzM5/MjEtMTQzMzA5Mzcz/Ny0zNjg2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Unknown Artist",
+      "title": "Beat 8 - Double Cross (Heavy Funk)",
+      "release_title": "Unknown Artist - Educational Series Vol.1 (Drums)",
+      "year": "2001",
+      "label": "Soul Fire",
+      "country": "US",
+      "discogs_id": 1126801,
+      "rating_avg": 4.43,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/N94he_-jbSbBV9WuD6Z2x4mCw0nIiS91aMJZG2lSAWg/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjY4/MDEtMTUyNDk0MzQ5/NS05NDY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Unknown Artist",
+      "title": "Beat 4 - Already There (Rough Funk)",
+      "release_title": "Unknown Artist - Educational Series Vol.1 (Drums)",
+      "year": "2001",
+      "label": "Soul Fire",
+      "country": "US",
+      "discogs_id": 1126801,
+      "rating_avg": 4.43,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/N94he_-jbSbBV9WuD6Z2x4mCw0nIiS91aMJZG2lSAWg/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjY4/MDEtMTUyNDk0MzQ5/NS05NDY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Grady Tate",
+      "title": "Sitting In Limbo",
+      "release_title": "Grady Tate - Movin' Day",
+      "year": "2015",
+      "label": "Good Time Records",
+      "country": "US",
+      "discogs_id": 34251316,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Uuf-2P5JlapoNsAE0boHrRHL-kJzgvk8CNJOi1Alejg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MjUx/MzE2LTE3NDk4ODMy/NjMtMjE4Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lou Rawls",
+      "title": "Natural Man",
+      "release_title": "Lou Rawls - The Jazz Channel Presents Lou Rawls",
+      "year": "2000",
+      "label": "Image Entertainment",
+      "country": "US",
+      "discogs_id": 14681038,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/upJp6yzVJEKAWY8uipEik32KEUOKH4K4VZM82BN6V0c/rs:fit/g:sm/q:90/h:551/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Njgx/MDM4LTE1Nzk1MjAy/NjEtNDcwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cam Newton",
+      "title": "Desert Spaces",
+      "release_title": "Cam Newton - The Motive Behind The Smile",
+      "year": "1979",
+      "label": "Inner City Records",
+      "country": "US",
+      "discogs_id": 2800832,
+      "rating_avg": 4.25,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/rodghXdt-hXiA3eCtz_R0rNeLqpR6GEBq4588fkfLhY/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDA4/MzItMTM3ODQ1MDY5/OS0xNzM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Beast Of Burden",
+      "release_title": "Donald Byrd - A New Perspective",
+      "year": "1985",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3515486,
+      "rating_avg": 4.8,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/gwYNfLedvD4axohh4BlUj7c3sKLqhuwOepep4jARfiM/rs:fit/g:sm/q:90/h:586/w:371/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTU0/ODYtMTM2NDM3NzQ1/OC03MTA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Miles Davis",
+      "title": "He Loved Him Madly",
+      "release_title": "Miles Davis - Get Up With It",
+      "year": "2000",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 11936134,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/xT1je8XKrIcqbVsAAYQnHhaQPz8mP6imiRvg1E-ZJaU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTM2/MTM0LTE1ODg4NDU0/NjQtMjQzOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ron Boustead",
+      "title": "Spanish Star",
+      "release_title": "Ron Boustead - Blend",
+      "year": "2006",
+      "label": "Art-Rock Music",
+      "country": "US",
+      "discogs_id": 7073921,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/dlmyhwSTZtGtlic8VWFB61Kua3N9Kna1XawO--hBl4E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNzM5/MjEtMTQzMzA5Mzcz/Ny0zNjg2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Juanita Fleming",
+      "title": "Don't Just Hang In",
+      "release_title": "Juanita Fleming - Blessed Be Your Nane",
+      "year": "1997",
+      "label": "Baka Music",
+      "country": "US",
+      "discogs_id": 25197760,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/fb652f3de4ded60f22b2a2a0cad569a245f5625d/images/spacer.gif"
+    },
+    {
+      "artist": "Phil Woods & Chris Swansen",
+      "title": "Smoke From Medicine Lodge",
+      "release_title": "Phil Woods / Chris Swansen - Crazy Horse",
+      "year": "1981",
+      "label": "Sea Breeze Jazz",
+      "country": "US",
+      "discogs_id": 3828099,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/Y-6iKR2xfi9eH28iwJL8p8KkQ-S54MTUY2tDeDHNAns/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjgw/OTktMTQ3NzU1MjM1/Ni00Mjk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Phil Woods & Chris Swansen",
+      "title": "Samba Noël",
+      "release_title": "Phil Woods / Chris Swansen - Crazy Horse",
+      "year": "1981",
+      "label": "Sea Breeze Jazz",
+      "country": "US",
+      "discogs_id": 3828099,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/Y-6iKR2xfi9eH28iwJL8p8KkQ-S54MTUY2tDeDHNAns/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4Mjgw/OTktMTQ3NzU1MjM1/Ni00Mjk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Herbie Hancock",
+      "title": "Ready Or Not",
+      "release_title": "Herbie Hancock - Ready Or Not / Trust Me",
+      "year": "1979",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 1298447,
+      "rating_avg": 4.07,
+      "rating_count": 15,
+      "cover_image": "https://i.discogs.com/RWFgURfdxndVkBQKwAyZBxO3SNoiKPb4Zbyy1ZoYLEI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyOTg0/NDctMTI4Mjg4OTU4/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Grady Tate",
+      "title": "Movin' Day",
+      "release_title": "Grady Tate - Movin' Day",
+      "year": "2015",
+      "label": "Good Time Records",
+      "country": "US",
+      "discogs_id": 34251316,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Uuf-2P5JlapoNsAE0boHrRHL-kJzgvk8CNJOi1Alejg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MjUx/MzE2LTE3NDk4ODMy/NjMtMjE4Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "John Klemmer",
+      "title": "There's Some Light Ahead",
+      "release_title": "John Klemmer - Waterfalls",
+      "year": "1977",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 25973752,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/81L-6u7n7eHf__dLjC0CjCRtDp_zwLldWo5crJVgcZU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTcz/NzUyLTE2NzU2NDU3/NjMtODA5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ron Boustead",
+      "title": "One World",
+      "release_title": "Ron Boustead - Blend",
+      "year": "2006",
+      "label": "Art-Rock Music",
+      "country": "US",
+      "discogs_id": 7073921,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/dlmyhwSTZtGtlic8VWFB61Kua3N9Kna1XawO--hBl4E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNzM5/MjEtMTQzMzA5Mzcz/Ny0zNjg2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ron Boustead",
+      "title": "Waiting For A Miracle",
+      "release_title": "Ron Boustead - Blend",
+      "year": "2006",
+      "label": "Art-Rock Music",
+      "country": "US",
+      "discogs_id": 7073921,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/dlmyhwSTZtGtlic8VWFB61Kua3N9Kna1XawO--hBl4E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNzM5/MjEtMTQzMzA5Mzcz/Ny0zNjg2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Elijah",
+      "release_title": "Donald Byrd - A New Perspective",
+      "year": "1985",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3515486,
+      "rating_avg": 4.8,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/gwYNfLedvD4axohh4BlUj7c3sKLqhuwOepep4jARfiM/rs:fit/g:sm/q:90/h:586/w:371/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MTU0/ODYtMTM2NDM3NzQ1/OC03MTA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Weather Report",
+      "title": "The Juggler",
+      "release_title": "Weather Report - Heavy Weather",
+      "year": "1997",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 24214697,
+      "rating_avg": 4.54,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/_MiipdfSa-X446_YCWVWPrvfQ9ojnET2FD51HYErCEM/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0MjE0/Njk3LTE2NjA2MTEz/OTItOTcwMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cam Newton",
+      "title": "Rearview Suspension",
+      "release_title": "Cam Newton - The Motive Behind The Smile",
+      "year": "1979",
+      "label": "Inner City Records",
+      "country": "US",
+      "discogs_id": 2800832,
+      "rating_avg": 4.25,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/rodghXdt-hXiA3eCtz_R0rNeLqpR6GEBq4588fkfLhY/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDA4/MzItMTM3ODQ1MDY5/OS0xNzM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sharon Jones & The Dap-Kings",
+      "title": "What Have You Done For Me Lately (Part 1)",
+      "release_title": "Sharon Jones & The Dap-Kings - What Have You Done For Me Lately",
+      "year": "2002",
+      "label": "Daptone Records",
+      "country": "US",
+      "discogs_id": 837527,
+      "rating_avg": 4.47,
+      "rating_count": 36,
+      "cover_image": "https://i.discogs.com/ysStzIgXvqgir-ka5Uq8_RaZKryhNUL-sS-au946-2k/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNzUy/Ny0xNDg1MjE1OTQ0/LTc0OTYuanBlZw.jpeg"
+    }
+  ]
+}
