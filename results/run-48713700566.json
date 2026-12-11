@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Sérgio Mendes & Brasil '66",
+      "title": "You Stepped Out Of A Dream",
+      "release_title": "Sérgio Mendes & Brasil '66 - Masquerade",
+      "year": "1980",
+      "label": "Pickwick",
+      "country": "US",
+      "discogs_id": 3948488,
+      "rating_avg": 4.28,
+      "rating_count": 18,
+      "cover_image": "https://i.discogs.com/zA6XDDssmYomNkAoAlDp_SjZw0-wzcFe01YpW6HgSd4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDg0/ODgtMTU2OTUxMzEz/Ny0xNjY4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Spyro Gyra",
+      "title": "Jubilee",
+      "release_title": "Spyro Gyra - Morning Dance",
+      "year": "1979",
+      "label": "Infinity Records",
+      "country": "US",
+      "discogs_id": 24469742,
+      "rating_avg": 4.0,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/he_WXxFBvU29g0sufi-AUwbTTzfCF_E8ihGs4S_6lX0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDY5/NzQyLTE2NjI5MjUz/OTAtNTgyMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Passport",
+      "title": "Earthmusic",
+      "release_title": "Passport (2) - Balance Of Happiness",
+      "year": "1990",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 7774123,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/Y1sPq2TKOe2M1h79KzlHrVwdjLvAAKzg8QQzNCjJTmo/rs:fit/g:sm/q:90/h:575/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NzQx/MjMtMTQ0ODQ4NDkw/Mi05NzIwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nigel Wallace-Price",
+      "title": "Live Wire",
+      "release_title": "Various - Bossa Brava 3",
+      "year": "1998",
+      "label": "Instinct Records",
+      "country": "US",
+      "discogs_id": 509648,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/HSq8D6hGOZh58DHOIhLJIhDkBikSpP6M-vsA0Yvw_Q8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwOTY0/OC0xNDczNzI1OTgx/LTE1MDEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Garage A Trois",
+      "title": "Antoine",
+      "release_title": "Garage A Trois - Outre Mer",
+      "year": "2005",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 37073997,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/AFH2LU85-E5xffn6VKnGQDoQe5NjDMzSILBOWu4e78U/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDcz/OTk3LTE3NzY0NjYw/MzYtNTAxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mike Marshall & Jovino Santos Neto",
+      "title": "Tertúlia",
+      "release_title": "Mike Marshall (2), Jovino Santos Neto - Serenata (The Music Of Hermeto Pascoal)",
+      "year": "2003",
+      "label": "Adventure Music",
+      "country": "US",
+      "discogs_id": 13099627,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/bEN2a-SL-vV4MpPk6naRtzJ5bNpZIEQSRIcsFbfGdjs/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDk5/NjI3LTE1NDgwMzg2/MjctNzA4Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Al Di Meola",
+      "title": "Dark Eye Tango",
+      "release_title": "Al Di Meola - Casino",
+      "year": "1978",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 12273824,
+      "rating_avg": 4.32,
+      "rating_count": 44,
+      "cover_image": "https://i.discogs.com/XkDFPl6pSrqmhdDrCymg7DRY5EYYfIZYpXJTvrHg_mM/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjcz/ODI0LTE1MzE5MjA4/NjItNjczMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kenny Kirkland",
+      "title": "Celia",
+      "release_title": "Kenny Kirkland - Kenny Kirkland",
+      "year": "1991",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 31768424,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/qKnxRoxdhWhvt8YT4ZMVRz5nJuHkvuOaVdM5aqGZfPI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzY4/NDI0LTE3MjcxNjM4/NzgtODA2OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kenny Kirkland",
+      "title": "When Will The Blues Leave",
+      "release_title": "Kenny Kirkland - Kenny Kirkland",
+      "year": "1991",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 31768424,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/qKnxRoxdhWhvt8YT4ZMVRz5nJuHkvuOaVdM5aqGZfPI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzY4/NDI0LTE3MjcxNjM4/NzgtODA2OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eric Marienthal",
+      "title": "Premonition",
+      "release_title": "Eric Marienthal - Voices Of The Heart",
+      "year": "1988",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 6543221,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/YFWmD36Gm7OaY0Z5Z6VfOpp-QlZSOvP0CEPe95Akdew/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NDMy/MjEtMTQyMTYyNDk0/MC0zMDk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Benny Carter Quartet",
+      "title": "Blue Star",
+      "release_title": "Benny Carter Quartet* - Summer Serenade",
+      "year": "1982",
+      "label": "Storyville",
+      "country": "US",
+      "discogs_id": 5014122,
+      "rating_avg": 4.33,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/mNSY7JcVT_xDYmiuMnN40OTnWhlDTW1eZEWSiE_d5O0/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTQx/MjItMTQ3MjIwMzA1/Ny01NTIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Alan Hewitt",
+      "title": "Sweet Thing",
+      "release_title": "Alan Hewitt (2) - Noche de Pasion",
+      "year": "2004",
+      "label": "215 Records",
+      "country": "US",
+      "discogs_id": 9066202,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/UGuV07EANlhBqegGlaMBTdGRa2nHPTWWTBrh41KD8n8/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNjYy/MDItMTU0MDkyODYw/NC00Mzg5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eric Marienthal",
+      "title": "Your Eyes",
+      "release_title": "Eric Marienthal - Voices Of The Heart",
+      "year": "1988",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 6543221,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/YFWmD36Gm7OaY0Z5Z6VfOpp-QlZSOvP0CEPe95Akdew/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NDMy/MjEtMTQyMTYyNDk0/MC0zMDk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Free Flow",
+      "title": "Free Flow Theme",
+      "release_title": "Various - Bossa Brava 3",
+      "year": "1998",
+      "label": "Instinct Records",
+      "country": "US",
+      "discogs_id": 509648,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/HSq8D6hGOZh58DHOIhLJIhDkBikSpP6M-vsA0Yvw_Q8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwOTY0/OC0xNDczNzI1OTgx/LTE1MDEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Kenny Kirkland",
+      "title": "Chance",
+      "release_title": "Kenny Kirkland - Kenny Kirkland",
+      "year": "1991",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 31768424,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/qKnxRoxdhWhvt8YT4ZMVRz5nJuHkvuOaVdM5aqGZfPI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzY4/NDI0LTE3MjcxNjM4/NzgtODA2OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mike Marshall & Jovino Santos Neto",
+      "title": "Hino Da Princesa Eterna",
+      "release_title": "Mike Marshall (2), Jovino Santos Neto - Serenata (The Music Of Hermeto Pascoal)",
+      "year": "2003",
+      "label": "Adventure Music",
+      "country": "US",
+      "discogs_id": 13099627,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/bEN2a-SL-vV4MpPk6naRtzJ5bNpZIEQSRIcsFbfGdjs/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDk5/NjI3LTE1NDgwMzg2/MjctNzA4Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "No Sé",
+      "title": "Blue",
+      "release_title": "Various - Bossa Brava 3",
+      "year": "1998",
+      "label": "Instinct Records",
+      "country": "US",
+      "discogs_id": 509648,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/HSq8D6hGOZh58DHOIhLJIhDkBikSpP6M-vsA0Yvw_Q8/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwOTY0/OC0xNDczNzI1OTgx/LTE1MDEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Hixson High School Jazz Band",
+      "title": "Bustling",
+      "release_title": "Hixson High School Jazz Band - Hixson High School Jazz Band",
+      "year": "1980",
+      "label": "The Sound Room, Inc., Fort Oglethorpe, GA",
+      "country": "US",
+      "discogs_id": 23361299,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/3Kq54HvnOVkQ693fwMMJJmo-1qfCTggBqE_g6-VS13c/rs:fit/g:sm/q:90/h:456/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzYx/Mjk5LTE2NTM1NzI5/OTQtMjIwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Richie Cole & Hank Crawford",
+      "title": "Confirmation",
+      "release_title": "Richie Cole / Hank Crawford - Bossa International",
+      "year": "1990",
+      "label": "Milestone",
+      "country": "US",
+      "discogs_id": 1719908,
+      "rating_avg": 4.5,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/MXFM1mzghwoIQTfJf6vs1Qs_ZE206ssXW965TR14_SE/rs:fit/g:sm/q:90/h:594/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTk5/MDgtMTI0MTEyNTg3/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Norah Jones",
+      "title": "Turn Me On",
+      "release_title": "Norah Jones - First Sessions",
+      "year": "2001",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 4304437,
+      "rating_avg": 4.2,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/0k6JxjF9kHqwPEKJKN0eCjQA2mkUrRhpLEY8XVsmMPU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMDQ0/MzctMTQ3NzU2NjE1/NS03OTA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Hixson High School Jazz Band",
+      "title": "Lonely Street",
+      "release_title": "Hixson High School Jazz Band - Hixson High School Jazz Band",
+      "year": "1980",
+      "label": "The Sound Room, Inc., Fort Oglethorpe, GA",
+      "country": "US",
+      "discogs_id": 23361299,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/3Kq54HvnOVkQ693fwMMJJmo-1qfCTggBqE_g6-VS13c/rs:fit/g:sm/q:90/h:456/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMzYx/Mjk5LTE2NTM1NzI5/OTQtMjIwNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Marie Wilson",
+      "title": "A Paper Moon",
+      "release_title": "Marie Wilson (3) - I Thought About You",
+      "year": "1985",
+      "label": "Stash Records",
+      "country": "US",
+      "discogs_id": 4921469,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/Jks0fbTcBEDwRiCOXUrOzvVFe1wY9gySvj5dN5b5s8E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MjE0/NjktMTQxMzk0MDY2/MC00MDYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Al Di Meola",
+      "title": "Casino",
+      "release_title": "Al Di Meola - Casino",
+      "year": "1978",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 12273824,
+      "rating_avg": 4.32,
+      "rating_count": 44,
+      "cover_image": "https://i.discogs.com/XkDFPl6pSrqmhdDrCymg7DRY5EYYfIZYpXJTvrHg_mM/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjcz/ODI0LTE1MzE5MjA4/NjItNjczMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sérgio Mendes & Brasil '66",
+      "title": "Sometimes Ago",
+      "release_title": "Sérgio Mendes & Brasil '66 - Masquerade",
+      "year": "1980",
+      "label": "Pickwick",
+      "country": "US",
+      "discogs_id": 3948488,
+      "rating_avg": 4.28,
+      "rating_count": 18,
+      "cover_image": "https://i.discogs.com/zA6XDDssmYomNkAoAlDp_SjZw0-wzcFe01YpW6HgSd4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDg0/ODgtMTU2OTUxMzEz/Ny0xNjY4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sérgio Mendes & Brasil '66",
+      "title": "Where Are You Coming From?",
+      "release_title": "Sérgio Mendes & Brasil '66 - Masquerade",
+      "year": "1980",
+      "label": "Pickwick",
+      "country": "US",
+      "discogs_id": 3948488,
+      "rating_avg": 4.28,
+      "rating_count": 18,
+      "cover_image": "https://i.discogs.com/zA6XDDssmYomNkAoAlDp_SjZw0-wzcFe01YpW6HgSd4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDg0/ODgtMTU2OTUxMzEz/Ny0xNjY4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Spyro Gyra",
+      "title": "Little Linda",
+      "release_title": "Spyro Gyra - Morning Dance",
+      "year": "1979",
+      "label": "Infinity Records",
+      "country": "US",
+      "discogs_id": 24469742,
+      "rating_avg": 4.0,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/he_WXxFBvU29g0sufi-AUwbTTzfCF_E8ihGs4S_6lX0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDY5/NzQyLTE2NjI5MjUz/OTAtNTgyMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Tierney Sutton Band",
+      "title": "Sometimes I'm Happy",
+      "release_title": "The Tierney Sutton Band - On The Other Side",
+      "year": "2007",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 8684287,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/c6wjUHCQ9FbA9hNX1tDaHa431zSIPk-bqB_AUqC6Xak/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2ODQy/ODctMTQ2NjU1NTE0/NS01NDk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Al Di Meola",
+      "title": "Fantasia Suite For Two Guitars (A. Viva La Danzarina / B. Guitars Of The Exotic Isle / C. Rhapsody Italia / D. Bravoto Fantasia)",
+      "release_title": "Al Di Meola - Casino",
+      "year": "1978",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 12273824,
+      "rating_avg": 4.32,
+      "rating_count": 44,
+      "cover_image": "https://i.discogs.com/XkDFPl6pSrqmhdDrCymg7DRY5EYYfIZYpXJTvrHg_mM/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjcz/ODI0LTE1MzE5MjA4/NjItNjczMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Passport",
+      "title": "Shapes Of Light",
+      "release_title": "Passport (2) - Balance Of Happiness",
+      "year": "1990",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 7774123,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/Y1sPq2TKOe2M1h79KzlHrVwdjLvAAKzg8QQzNCjJTmo/rs:fit/g:sm/q:90/h:575/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NzQx/MjMtMTQ0ODQ4NDkw/Mi05NzIwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Tierney Sutton Band",
+      "title": "Get Happy (Version 2)",
+      "release_title": "The Tierney Sutton Band - On The Other Side",
+      "year": "2007",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 8684287,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/c6wjUHCQ9FbA9hNX1tDaHa431zSIPk-bqB_AUqC6Xak/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2ODQy/ODctMTQ2NjU1NTE0/NS01NDk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Norah Jones",
+      "title": "Come Away With Me",
+      "release_title": "Norah Jones - First Sessions",
+      "year": "2001",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 4304437,
+      "rating_avg": 4.2,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/0k6JxjF9kHqwPEKJKN0eCjQA2mkUrRhpLEY8XVsmMPU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMDQ0/MzctMTQ3NzU2NjE1/NS03OTA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mike Marshall & Jovino Santos Neto",
+      "title": "Sept. 1",
+      "release_title": "Mike Marshall (2), Jovino Santos Neto - Serenata (The Music Of Hermeto Pascoal)",
+      "year": "2003",
+      "label": "Adventure Music",
+      "country": "US",
+      "discogs_id": 13099627,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/bEN2a-SL-vV4MpPk6naRtzJ5bNpZIEQSRIcsFbfGdjs/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDk5/NjI3LTE1NDgwMzg2/MjctNzA4Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "George Collichio",
+      "title": "From Your Love",
+      "release_title": "George Collichio - Breaking Forth",
+      "year": "1984",
+      "label": "PCI Recording Services",
+      "country": "US",
+      "discogs_id": 10754900,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/6EjG50YIwYpfRT-j2Ps8BszzWX5x8oNmqd3esBYp7lM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzU0/OTAwLTE1MDM3MzAy/MzgtNzE0Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Marie Wilson",
+      "title": "This Will Be My Shining Hour",
+      "release_title": "Marie Wilson (3) - I Thought About You",
+      "year": "1985",
+      "label": "Stash Records",
+      "country": "US",
+      "discogs_id": 4921469,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/Jks0fbTcBEDwRiCOXUrOzvVFe1wY9gySvj5dN5b5s8E/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ5MjE0/NjktMTQxMzk0MDY2/MC00MDYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Passport",
+      "title": "The Traveller",
+      "release_title": "Passport (2) - Balance Of Happiness",
+      "year": "1990",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 7774123,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/Y1sPq2TKOe2M1h79KzlHrVwdjLvAAKzg8QQzNCjJTmo/rs:fit/g:sm/q:90/h:575/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NzQx/MjMtMTQ0ODQ4NDkw/Mi05NzIwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Garage A Trois",
+      "title": "The Dwarf",
+      "release_title": "Garage A Trois - Outre Mer",
+      "year": "2005",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 37073997,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/AFH2LU85-E5xffn6VKnGQDoQe5NjDMzSILBOWu4e78U/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDcz/OTk3LTE3NzY0NjYw/MzYtNTAxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kenny Kirkland",
+      "title": "Revelations",
+      "release_title": "Kenny Kirkland - Kenny Kirkland",
+      "year": "1991",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 31768424,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/qKnxRoxdhWhvt8YT4ZMVRz5nJuHkvuOaVdM5aqGZfPI/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNzY4/NDI0LTE3MjcxNjM4/NzgtODA2OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Garage A Trois",
+      "title": "The Machine",
+      "release_title": "Garage A Trois - Outre Mer",
+      "year": "2005",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 37073997,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/AFH2LU85-E5xffn6VKnGQDoQe5NjDMzSILBOWu4e78U/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDcz/OTk3LTE3NzY0NjYw/MzYtNTAxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eric Marienthal",
+      "title": "Written In The Wind",
+      "release_title": "Eric Marienthal - Voices Of The Heart",
+      "year": "1988",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 6543221,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/YFWmD36Gm7OaY0Z5Z6VfOpp-QlZSOvP0CEPe95Akdew/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NDMy/MjEtMTQyMTYyNDk0/MC0zMDk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Tierney Sutton Band",
+      "title": "I Want To Be Happy",
+      "release_title": "The Tierney Sutton Band - On The Other Side",
+      "year": "2007",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 8684287,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/c6wjUHCQ9FbA9hNX1tDaHa431zSIPk-bqB_AUqC6Xak/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2ODQy/ODctMTQ2NjU1NTE0/NS01NDk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Alan Hewitt",
+      "title": "Blue Sky",
+      "release_title": "Alan Hewitt (2) - Noche de Pasion",
+      "year": "2004",
+      "label": "215 Records",
+      "country": "US",
+      "discogs_id": 9066202,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/UGuV07EANlhBqegGlaMBTdGRa2nHPTWWTBrh41KD8n8/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwNjYy/MDItMTU0MDkyODYw/NC00Mzg5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Benny Carter Quartet",
+      "title": "Summer Serenade",
+      "release_title": "Benny Carter Quartet* - Summer Serenade",
+      "year": "1982",
+      "label": "Storyville",
+      "country": "US",
+      "discogs_id": 5014122,
+      "rating_avg": 4.33,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/mNSY7JcVT_xDYmiuMnN40OTnWhlDTW1eZEWSiE_d5O0/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTQx/MjItMTQ3MjIwMzA1/Ny01NTIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Norah Jones",
+      "title": "Peace",
+      "release_title": "Norah Jones - First Sessions",
+      "year": "2001",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 4304437,
+      "rating_avg": 4.2,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/0k6JxjF9kHqwPEKJKN0eCjQA2mkUrRhpLEY8XVsmMPU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzMDQ0/MzctMTQ3NzU2NjE1/NS03OTA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "George Collichio",
+      "title": "Now That I Believe",
+      "release_title": "George Collichio - Breaking Forth",
+      "year": "1984",
+      "label": "PCI Recording Services",
+      "country": "US",
+      "discogs_id": 10754900,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/6EjG50YIwYpfRT-j2Ps8BszzWX5x8oNmqd3esBYp7lM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzU0/OTAwLTE1MDM3MzAy/MzgtNzE0Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eric Marienthal",
+      "title": "Brazilian Dream",
+      "release_title": "Eric Marienthal - Voices Of The Heart",
+      "year": "1988",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 6543221,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/YFWmD36Gm7OaY0Z5Z6VfOpp-QlZSOvP0CEPe95Akdew/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NDMy/MjEtMTQyMTYyNDk0/MC0zMDk5LmpwZWc.jpeg"
+    }
+  ]
+}
