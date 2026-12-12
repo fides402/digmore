@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Magical Connection",
+      "title": "Girl Why Do You Want To Take My Heart",
+      "release_title": "Various - Afterschool Special - The 123s Of Kid Soul",
+      "year": "2016",
+      "label": "Numero Group",
+      "country": "US",
+      "discogs_id": 9027740,
+      "rating_avg": 4.7,
+      "rating_count": 33,
+      "cover_image": "https://i.discogs.com/-AjZ8UgBba7zn6eWPwHO_19SLEbPUxaev49z-6ApmDY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwMjc3/NDAtMTQ3Mzc1MDcz/Ny04NTg1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bebel Gilberto",
+      "title": "Bring Back The Love",
+      "release_title": "Bebel Gilberto - Momento",
+      "year": "2007",
+      "label": "Six Degrees Records",
+      "country": "US",
+      "discogs_id": 2802802,
+      "rating_avg": 4.07,
+      "rating_count": 15,
+      "cover_image": "https://i.discogs.com/IezH4R-JNZAyI3SDDdmo_WlO5Zc9wBNrxmQ8Y6ii8IY/rs:fit/g:sm/q:90/h:482/w:569/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDI4/MDItMTYwMjc4MDYy/Ny03MDQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ruth Waters",
+      "title": "Start A New Affair",
+      "release_title": "Ruth Waters - Never Gonna Be The Same",
+      "year": "1979",
+      "label": "Millennium",
+      "country": "US",
+      "discogs_id": 2505232,
+      "rating_avg": 3.81,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/pJfdaWcosv4aLfSyunl6s8Mc2Gsgv9sgChYqzX8Faok/rs:fit/g:sm/q:90/h:456/w:452/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDUy/MzItMTI4NzY4Mjkz/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ohio Players",
+      "title": "Body Vibes",
+      "release_title": "Ohio Players - O-H-I-O",
+      "year": "1989",
+      "label": "PolyGram Special Products",
+      "country": "US",
+      "discogs_id": 17118816,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/G91CdigyzqhD_DQYOUiAXPu5AgLcS7ie0PV3V3buFqU/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTE4/ODE2LTE2NTM3MDA5/MjYtNjQxMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "GQ",
+      "title": "Spirit",
+      "release_title": "GQ - Disco Nights",
+      "year": "1979",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 6161851,
+      "rating_avg": 4.5,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/bQ5Pi8P_4fF619g4NE79PtsgqaXL8e9Oh31KvlasjDw/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNjE4/NTEtMTQxMjYxMzQz/Ni0yNTMyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Willie Hutch",
+      "title": "We Gonna Party Tonight",
+      "release_title": "Willie Hutch - We Gonna Party Tonight",
+      "year": "1977",
+      "label": "Motown",
+      "country": "US",
+      "discogs_id": 7976042,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/7VUp1TbdxkicOkUvHZQm3tHPHe8uTKmXBpyreU8n8WU/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NzYw/NDItMTQ2ODQ2NjM2/NC00NjgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cheryl Lynn",
+      "title": "Got To Be Real",
+      "release_title": "Various - Great American Grooves Dance Party",
+      "year": "1995",
+      "label": "Sony Music Special Products",
+      "country": "US",
+      "discogs_id": 9677160,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/r9poDvlJ345z5WP-_HOny1gu4CnkykM_m8SX8Foa2Cc/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2Nzcx/NjAtMTYzNjA1OTQ1/Mi03MTY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ruth Waters",
+      "title": "You Are My Life",
+      "release_title": "Ruth Waters - Never Gonna Be The Same",
+      "year": "1979",
+      "label": "Millennium",
+      "country": "US",
+      "discogs_id": 2505232,
+      "rating_avg": 3.81,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/pJfdaWcosv4aLfSyunl6s8Mc2Gsgv9sgChYqzX8Faok/rs:fit/g:sm/q:90/h:456/w:452/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDUy/MzItMTI4NzY4Mjkz/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "David Hudson",
+      "title": "Let Me Wrap You In My Love",
+      "release_title": "David Hudson (2) - Pump It",
+      "year": "1979",
+      "label": "Alston Records",
+      "country": "US",
+      "discogs_id": 599449,
+      "rating_avg": 4.14,
+      "rating_count": 35,
+      "cover_image": "https://i.discogs.com/CD6yhbS8thfZ1U8slEDHJiU7RNgQQH-LafIF6TE6wmA/rs:fit/g:sm/q:90/h:576/w:560/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5OTQ0/OS0xMjM0OTg2MzQ1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "David Hudson",
+      "title": "Pump It",
+      "release_title": "David Hudson (2) - Pump It",
+      "year": "1979",
+      "label": "Alston Records",
+      "country": "US",
+      "discogs_id": 599449,
+      "rating_avg": 4.14,
+      "rating_count": 35,
+      "cover_image": "https://i.discogs.com/CD6yhbS8thfZ1U8slEDHJiU7RNgQQH-LafIF6TE6wmA/rs:fit/g:sm/q:90/h:576/w:560/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5OTQ0/OS0xMjM0OTg2MzQ1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ashford & Simpson",
+      "title": "Found A Cure",
+      "release_title": "Ashford & Simpson - Found A Cure",
+      "year": "1979",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 2227526,
+      "rating_avg": 3.92,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/IPukCw8mHSySDTINggYSXan8lnKwI6ZWFJcn2sTpO8I/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjc1/MjYtMTI3MTcxMjM4/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Um Rancho Nas Nuvens",
+      "release_title": "Antonio Carlos Jobim - Jobim",
+      "year": "2000",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 14905605,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/GFX3-s165BTG1eqULDeO5sfrmhX-sRQZflWpD4hO8Eo/rs:fit/g:sm/q:90/h:600/w:532/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTA1/NjA1LTE2MDkxNDE5/MjktOTQ4MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Wild Cherry",
+      "title": "Play That Funky Music",
+      "release_title": "Various - Great American Grooves Dance Party",
+      "year": "1995",
+      "label": "Sony Music Special Products",
+      "country": "US",
+      "discogs_id": 9677160,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/r9poDvlJ345z5WP-_HOny1gu4CnkykM_m8SX8Foa2Cc/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2Nzcx/NjAtMTYzNjA1OTQ1/Mi03MTY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Mustangs",
+      "title": "The Other Guy",
+      "release_title": "Various - Afterschool Special - The 123s Of Kid Soul",
+      "year": "2016",
+      "label": "Numero Group",
+      "country": "US",
+      "discogs_id": 9027740,
+      "rating_avg": 4.7,
+      "rating_count": 33,
+      "cover_image": "https://i.discogs.com/-AjZ8UgBba7zn6eWPwHO_19SLEbPUxaev49z-6ApmDY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwMjc3/NDAtMTQ3Mzc1MDcz/Ny04NTg1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rufus",
+      "title": "Blinded By The Boogie",
+      "release_title": "Rufus - Blinded By The Boogie",
+      "year": "1983",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 7909845,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Q66SwpQSlqdXPDrphkio4gxrK2lcfvIJfUpp7XTnnEM/rs:fit/g:sm/q:90/h:326/w:329/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MDk4/NDUtMTQ1MTQ1NDcz/NC02NjcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bebel Gilberto",
+      "title": "Um Segundo",
+      "release_title": "Bebel Gilberto - Momento",
+      "year": "2007",
+      "label": "Six Degrees Records",
+      "country": "US",
+      "discogs_id": 2802802,
+      "rating_avg": 4.07,
+      "rating_count": 15,
+      "cover_image": "https://i.discogs.com/IezH4R-JNZAyI3SDDdmo_WlO5Zc9wBNrxmQ8Y6ii8IY/rs:fit/g:sm/q:90/h:482/w:569/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDI4/MDItMTYwMjc4MDYy/Ny03MDQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ashford & Simpson",
+      "title": "You Always Could",
+      "release_title": "Ashford & Simpson - Found A Cure",
+      "year": "1979",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 2227526,
+      "rating_avg": 3.92,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/IPukCw8mHSySDTINggYSXan8lnKwI6ZWFJcn2sTpO8I/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjc1/MjYtMTI3MTcxMjM4/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bootsy's Rubber Band",
+      "title": "I'd Rather Be With You",
+      "release_title": "Bootsy's Rubber Band - I'd Rather Be With You ",
+      "year": "1976",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 4443210,
+      "rating_avg": 5.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/lKlgBMyToXOe_sd6sUs5S9B5WUPuxeAJuILz-3Ttyx4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NDMy/MTAtMTUxMzk4OTM5/OS0yNjM2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ruth Waters",
+      "title": "As We Fall In Love Once More",
+      "release_title": "Ruth Waters - Never Gonna Be The Same",
+      "year": "1979",
+      "label": "Millennium",
+      "country": "US",
+      "discogs_id": 2505232,
+      "rating_avg": 3.81,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/pJfdaWcosv4aLfSyunl6s8Mc2Gsgv9sgChYqzX8Faok/rs:fit/g:sm/q:90/h:456/w:452/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDUy/MzItMTI4NzY4Mjkz/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ruth Waters",
+      "title": "Never Gonna Be The Same",
+      "release_title": "Ruth Waters - Never Gonna Be The Same",
+      "year": "1979",
+      "label": "Millennium",
+      "country": "US",
+      "discogs_id": 2505232,
+      "rating_avg": 3.81,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/pJfdaWcosv4aLfSyunl6s8Mc2Gsgv9sgChYqzX8Faok/rs:fit/g:sm/q:90/h:456/w:452/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDUy/MzItMTI4NzY4Mjkz/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carlos Barbosa-Lima",
+      "title": "Amor Fascinante = Love Fascination",
+      "release_title": "Carlos Barbosa-Lima - Plays The Music Of Luiz Bonfá And Cole Porter",
+      "year": "1984",
+      "label": "Concord Concerto",
+      "country": "US",
+      "discogs_id": 9237808,
+      "rating_avg": 4.5,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/myITkD4zaJoGjWgyYidAheOAUYWiLLJVyoLEOhquYWI/rs:fit/g:sm/q:90/h:600/w:577/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMzc4/MDgtMTQ3NzE0ODk2/My04MjE2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "GQ",
+      "title": "It's Your Love",
+      "release_title": "GQ - Disco Nights",
+      "year": "1979",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 6161851,
+      "rating_avg": 4.5,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/bQ5Pi8P_4fF619g4NE79PtsgqaXL8e9Oh31KvlasjDw/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNjE4/NTEtMTQxMjYxMzQz/Ni0yNTMyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Nuvens Douradas",
+      "release_title": "Antonio Carlos Jobim - Jobim",
+      "year": "2000",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 14905605,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/GFX3-s165BTG1eqULDeO5sfrmhX-sRQZflWpD4hO8Eo/rs:fit/g:sm/q:90/h:600/w:532/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTA1/NjA1LTE2MDkxNDE5/MjktOTQ4MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Samba Não É Brinquedo",
+      "release_title": "Antonio Carlos Jobim - Do Brasil! The Gold Collection",
+      "year": "1997",
+      "label": "FineTune",
+      "country": "US",
+      "discogs_id": 8035467,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/Ow13OY2yLu8dkI9BakDPjTwY9WV8wRE8MFi3BeylApE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwMzU0/NjctMTQ1Mzg5ODg3/NC05NzQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Matita Perê",
+      "release_title": "Antonio Carlos Jobim - Jobim",
+      "year": "2000",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 14905605,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/GFX3-s165BTG1eqULDeO5sfrmhX-sRQZflWpD4hO8Eo/rs:fit/g:sm/q:90/h:600/w:532/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTA1/NjA1LTE2MDkxNDE5/MjktOTQ4MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Future Kind",
+      "title": "Simon Says",
+      "release_title": "Various - Afterschool Special - The 123s Of Kid Soul",
+      "year": "2016",
+      "label": "Numero Group",
+      "country": "US",
+      "discogs_id": 9027740,
+      "rating_avg": 4.7,
+      "rating_count": 33,
+      "cover_image": "https://i.discogs.com/-AjZ8UgBba7zn6eWPwHO_19SLEbPUxaev49z-6ApmDY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwMjc3/NDAtMTQ3Mzc1MDcz/Ny04NTg1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Atlantic Starr",
+      "title": "Kissin' Power",
+      "release_title": "Atlantic Starr - Kissin' Power",
+      "year": "1979",
+      "label": "A&M Records",
+      "country": "US",
+      "discogs_id": 26491607,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/v38H1kyo1xqvSUE7qX-ysHwI3LY8Yx71nt_nzGA5GyI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDkx/NjA3LTE2NzkzODQx/MzgtNjc4MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Love Unlimited Orchestra",
+      "title": "My Laboratory (Is Ready For You)",
+      "release_title": "Love Unlimited Orchestra - My Laboratory (Is Ready For You)",
+      "year": "1983",
+      "label": "Unlimited Gold",
+      "country": "US",
+      "discogs_id": 29485900,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/oNr1kOWvM1cVwEgdrj_fdx_F9t1vsslbHw4G0AyRC0s/rs:fit/g:sm/q:90/h:600/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDg1/OTAwLTE3MDUyNDQ2/NDktNDUxNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ohio Players",
+      "title": "Who'd She Coo?",
+      "release_title": "Ohio Players - O-H-I-O",
+      "year": "1989",
+      "label": "PolyGram Special Products",
+      "country": "US",
+      "discogs_id": 17118816,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/G91CdigyzqhD_DQYOUiAXPu5AgLcS7ie0PV3V3buFqU/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTE4/ODE2LTE2NTM3MDA5/MjYtNjQxMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "GQ",
+      "title": "I Do Love You",
+      "release_title": "GQ - Disco Nights",
+      "year": "1979",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 6161851,
+      "rating_avg": 4.5,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/bQ5Pi8P_4fF619g4NE79PtsgqaXL8e9Oh31KvlasjDw/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNjE4/NTEtMTQxMjYxMzQz/Ni0yNTMyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Love Unlimited Orchestra",
+      "title": "Goodbye Concerto",
+      "release_title": "Love Unlimited Orchestra - My Laboratory (Is Ready For You)",
+      "year": "1983",
+      "label": "Unlimited Gold",
+      "country": "US",
+      "discogs_id": 29485900,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/oNr1kOWvM1cVwEgdrj_fdx_F9t1vsslbHw4G0AyRC0s/rs:fit/g:sm/q:90/h:600/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDg1/OTAwLTE3MDUyNDQ2/NDktNDUxNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bebel Gilberto",
+      "title": "Azul",
+      "release_title": "Bebel Gilberto - Momento",
+      "year": "2007",
+      "label": "Six Degrees Records",
+      "country": "US",
+      "discogs_id": 2802802,
+      "rating_avg": 4.07,
+      "rating_count": 15,
+      "cover_image": "https://i.discogs.com/IezH4R-JNZAyI3SDDdmo_WlO5Zc9wBNrxmQ8Y6ii8IY/rs:fit/g:sm/q:90/h:482/w:569/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDI4/MDItMTYwMjc4MDYy/Ny03MDQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bill Mays",
+      "title": "Luiza",
+      "release_title": "Bill Mays - Front Row Seat",
+      "year": "2015",
+      "label": "Not On Label (Bill Mays Self-Released)",
+      "country": "US",
+      "discogs_id": 26389364,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/o-BA5EK_XwVcjcSGx3gYDNVLEYpqZ7E0S_A4SVwkoZM/rs:fit/g:sm/q:90/h:543/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mzg5/MzY0LTE2Nzg1ODUw/ODAtNTc5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rufus",
+      "title": "You're Really Out Of Line",
+      "release_title": "Rufus - Blinded By The Boogie",
+      "year": "1983",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 7909845,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Q66SwpQSlqdXPDrphkio4gxrK2lcfvIJfUpp7XTnnEM/rs:fit/g:sm/q:90/h:326/w:329/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MDk4/NDUtMTQ1MTQ1NDcz/NC02NjcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bebel Gilberto",
+      "title": "Words",
+      "release_title": "Bebel Gilberto - Momento",
+      "year": "2007",
+      "label": "Six Degrees Records",
+      "country": "US",
+      "discogs_id": 2802802,
+      "rating_avg": 4.07,
+      "rating_count": 15,
+      "cover_image": "https://i.discogs.com/IezH4R-JNZAyI3SDDdmo_WlO5Zc9wBNrxmQ8Y6ii8IY/rs:fit/g:sm/q:90/h:482/w:569/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MDI4/MDItMTYwMjc4MDYy/Ny03MDQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ohio Players",
+      "title": "Far East Mississippi",
+      "release_title": "Ohio Players - O-H-I-O",
+      "year": "1989",
+      "label": "PolyGram Special Products",
+      "country": "US",
+      "discogs_id": 17118816,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/G91CdigyzqhD_DQYOUiAXPu5AgLcS7ie0PV3V3buFqU/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTE4/ODE2LTE2NTM3MDA5/MjYtNjQxMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Girl Upstairs",
+      "release_title": "Antonio Carlos Jobim - Do Brasil! The Gold Collection",
+      "year": "1997",
+      "label": "FineTune",
+      "country": "US",
+      "discogs_id": 8035467,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/Ow13OY2yLu8dkI9BakDPjTwY9WV8wRE8MFi3BeylApE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwMzU0/NjctMTQ1Mzg5ODg3/NC05NzQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Carlos Barbosa-Lima",
+      "title": "It's De-Lovely",
+      "release_title": "Carlos Barbosa-Lima - Plays The Music Of Luiz Bonfá And Cole Porter",
+      "year": "1984",
+      "label": "Concord Concerto",
+      "country": "US",
+      "discogs_id": 9237808,
+      "rating_avg": 4.5,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/myITkD4zaJoGjWgyYidAheOAUYWiLLJVyoLEOhquYWI/rs:fit/g:sm/q:90/h:600/w:577/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMzc4/MDgtMTQ3NzE0ODk2/My04MjE2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Cupids",
+      "release_title": "Antonio Carlos Jobim - Do Brasil! The Gold Collection",
+      "year": "1997",
+      "label": "FineTune",
+      "country": "US",
+      "discogs_id": 8035467,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/Ow13OY2yLu8dkI9BakDPjTwY9WV8wRE8MFi3BeylApE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwMzU0/NjctMTQ1Mzg5ODg3/NC05NzQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Milt Jackson & The Monty Alexander Trio",
+      "title": "Parking Lot Blues",
+      "release_title": "Milt Jackson And The Monty Alexander Trio - Soul Fusion",
+      "year": "1992",
+      "label": "Original Jazz Classics",
+      "country": "US",
+      "discogs_id": 7865296,
+      "rating_avg": 4.43,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/M9Kg7HFpQLVHlCyeUWfmaPs9dNJd69BoWQGEUpJosTw/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NjUy/OTYtMTQ1MDQ2NjI2/OS02MjU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Flash & The Dynamics",
+      "title": "I'm Free, No Dope For Me",
+      "release_title": "Various - Afterschool Special - The 123s Of Kid Soul",
+      "year": "2016",
+      "label": "Numero Group",
+      "country": "US",
+      "discogs_id": 9027740,
+      "rating_avg": 4.7,
+      "rating_count": 33,
+      "cover_image": "https://i.discogs.com/-AjZ8UgBba7zn6eWPwHO_19SLEbPUxaev49z-6ApmDY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkwMjc3/NDAtMTQ3Mzc1MDcz/Ny04NTg1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Atlantic Starr",
+      "title": "Straight To The Point",
+      "release_title": "Atlantic Starr - Kissin' Power",
+      "year": "1979",
+      "label": "A&M Records",
+      "country": "US",
+      "discogs_id": 26491607,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/v38H1kyo1xqvSUE7qX-ysHwI3LY8Yx71nt_nzGA5GyI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDkx/NjA3LTE2NzkzODQx/MzgtNjc4MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bill Mays",
+      "title": "'Round Midnight",
+      "release_title": "Bill Mays - Front Row Seat",
+      "year": "2015",
+      "label": "Not On Label (Bill Mays Self-Released)",
+      "country": "US",
+      "discogs_id": 26389364,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/o-BA5EK_XwVcjcSGx3gYDNVLEYpqZ7E0S_A4SVwkoZM/rs:fit/g:sm/q:90/h:543/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2Mzg5/MzY0LTE2Nzg1ODUw/ODAtNTc5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carlos Barbosa-Lima",
+      "title": "Night And Day",
+      "release_title": "Carlos Barbosa-Lima - Plays The Music Of Luiz Bonfá And Cole Porter",
+      "year": "1984",
+      "label": "Concord Concerto",
+      "country": "US",
+      "discogs_id": 9237808,
+      "rating_avg": 4.5,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/myITkD4zaJoGjWgyYidAheOAUYWiLLJVyoLEOhquYWI/rs:fit/g:sm/q:90/h:600/w:577/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMzc4/MDgtMTQ3NzE0ODk2/My04MjE2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "GQ",
+      "title": "Make My Dream A Reality",
+      "release_title": "GQ - Disco Nights",
+      "year": "1979",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 6161851,
+      "rating_avg": 4.5,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/bQ5Pi8P_4fF619g4NE79PtsgqaXL8e9Oh31KvlasjDw/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxNjE4/NTEtMTQxMjYxMzQz/Ni0yNTMyLmpwZWc.jpeg"
+    }
+  ]
+}
