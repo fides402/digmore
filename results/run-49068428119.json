@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Louis Armstrong",
+      "title": "The Sunshine Of Love",
+      "release_title": "Louis Armstrong - What A Wonderful World",
+      "year": "1988",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 2027877,
+      "rating_avg": 3.97,
+      "rating_count": 29,
+      "cover_image": "https://i.discogs.com/fHT1lbdJqhhvIm-pJL1Kn0h1G-LRQPv1QohRk9BYGwk/rs:fit/g:sm/q:90/h:374/w:388/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjc4/NzctMTI1OTQzMjA3/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gene Harris",
+      "title": "When Your Wish Upon A Star",
+      "release_title": "Gene Harris - Ballad Essentials",
+      "year": "2003",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 5273468,
+      "rating_avg": 4.14,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/qvRkbtEcYWDPo0hSwCGhotFbM_0dQgaDfkN6cMe8RJk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNzM0/NjgtMTM4OTI5OTc3/NS05ODE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Shadow",
+      "title": "You Can Do It",
+      "release_title": "Shadow (21) - Shadow",
+      "year": "1980",
+      "label": "Elektra",
+      "country": "US",
+      "discogs_id": 7675112,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/ubWMT9JiR-VAwi7qyZ4dNvkVhAsQs_8tMPYzE4CwIBo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NzUx/MTItMTQ0NjQ4Mzc2/MS03MDIwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Shadow",
+      "title": "Beyond The Finish Line",
+      "release_title": "Shadow (21) - Shadow",
+      "year": "1980",
+      "label": "Elektra",
+      "country": "US",
+      "discogs_id": 7675112,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/ubWMT9JiR-VAwi7qyZ4dNvkVhAsQs_8tMPYzE4CwIBo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NzUx/MTItMTQ0NjQ4Mzc2/MS03MDIwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gene Harris",
+      "title": "At Last",
+      "release_title": "Gene Harris - Ballad Essentials",
+      "year": "2003",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 5273468,
+      "rating_avg": 4.14,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/qvRkbtEcYWDPo0hSwCGhotFbM_0dQgaDfkN6cMe8RJk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNzM0/NjgtMTM4OTI5OTc3/NS05ODE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gwen Payton",
+      "title": "Don't Get Excited",
+      "release_title": "Anthony Keith Rogers / Gwen Payton With Star Revue - Are You Serious / Don't Get Excited",
+      "year": "1985",
+      "label": "Tobi Records",
+      "country": "US",
+      "discogs_id": 2916657,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/468ceVaERoFC9_iO8T5fzwXBS9s7qXHdNqvbdPGLcc4/rs:fit/g:sm/q:90/h:475/w:480/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MTY2/NTctMTMwNzE2Nzkz/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lonnie Smith",
+      "title": "Slow High",
+      "release_title": "Lonnie Smith - Turning Point",
+      "year": "2009",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 2429868,
+      "rating_avg": 4.43,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/cVQ6Kb-NWVKhord6HcvpfbQPYK5RISqZf5HjvLA9jpc/rs:fit/g:sm/q:90/h:442/w:448/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mjk4/NjgtMTI4MzYwODAy/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jen Chapin",
+      "title": "Big Brother",
+      "release_title": "Jen Chapin - Revisions - Songs Of Stevie Wonder",
+      "year": "2009",
+      "label": "Chesky Records",
+      "country": "US",
+      "discogs_id": 3760806,
+      "rating_avg": 4.67,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/X0P6z93CpsEsheNa9h4rmItQau1PkFAQBdeEw1EmsAE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA4/MDYtMTY0OTkwNTk0/Ny05NzIxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Alan Broadbent Trio",
+      "title": "Uncertain Terms",
+      "release_title": "The Alan Broadbent Trio* - Personal Standards",
+      "year": "1997",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 4166896,
+      "rating_avg": 4.33,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/rb9ti0DVPcy9kAQn3XJYP4N_oC2lgjgU2dZvwFX4pa0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNjY4/OTYtMTM5NTgzNDU4/Ni0xNjk4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kairos Sextet",
+      "title": "I Remember You",
+      "release_title": "Kairos Sextet - Transition",
+      "year": "2017",
+      "label": "Dafnison Music",
+      "country": "US",
+      "discogs_id": 14259791,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/fPZRAbGGyvnrDuqYX9OyPiHgaKAV5S9ZShDXhfg4SQE/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjU5/NzkxLTE1NzA5MTkx/NzYtNTgxOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jen Chapin",
+      "title": "You Haven't Done Nothin'",
+      "release_title": "Jen Chapin - Revisions - Songs Of Stevie Wonder",
+      "year": "2009",
+      "label": "Chesky Records",
+      "country": "US",
+      "discogs_id": 3760806,
+      "rating_avg": 4.67,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/X0P6z93CpsEsheNa9h4rmItQau1PkFAQBdeEw1EmsAE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA4/MDYtMTY0OTkwNTk0/Ny05NzIxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Alan Broadbent Trio",
+      "title": "Idyll",
+      "release_title": "The Alan Broadbent Trio* - Personal Standards",
+      "year": "1997",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 4166896,
+      "rating_avg": 4.33,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/rb9ti0DVPcy9kAQn3XJYP4N_oC2lgjgU2dZvwFX4pa0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNjY4/OTYtMTM5NTgzNDU4/Ni0xNjk4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Alan Broadbent Trio",
+      "title": "Consolation",
+      "release_title": "The Alan Broadbent Trio* - Personal Standards",
+      "year": "1997",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 4166896,
+      "rating_avg": 4.33,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/rb9ti0DVPcy9kAQn3XJYP4N_oC2lgjgU2dZvwFX4pa0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNjY4/OTYtMTM5NTgzNDU4/Ni0xNjk4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mammatapee",
+      "title": "Something On Your Mind",
+      "release_title": "Mammatapee - Mammatapee!",
+      "year": "1980",
+      "label": "Whitfield Records",
+      "country": "US",
+      "discogs_id": 14840486,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/5t0DFJ90HvwSY_mUNpImNArlewSpk8HNuUav3plM5N4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODQw/NDg2LTE1ODI1OTIz/MTItNzUwMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Charles Lloyd Quartet",
+      "title": "One For Joan",
+      "release_title": "Charles Lloyd Quartet* - Of Course, Of Course",
+      "year": "1981",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 4407440,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/-qhPcQhZnA0OQ5X41nwQ2GIBZAbGU1RUqWRPdvF3XUc/rs:fit/g:sm/q:90/h:597/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MDc0/NDAtMTM2NDA2ODI3/NS00Nzk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "George McMullen & Vinny Golia",
+      "title": "Flute Preview 2",
+      "release_title": "George McMullen with Vinny Golia - Line Drawings Volume 2",
+      "year": "2015",
+      "label": "SlideThing",
+      "country": "US",
+      "discogs_id": 15949209,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/twdxFRNVyG1RrEgugUgZlJGCJCs3wMQDXajp63W82_o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTQ5/MjA5LTE2MDA3NjAy/OTUtNDk0My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kairos Sextet",
+      "title": "Triangles and Circles",
+      "release_title": "Kairos Sextet - Transition",
+      "year": "2017",
+      "label": "Dafnison Music",
+      "country": "US",
+      "discogs_id": 14259791,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/fPZRAbGGyvnrDuqYX9OyPiHgaKAV5S9ZShDXhfg4SQE/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjU5/NzkxLTE1NzA5MTkx/NzYtNTgxOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mammatapee",
+      "title": "You're Good For Me",
+      "release_title": "Mammatapee - Mammatapee!",
+      "year": "1980",
+      "label": "Whitfield Records",
+      "country": "US",
+      "discogs_id": 14840486,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/5t0DFJ90HvwSY_mUNpImNArlewSpk8HNuUav3plM5N4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODQw/NDg2LTE1ODI1OTIz/MTItNzUwMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gene Harris",
+      "title": "That's All",
+      "release_title": "Gene Harris - Ballad Essentials",
+      "year": "2003",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 5273468,
+      "rating_avg": 4.14,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/qvRkbtEcYWDPo0hSwCGhotFbM_0dQgaDfkN6cMe8RJk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNzM0/NjgtMTM4OTI5OTc3/NS05ODE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Louis Armstrong",
+      "title": "Dream A Little Dream Of Me",
+      "release_title": "Louis Armstrong - What A Wonderful World",
+      "year": "1988",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 2027877,
+      "rating_avg": 3.97,
+      "rating_count": 29,
+      "cover_image": "https://i.discogs.com/fHT1lbdJqhhvIm-pJL1Kn0h1G-LRQPv1QohRk9BYGwk/rs:fit/g:sm/q:90/h:374/w:388/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjc4/NzctMTI1OTQzMjA3/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gene Ammons",
+      "title": "Big Bad Jug",
+      "release_title": "Gene Ammons - Fine And Mellow",
+      "year": "2003",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 11607197,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/44e957da2e6087262ef8bf6b33e42b1e089bd8e2/images/spacer.gif"
+    },
+    {
+      "artist": "The Charles Lloyd Quartet",
+      "title": "Voice In The Night",
+      "release_title": "Charles Lloyd Quartet* - Of Course, Of Course",
+      "year": "1981",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 4407440,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/-qhPcQhZnA0OQ5X41nwQ2GIBZAbGU1RUqWRPdvF3XUc/rs:fit/g:sm/q:90/h:597/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MDc0/NDAtMTM2NDA2ODI3/NS00Nzk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Peter Kater",
+      "title": "Gold Lake",
+      "release_title": "Peter Kater - Homage",
+      "year": "1989",
+      "label": "Silver Wave Records",
+      "country": "US",
+      "discogs_id": 16795629,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ArrlLEvw-g7wEvk0mIQTSICaI_mB-zrK1qEwxD-dX1Q/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Nzk1/NjI5LTE2MDk4NzAw/MjUtNjI2NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gene Harris",
+      "title": "Nobody Knows You When You're Down And Out",
+      "release_title": "Gene Harris - Ballad Essentials",
+      "year": "2003",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 5273468,
+      "rating_avg": 4.14,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/qvRkbtEcYWDPo0hSwCGhotFbM_0dQgaDfkN6cMe8RJk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUyNzM0/NjgtMTM4OTI5OTc3/NS05ODE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Shadow",
+      "title": "I Can't Keep Holding Back (My Love)",
+      "release_title": "Shadow (21) - Shadow",
+      "year": "1980",
+      "label": "Elektra",
+      "country": "US",
+      "discogs_id": 7675112,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/ubWMT9JiR-VAwi7qyZ4dNvkVhAsQs_8tMPYzE4CwIBo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NzUx/MTItMTQ0NjQ4Mzc2/MS03MDIwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Incredible Bongo Band",
+      "title": "Sing, Sing, Sing",
+      "release_title": "The Incredible Bongo Band - Michael Viner's Incredible Bongo Band",
+      "year": "1996",
+      "label": "Dove Audio",
+      "country": "US",
+      "discogs_id": 12423484,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/FqBXfpX4JklxJ0TNoM3pA4JY3Adj2lNkxObHGBQa-e4/rs:fit/g:sm/q:90/h:452/w:453/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDIz/NDg0LTE1MzQ5OTk3/NTctNDg0My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mammatapee",
+      "title": "We'll Be Waiting",
+      "release_title": "Mammatapee - Mammatapee!",
+      "year": "1980",
+      "label": "Whitfield Records",
+      "country": "US",
+      "discogs_id": 14840486,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/5t0DFJ90HvwSY_mUNpImNArlewSpk8HNuUav3plM5N4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODQw/NDg2LTE1ODI1OTIz/MTItNzUwMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Louis Armstrong",
+      "title": "I Guess I'll Take The Papers And Go Home",
+      "release_title": "Louis Armstrong - What A Wonderful World",
+      "year": "1988",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 2027877,
+      "rating_avg": 3.97,
+      "rating_count": 29,
+      "cover_image": "https://i.discogs.com/fHT1lbdJqhhvIm-pJL1Kn0h1G-LRQPv1QohRk9BYGwk/rs:fit/g:sm/q:90/h:374/w:388/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjc4/NzctMTI1OTQzMjA3/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "George McMullen & Vinny Golia",
+      "title": "Delicious Pernicious",
+      "release_title": "George McMullen with Vinny Golia - Line Drawings Volume 2",
+      "year": "2015",
+      "label": "SlideThing",
+      "country": "US",
+      "discogs_id": 15949209,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/twdxFRNVyG1RrEgugUgZlJGCJCs3wMQDXajp63W82_o/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1OTQ5/MjA5LTE2MDA3NjAy/OTUtNDk0My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lonnie Smith",
+      "title": "Eleanor Rigby",
+      "release_title": "Lonnie Smith - Turning Point",
+      "year": "2009",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 2429868,
+      "rating_avg": 4.43,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/cVQ6Kb-NWVKhord6HcvpfbQPYK5RISqZf5HjvLA9jpc/rs:fit/g:sm/q:90/h:442/w:448/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mjk4/NjgtMTI4MzYwODAy/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Charles Lloyd Quartet",
+      "title": "The Best Thing For You",
+      "release_title": "Charles Lloyd Quartet* - Of Course, Of Course",
+      "year": "1981",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 4407440,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/-qhPcQhZnA0OQ5X41nwQ2GIBZAbGU1RUqWRPdvF3XUc/rs:fit/g:sm/q:90/h:597/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MDc0/NDAtMTM2NDA2ODI3/NS00Nzk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lonnie Smith",
+      "title": "See Saw",
+      "release_title": "Lonnie Smith - Turning Point",
+      "year": "2009",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 2429868,
+      "rating_avg": 4.43,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/cVQ6Kb-NWVKhord6HcvpfbQPYK5RISqZf5HjvLA9jpc/rs:fit/g:sm/q:90/h:442/w:448/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mjk4/NjgtMTI4MzYwODAy/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kairos Sextet",
+      "title": "(No) Time to Spare",
+      "release_title": "Kairos Sextet - Transition",
+      "year": "2017",
+      "label": "Dafnison Music",
+      "country": "US",
+      "discogs_id": 14259791,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/fPZRAbGGyvnrDuqYX9OyPiHgaKAV5S9ZShDXhfg4SQE/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjU5/NzkxLTE1NzA5MTkx/NzYtNTgxOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Midnight Love",
+      "title": "Mama's Baby Boy (Instrumental)",
+      "release_title": "Midnight Love - Mama's Baby Boy ",
+      "year": "1986",
+      "label": "Midnight Love Records",
+      "country": "US",
+      "discogs_id": 4366967,
+      "rating_avg": 4.14,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/2OOoddTsgXWy5rCSJy5W6tEmtGU31K5NjudCKnwu00U/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNjY5/NjctMTc4MTcxNzIx/MC0xNDA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Incredible Bongo Band",
+      "title": "Wipe Out",
+      "release_title": "The Incredible Bongo Band - Michael Viner's Incredible Bongo Band",
+      "year": "1996",
+      "label": "Dove Audio",
+      "country": "US",
+      "discogs_id": 12423484,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/FqBXfpX4JklxJ0TNoM3pA4JY3Adj2lNkxObHGBQa-e4/rs:fit/g:sm/q:90/h:452/w:453/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDIz/NDg0LTE1MzQ5OTk3/NTctNDg0My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mammatapee",
+      "title": "Good Lovin'",
+      "release_title": "Mammatapee - Mammatapee!",
+      "year": "1980",
+      "label": "Whitfield Records",
+      "country": "US",
+      "discogs_id": 14840486,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/5t0DFJ90HvwSY_mUNpImNArlewSpk8HNuUav3plM5N4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0ODQw/NDg2LTE1ODI1OTIz/MTItNzUwMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rick James",
+      "title": "17",
+      "release_title": "Rick James - 17 / Ebony Eyes",
+      "year": "1988",
+      "label": "Motown",
+      "country": "US",
+      "discogs_id": 14727078,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/jVUFi1K9TNqRccqmOjIx8csFdPscGDKM9V8g91tdesY/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzI3/MDc4LTE1ODA0MTA3/ODAtNTA3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Peter Kater",
+      "title": "The Return Of The Magic Bunny",
+      "release_title": "Peter Kater - Homage",
+      "year": "1989",
+      "label": "Silver Wave Records",
+      "country": "US",
+      "discogs_id": 16795629,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ArrlLEvw-g7wEvk0mIQTSICaI_mB-zrK1qEwxD-dX1Q/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Nzk1/NjI5LTE2MDk4NzAw/MjUtNjI2NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lew Soloff",
+      "title": "Istanbul",
+      "release_title": "Lew Soloff - With A Song In My Heart",
+      "year": "1998",
+      "label": "Milestone",
+      "country": "US",
+      "discogs_id": 15615209,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/hkdEzam2DKqdymlvLJ7l-AY6yTAKWD1u2t9rPWGOkIA/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjE1/MjA5LTE1OTQ1ODEz/MDQtNjA3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Midnight Love",
+      "title": "Mama's Baby Boy",
+      "release_title": "Midnight Love - Mama's Baby Boy ",
+      "year": "1986",
+      "label": "Midnight Love Records",
+      "country": "US",
+      "discogs_id": 4366967,
+      "rating_avg": 4.14,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/2OOoddTsgXWy5rCSJy5W6tEmtGU31K5NjudCKnwu00U/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQzNjY5/NjctMTc4MTcxNzIx/MC0xNDA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Shadow",
+      "title": "Can You Keep It Up",
+      "release_title": "Shadow (21) - Shadow",
+      "year": "1980",
+      "label": "Elektra",
+      "country": "US",
+      "discogs_id": 7675112,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/ubWMT9JiR-VAwi7qyZ4dNvkVhAsQs_8tMPYzE4CwIBo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NzUx/MTItMTQ0NjQ4Mzc2/MS03MDIwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lonnie Smith",
+      "title": "Turning Point",
+      "release_title": "Lonnie Smith - Turning Point",
+      "year": "2009",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 2429868,
+      "rating_avg": 4.43,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/cVQ6Kb-NWVKhord6HcvpfbQPYK5RISqZf5HjvLA9jpc/rs:fit/g:sm/q:90/h:442/w:448/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mjk4/NjgtMTI4MzYwODAy/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gene Ammons",
+      "title": "Lady Mama",
+      "release_title": "Gene Ammons - Fine And Mellow",
+      "year": "2003",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 11607197,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/44e957da2e6087262ef8bf6b33e42b1e089bd8e2/images/spacer.gif"
+    },
+    {
+      "artist": "Jen Chapin",
+      "title": "Saturn",
+      "release_title": "Jen Chapin - Revisions - Songs Of Stevie Wonder",
+      "year": "2009",
+      "label": "Chesky Records",
+      "country": "US",
+      "discogs_id": 3760806,
+      "rating_avg": 4.67,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/X0P6z93CpsEsheNa9h4rmItQau1PkFAQBdeEw1EmsAE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjA4/MDYtMTY0OTkwNTk0/Ny05NzIxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Peter Kater",
+      "title": "Dusk",
+      "release_title": "Peter Kater - Homage",
+      "year": "1989",
+      "label": "Silver Wave Records",
+      "country": "US",
+      "discogs_id": 16795629,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ArrlLEvw-g7wEvk0mIQTSICaI_mB-zrK1qEwxD-dX1Q/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2Nzk1/NjI5LTE2MDk4NzAw/MjUtNjI2NC5qcGVn.jpeg"
+    }
+  ]
+}
