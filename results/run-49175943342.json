@@ -1,0 +1,398 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-0",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": ""
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1970,
+    "year_to": 2016,
+    "target": 10,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": false,
+    "coverage": {
+      "artists_asked": 40,
+      "artists_found": 37,
+      "fresh_lookups": 0,
+      "styles_considered": 108
+    }
+  },
+  "results": [
+    {
+      "artist": "Abraham Laboriel",
+      "title": "Let My People",
+      "release_title": "Abraham Laboriel - Guidum",
+      "year": "1995",
+      "label": "Integrity Music",
+      "country": "US",
+      "discogs_id": 5147164,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/8INlOqAQ6u63wZmVUfR-UhyJ7CZ-NVwWtq1vBWYbX3I/rs:fit/g:sm/q:90/h:600/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDcx/NjQtMTM4NTc2OTA4/OS02MDIzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gary Burton",
+      "title": "Body And Soul",
+      "release_title": "Gary Burton - For Hamp, Red, Bags, And Cal",
+      "year": "2001",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 3264589,
+      "rating_avg": 4.57,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/vjlDSRBBBwhNHdaL4nHVbZLtyRPGvrNvuq-_dKT8hAA/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNjQ1/ODktMTMyMjk4OTE0/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Neil Larsen",
+      "title": "Midnight Pass",
+      "release_title": "Neil Larsen - Orbit",
+      "year": "2007",
+      "label": "Straight Ahead Records",
+      "country": "US",
+      "discogs_id": 28679134,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/TaZOfmpV-5msYL6ViMnO_nvyjHpyWErJXb4PlpkINRs/rs:fit/g:sm/q:90/h:544/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Njc5/MTM0LTE2OTg3OTA0/MTktMjQwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jean-Luc Ponty",
+      "title": "Beach Girl",
+      "release_title": "Jean-Luc Ponty - Beach Girl / Sunset Drive",
+      "year": "1979",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 10411123,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/BfvytfMvUW9_R47nuAK1blAvwTqiOAxgd348N8Gbffw/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDEx/MTIzLTE0OTY4ODIx/OTMtMzAzMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Michael Franks",
+      "title": "Little Sparrow",
+      "release_title": "Michael Franks - Michael Franks",
+      "year": "1973",
+      "label": "Brut Records",
+      "country": "US",
+      "discogs_id": 2512735,
+      "rating_avg": 4.29,
+      "rating_count": 34,
+      "cover_image": "https://i.discogs.com/tKAdl8S6SaIT7ecMlNIeUkYfk02_4Vrc7BvEIrR3rMA/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTI3/MzUtMTMwMTc0MjUz/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Barry Miles",
+      "title": "Streams (Concl)",
+      "release_title": "Barry Miles - Fusion Is",
+      "year": "1978",
+      "label": "Gryphon",
+      "country": "US",
+      "discogs_id": 8678402,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/oyRDYSiELhQC8Di5rwoT1Hgx1nZmBMZdWwRpVhSzc_U/rs:fit/g:sm/q:90/h:600/w:481/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Nzg0/MDItMTQ2NjQ0Mzkw/MS0xNDIxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sound Directions",
+      "title": "Theme For Ivory Black",
+      "release_title": "Sound Directions - The Funky Side Of Life",
+      "year": "2005",
+      "label": "Stones Throw Records",
+      "country": "US",
+      "discogs_id": 7749280,
+      "rating_avg": 4.57,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/iXT8AVQPvNpeGmnyCWYfyQF4lcu2BgMzG3lPGKy-fnM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NDky/ODAtMTQ0Nzk4MTI3/My00MjA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Joe Farrell",
+      "title": "Animal",
+      "release_title": "Joe Farrell - Canned Funk",
+      "year": "1975",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 22597892,
+      "rating_avg": 4.73,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/X8RyWJ-7n_nGtv9m1xfJpUIvDDXseyfOVbPTOY4aau8/rs:fit/g:sm/q:90/h:573/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNTk3/ODkyLTE2NDk5ODc3/NTUtNTI1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dark Hall",
+      "title": "Synaptic Static",
+      "release_title": "Dark Hall (2) - DARK HALL (2023 RE​-​MASTER)",
+      "year": "2003",
+      "label": "Sub Continental Records",
+      "country": "US",
+      "discogs_id": 28425127,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/iMdYAgudE1JXXwZuFL0IpC0F-j_ZBKu9ZBJPGlYiEr8/rs:fit/g:sm/q:90/h:600/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDI1/MTI3LTE2OTU5MTY3/NDAtMTU3NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Thad Jones & Mel Lewis",
+      "title": "It Only Happens Every Time",
+      "release_title": "Thad Jones • Mel Lewis* - Consummation",
+      "year": "1973",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 6139541,
+      "rating_avg": 4.67,
+      "rating_count": 15,
+      "cover_image": "https://i.discogs.com/AxctR8wIjHJ4W8ekXDFTf6ZkWk1HMdHcb95Z4JsO5d4/rs:fit/g:sm/q:90/h:448/w:449/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMzk1/NDEtMTQxMjA5MDU0/Mi04MTgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bill Evans",
+      "title": "When I Fall In Love",
+      "release_title": "Bill Evans - The Solo Sessions Vol. 1",
+      "year": "1989",
+      "label": "Milestone",
+      "country": "US",
+      "discogs_id": 4138730,
+      "rating_avg": 4.7,
+      "rating_count": 40,
+      "cover_image": "https://i.discogs.com/2gcktUtH9LMFSILTxXtYjrhCZNxPtIGMd9GohRfdKcU/rs:fit/g:sm/q:90/h:473/w:473/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMzg3/MzAtMTM1NjYwOTE5/OS0zMjAzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Thad Jones & Mel Lewis",
+      "title": "Dedication",
+      "release_title": "Thad Jones • Mel Lewis* - Consummation",
+      "year": "1973",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 6139541,
+      "rating_avg": 4.67,
+      "rating_count": 15,
+      "cover_image": "https://i.discogs.com/AxctR8wIjHJ4W8ekXDFTf6ZkWk1HMdHcb95Z4JsO5d4/rs:fit/g:sm/q:90/h:448/w:449/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMzk1/NDEtMTQxMjA5MDU0/Mi04MTgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Neil Larsen",
+      "title": "Red Desert",
+      "release_title": "Neil Larsen - Orbit",
+      "year": "2007",
+      "label": "Straight Ahead Records",
+      "country": "US",
+      "discogs_id": 28679134,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/TaZOfmpV-5msYL6ViMnO_nvyjHpyWErJXb4PlpkINRs/rs:fit/g:sm/q:90/h:544/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Njc5/MTM0LTE2OTg3OTA0/MTktMjQwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "John Scofield",
+      "title": "Dr. Jackle",
+      "release_title": "John Scofield - Shinola",
+      "year": "1988",
+      "label": "Enja Records",
+      "country": "US",
+      "discogs_id": 1302672,
+      "rating_avg": 4.43,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/64dvozC4Bsa2vG8NutHNYQzRQHowPSrW2Jr2eQt-ytA/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDI2/NzItMTIwNzg4NDk2/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "John Scofield",
+      "title": "Why'd You Do It?",
+      "release_title": "John Scofield - Shinola",
+      "year": "1988",
+      "label": "Enja Records",
+      "country": "US",
+      "discogs_id": 1302672,
+      "rating_avg": 4.43,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/64dvozC4Bsa2vG8NutHNYQzRQHowPSrW2Jr2eQt-ytA/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDI2/NzItMTIwNzg4NDk2/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Abraham Laboriel",
+      "title": "Final Degree",
+      "release_title": "Abraham Laboriel - Guidum",
+      "year": "1995",
+      "label": "Integrity Music",
+      "country": "US",
+      "discogs_id": 5147164,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/8INlOqAQ6u63wZmVUfR-UhyJ7CZ-NVwWtq1vBWYbX3I/rs:fit/g:sm/q:90/h:600/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDcx/NjQtMTM4NTc2OTA4/OS02MDIzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Michael Franks",
+      "title": "When Blackbirds Fly",
+      "release_title": "Michael Franks - Michael Franks",
+      "year": "1973",
+      "label": "Brut Records",
+      "country": "US",
+      "discogs_id": 2512735,
+      "rating_avg": 4.29,
+      "rating_count": 34,
+      "cover_image": "https://i.discogs.com/tKAdl8S6SaIT7ecMlNIeUkYfk02_4Vrc7BvEIrR3rMA/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTI3/MzUtMTMwMTc0MjUz/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gary Burton",
+      "title": "Hole In The Wall",
+      "release_title": "Gary Burton - For Hamp, Red, Bags, And Cal",
+      "year": "2001",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 3264589,
+      "rating_avg": 4.57,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/vjlDSRBBBwhNHdaL4nHVbZLtyRPGvrNvuq-_dKT8hAA/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNjQ1/ODktMTMyMjk4OTE0/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sound Directions",
+      "title": "Fourty Days",
+      "release_title": "Sound Directions - The Funky Side Of Life",
+      "year": "2005",
+      "label": "Stones Throw Records",
+      "country": "US",
+      "discogs_id": 7749280,
+      "rating_avg": 4.57,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/iXT8AVQPvNpeGmnyCWYfyQF4lcu2BgMzG3lPGKy-fnM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NDky/ODAtMTQ0Nzk4MTI3/My00MjA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Barry Miles",
+      "title": "Tandoori",
+      "release_title": "Barry Miles - Fusion Is",
+      "year": "1978",
+      "label": "Gryphon",
+      "country": "US",
+      "discogs_id": 8678402,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/oyRDYSiELhQC8Di5rwoT1Hgx1nZmBMZdWwRpVhSzc_U/rs:fit/g:sm/q:90/h:600/w:481/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Nzg0/MDItMTQ2NjQ0Mzkw/MS0xNDIxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gary Burton",
+      "title": "Back Home Again In Indiana",
+      "release_title": "Gary Burton - For Hamp, Red, Bags, And Cal",
+      "year": "2001",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 3264589,
+      "rating_avg": 4.57,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/vjlDSRBBBwhNHdaL4nHVbZLtyRPGvrNvuq-_dKT8hAA/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNjQ1/ODktMTMyMjk4OTE0/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bill Evans",
+      "title": "What Kind Of Fool Am I? [Take 1]",
+      "release_title": "Bill Evans - The Solo Sessions Vol. 1",
+      "year": "1989",
+      "label": "Milestone",
+      "country": "US",
+      "discogs_id": 4138730,
+      "rating_avg": 4.7,
+      "rating_count": 40,
+      "cover_image": "https://i.discogs.com/2gcktUtH9LMFSILTxXtYjrhCZNxPtIGMd9GohRfdKcU/rs:fit/g:sm/q:90/h:473/w:473/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMzg3/MzAtMTM1NjYwOTE5/OS0zMjAzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sound Directions",
+      "title": "The Horse",
+      "release_title": "Sound Directions - The Funky Side Of Life",
+      "year": "2005",
+      "label": "Stones Throw Records",
+      "country": "US",
+      "discogs_id": 7749280,
+      "rating_avg": 4.57,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/iXT8AVQPvNpeGmnyCWYfyQF4lcu2BgMzG3lPGKy-fnM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NDky/ODAtMTQ0Nzk4MTI3/My00MjA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Billie Holiday",
+      "title": "I'm Walking Through Heaven With You",
+      "release_title": "Billie Holiday - Songs & Conversations",
+      "year": "1973",
+      "label": "Paramount Records",
+      "country": "US",
+      "discogs_id": 11474135,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/rIgrhUR1ZtH9eByD3miEJLpe0I9ZWHylh4Uk5w9mivc/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDc0/MTM1LTE1MTY5ODA0/MDctMjQ3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Thad Jones & Mel Lewis",
+      "title": "Tiptoe",
+      "release_title": "Thad Jones • Mel Lewis* - Consummation",
+      "year": "1973",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 6139541,
+      "rating_avg": 4.67,
+      "rating_count": 15,
+      "cover_image": "https://i.discogs.com/AxctR8wIjHJ4W8ekXDFTf6ZkWk1HMdHcb95Z4JsO5d4/rs:fit/g:sm/q:90/h:448/w:449/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMzk1/NDEtMTQxMjA5MDU0/Mi04MTgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Billie Holiday",
+      "title": "Please Don't Talk About Me (When I'm Gone)",
+      "release_title": "Billie Holiday - Songs & Conversations",
+      "year": "1973",
+      "label": "Paramount Records",
+      "country": "US",
+      "discogs_id": 11474135,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/rIgrhUR1ZtH9eByD3miEJLpe0I9ZWHylh4Uk5w9mivc/rs:fit/g:sm/q:90/h:600/w:592/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDc0/MTM1LTE1MTY5ODA0/MDctMjQ3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sam Noto",
+      "title": "Nostalgia",
+      "release_title": "Sam Noto - Entrance!",
+      "year": "1975",
+      "label": "Xanadu Records",
+      "country": "US",
+      "discogs_id": 2919589,
+      "rating_avg": 4.22,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/dbvCeyKDclIxHIDgRt2JGmpF4UQ0B3u33D7nmdZeuz4/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MTk1/ODktMTUzMzc4MDQ2/MC0xMjY4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Various",
+      "title": "Back At The Chicken Shack",
+      "release_title": "Various - Blue Note 50th Anniversary Collection Volume 3 1956-1967 Funk And Blues",
+      "year": "1989",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 7767918,
+      "rating_avg": 4.5,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/_vzQ5DhossZCAEzhyy7UzQEGV-mUM8N5XlVqF0Rf6ok/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3Njc5/MTgtMTQ4NTcyODc2/Ni0zOTE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Michael Franks",
+      "title": "Dobro Ladies",
+      "release_title": "Michael Franks - Michael Franks",
+      "year": "1973",
+      "label": "Brut Records",
+      "country": "US",
+      "discogs_id": 2512735,
+      "rating_avg": 4.29,
+      "rating_count": 34,
+      "cover_image": "https://i.discogs.com/tKAdl8S6SaIT7ecMlNIeUkYfk02_4Vrc7BvEIrR3rMA/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTI3/MzUtMTMwMTc0MjUz/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Various",
+      "title": "Alligator Boogaloo",
+      "release_title": "Various - Blue Note 50th Anniversary Collection Volume 3 1956-1967 Funk And Blues",
+      "year": "1989",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 7767918,
+      "rating_avg": 4.5,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/_vzQ5DhossZCAEzhyy7UzQEGV-mUM8N5XlVqF0Rf6ok/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3Njc5/MTgtMTQ4NTcyODc2/Ni0zOTE1LmpwZWc.jpeg"
+    }
+  ]
+}
