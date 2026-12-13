@@ -1,0 +1,402 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-3",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1969,
+    "year_to": 2022,
+    "target": 10,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": false,
+    "coverage": {
+      "artists_asked": 19,
+      "artists_found": 18,
+      "fresh_lookups": 0,
+      "styles_considered": 91
+    }
+  },
+  "results": [
+    {
+      "artist": "Reuben Wilson",
+      "title": "Last Tango In Paris",
+      "release_title": "Reuben Wilson - Bad Stuff!",
+      "year": "1975",
+      "label": "Groove Merchant",
+      "country": "US",
+      "discogs_id": 1113780,
+      "rating_avg": 4.22,
+      "rating_count": 46,
+      "cover_image": "https://i.discogs.com/tIpV8PZrwNff-zX1D_UlHuvGwoivWZtRpy96Yzjk2yc/rs:fit/g:sm/q:90/h:600/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTM3/ODAtMTY0NzUxNTA3/Ni05MTE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Tony Williams Lifetime",
+      "title": "Something Special",
+      "release_title": "The Tony Williams Lifetime - Emergency!",
+      "year": "1997",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 10101095,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/YA_bBm6bQOBZPMFx_dayd7uqy433xyP36qUVx1ECjcU/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTAx/MDk1LTE0OTE2Mjkw/NTItOTcwOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Buku Broux",
+      "title": "I.C.E.",
+      "release_title": "Buku Broux - The Story Teller",
+      "year": "2017",
+      "label": "Not On Label (Buku Broux Self-released)",
+      "country": "US",
+      "discogs_id": 37680321,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/qTGYZ4H0ZqI2oRleQnMfmfa6WNq-drWcBqGAdnGEOrU/rs:fit/g:sm/q:90/h:499/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njgw/MzIxLTE3ODIwMDA1/NTMtMzMzMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "LA4",
+      "title": "You Can't Go Home Again",
+      "release_title": "LA4 - Zaca",
+      "year": "1980",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 20236882,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/z41AfPbU61mynHo04hBokBM_TFWpToDRSHdVIIbIybw/rs:fit/g:sm/q:90/h:600/w:379/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjM2/ODgyLTE2MzE2ODA5/NzMtODg4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dave Pike",
+      "title": "Jumpy The Snail",
+      "release_title": "Dave Pike - Moon Bird",
+      "year": "1984",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 2528168,
+      "rating_avg": 4.25,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/FZKLRTtxLUw0YMUVcKNlFe6pHqr8RIrzKcJq-hxKI3M/rs:fit/g:sm/q:90/h:320/w:315/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mjgx/NjgtMTI4ODkwMzM0/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Egberto Gismonti",
+      "title": "Baião Malandro",
+      "release_title": "Various - ECM Sampler 1",
+      "year": "1978",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 4760038,
+      "rating_avg": 4.29,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/ct-4CN6DxEH_FpJo8w9OFKH55ZUqL4wi1Cb48ZHw94k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NjAw/MzgtMTM3NTY1NjIz/MC04MTE4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dave Pike",
+      "title": "Set The Stage",
+      "release_title": "Dave Pike - Moon Bird",
+      "year": "1984",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 2528168,
+      "rating_avg": 4.25,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/FZKLRTtxLUw0YMUVcKNlFe6pHqr8RIrzKcJq-hxKI3M/rs:fit/g:sm/q:90/h:320/w:315/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mjgx/NjgtMTI4ODkwMzM0/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ahmad Jamal",
+      "title": "Don't Misunderstand",
+      "release_title": "Ahmad Jamal - Jamalca",
+      "year": "1974",
+      "label": "20th Century Records",
+      "country": "US",
+      "discogs_id": 13415188,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/jiu5Mc4pJcPDGQvxjvV5uD0L_UtoxYSUdX5kyA-ipxU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDE1/MTg4LTE1OTkzMTE2/MjctMTM1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bruce Hornsby & Christian McBride & Jack DeJohnette",
+      "title": "Death And The Flower",
+      "release_title": "Bruce Hornsby / Christian McBride / Jack DeJohnette - Camp Meeting",
+      "year": "2007",
+      "label": "Legacy",
+      "country": "US",
+      "discogs_id": 18483055,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://st.discogs.com/44e957da2e6087262ef8bf6b33e42b1e089bd8e2/images/spacer.gif"
+    },
+    {
+      "artist": "Jacek Kochan",
+      "title": "Alberta",
+      "release_title": "Various - The Best Of Polish Jazz 2005",
+      "year": "2005",
+      "label": "Chazz Records",
+      "country": "US",
+      "discogs_id": 835649,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/JRQiKzZpi1pZcnKDrr4hMTIaAaVo8H2CAT8ADH7jQGE/rs:fit/g:sm/q:90/h:593/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNTY0/OS0xNjQ4ODg5ODc4/LTY2NjcucG5n.jpeg"
+    },
+    {
+      "artist": "Jackie King",
+      "title": "How High Is The Moon",
+      "release_title": "Jackie King - Moon Magic",
+      "year": "1999",
+      "label": "FreeFalls Entertainment",
+      "country": "US",
+      "discogs_id": 11389314,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/iz-OBuKGwiL8iR4WROQUv9z3Qc1QdtcmDvRsmzNJp-U/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzg5/MzE0LTE1MTU3ODMy/MzktMzg4NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jackie King",
+      "title": "Moon River",
+      "release_title": "Jackie King - Moon Magic",
+      "year": "1999",
+      "label": "FreeFalls Entertainment",
+      "country": "US",
+      "discogs_id": 11389314,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/iz-OBuKGwiL8iR4WROQUv9z3Qc1QdtcmDvRsmzNJp-U/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzg5/MzE0LTE1MTU3ODMy/MzktMzg4NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Buku Broux",
+      "title": "The Mirror",
+      "release_title": "Buku Broux - The Story Teller",
+      "year": "2017",
+      "label": "Not On Label (Buku Broux Self-released)",
+      "country": "US",
+      "discogs_id": 37680321,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/qTGYZ4H0ZqI2oRleQnMfmfa6WNq-drWcBqGAdnGEOrU/rs:fit/g:sm/q:90/h:499/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Njgw/MzIxLTE3ODIwMDA1/NTMtMzMzMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ahmad Jamal",
+      "title": "Theme Bahamas",
+      "release_title": "Ahmad Jamal - Jamalca",
+      "year": "1974",
+      "label": "20th Century Records",
+      "country": "US",
+      "discogs_id": 13415188,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/jiu5Mc4pJcPDGQvxjvV5uD0L_UtoxYSUdX5kyA-ipxU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDE1/MTg4LTE1OTkzMTE2/MjctMTM1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Reuben Wilson",
+      "title": "Creampuff",
+      "release_title": "Reuben Wilson - Bad Stuff!",
+      "year": "1975",
+      "label": "Groove Merchant",
+      "country": "US",
+      "discogs_id": 1113780,
+      "rating_avg": 4.22,
+      "rating_count": 46,
+      "cover_image": "https://i.discogs.com/tIpV8PZrwNff-zX1D_UlHuvGwoivWZtRpy96Yzjk2yc/rs:fit/g:sm/q:90/h:600/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTM3/ODAtMTY0NzUxNTA3/Ni05MTE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eumir Deodato",
+      "title": "Rhapsody In Blue",
+      "release_title": "Deodato* - Deodato 2",
+      "year": "1973",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 6489451,
+      "rating_avg": 4.29,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/-FtAp_C94NxXCESZ-NDTt5Fb0vvhbeQ8MHYIbQLNMKk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0ODk0/NTEtMTcxMjI3NTYx/OS0xMTM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Tony Williams Lifetime",
+      "title": "Vashkar",
+      "release_title": "The Tony Williams Lifetime - Emergency!",
+      "year": "1997",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 10101095,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/YA_bBm6bQOBZPMFx_dayd7uqy433xyP36qUVx1ECjcU/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTAx/MDk1LTE0OTE2Mjkw/NTItOTcwOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ellis Marsalis Trio",
+      "title": "Friendships",
+      "release_title": "The Ellis Marsalis Trio* - Twelve's It",
+      "year": "1998",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 10497394,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/-6GBOA9-FI2-3M7aU5UGYw4aeYNbS9XbHlQeKDCyhH4/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDk3/Mzk0LTE0OTg2NjM2/ODItNTY3My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Harvie Swartz",
+      "title": "The Duke",
+      "release_title": "Harvie Swartz - Urban Earth",
+      "year": "1985",
+      "label": "Gramavision",
+      "country": "US",
+      "discogs_id": 2903549,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/GTx0b-xZLrlCXwtp9ti59-wW2swOmYZgYtobKWK-GSQ/rs:fit/g:sm/q:90/h:600/w:378/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDM1/NDktMTU3MzM3NTgz/My0zMjEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stanley Turrentine & Milt Jackson",
+      "title": "Sister Sanctified",
+      "release_title": "Stanley Turrentine With Milt Jackson - Cherry",
+      "year": "1972",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 14130945,
+      "rating_avg": 4.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/O_sLSdpVqv7GSbFXTJ6g6NerU7j2uHrZmaRLiDFSycY/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTMw/OTQ1LTE1Njg0MDEz/NjItODc4MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mark Murphy",
+      "title": "I Return To Music",
+      "release_title": "Mark Murphy - Satisfaction Guaranteed",
+      "year": "1980",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 5349585,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/qdnVKwaHh4EpJDWJPzl8nhyF8JHBWRFHywqwlylghIg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNDk1/ODUtMTY0MDA2MDY2/MC02ODEyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "LA4",
+      "title": "A Child Is Born",
+      "release_title": "LA4 - Zaca",
+      "year": "1980",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 20236882,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/z41AfPbU61mynHo04hBokBM_TFWpToDRSHdVIIbIybw/rs:fit/g:sm/q:90/h:600/w:379/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMjM2/ODgyLTE2MzE2ODA5/NzMtODg4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jonathan Scales Fourchestra",
+      "title": "Kiss From A Rose",
+      "release_title": "Jonathan Scales Fourchestra - Jonathan Scales Fourchestra",
+      "year": "2013",
+      "label": "Ropeadope",
+      "country": "US",
+      "discogs_id": 9677741,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/cJ0143NJgv-131dwIirLMwz6tCzUr_CE9Q3Q0R6L3Vo/rs:fit/g:sm/q:90/h:571/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2Nzc3/NDEtMTQ4NDYxODM3/OC0xMzM5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bruce Hornsby & Christian McBride & Jack DeJohnette",
+      "title": "We'll Be Together Again",
+      "release_title": "Bruce Hornsby / Christian McBride / Jack DeJohnette - Camp Meeting",
+      "year": "2007",
+      "label": "Legacy",
+      "country": "US",
+      "discogs_id": 18483055,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://st.discogs.com/44e957da2e6087262ef8bf6b33e42b1e089bd8e2/images/spacer.gif"
+    },
+    {
+      "artist": "Dave Pike",
+      "title": "Love For Sale",
+      "release_title": "Dave Pike - Moon Bird",
+      "year": "1984",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 2528168,
+      "rating_avg": 4.25,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/FZKLRTtxLUw0YMUVcKNlFe6pHqr8RIrzKcJq-hxKI3M/rs:fit/g:sm/q:90/h:320/w:315/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Mjgx/NjgtMTI4ODkwMzM0/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jackie King",
+      "title": "Moonlight In Vermont",
+      "release_title": "Jackie King - Moon Magic",
+      "year": "1999",
+      "label": "FreeFalls Entertainment",
+      "country": "US",
+      "discogs_id": 11389314,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/iz-OBuKGwiL8iR4WROQUv9z3Qc1QdtcmDvRsmzNJp-U/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzg5/MzE0LTE1MTU3ODMy/MzktMzg4NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Adam Pierończyk",
+      "title": "Japanais",
+      "release_title": "Various - The Best Of Polish Jazz 2005",
+      "year": "2005",
+      "label": "Chazz Records",
+      "country": "US",
+      "discogs_id": 835649,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/JRQiKzZpi1pZcnKDrr4hMTIaAaVo8H2CAT8ADH7jQGE/rs:fit/g:sm/q:90/h:593/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNTY0/OS0xNjQ4ODg5ODc4/LTY2NjcucG5n.jpeg"
+    },
+    {
+      "artist": "Ellis Marsalis Trio",
+      "title": "Mozartin'",
+      "release_title": "The Ellis Marsalis Trio* - Twelve's It",
+      "year": "1998",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 10497394,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/-6GBOA9-FI2-3M7aU5UGYw4aeYNbS9XbHlQeKDCyhH4/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDk3/Mzk0LTE0OTg2NjM2/ODItNTY3My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Erik Friedlander",
+      "title": "Unanswered Question",
+      "release_title": "Erik Friedlander - Unanswered Question",
+      "year": "2018",
+      "label": "Not On Label (Erik Friedlander Self-released)",
+      "country": "US",
+      "discogs_id": 12032636,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/7U5ozSHrPWOX7PGEIiVVf9G7WqyY7ajNi0reyRDMJ-k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDMy/NjM2LTE1MjY5MzAy/NTctMjY5OS5wbmc.jpeg"
+    },
+    {
+      "artist": "Keith Jarrett",
+      "title": "My Song",
+      "release_title": "Various - ECM Sampler 1",
+      "year": "1978",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 4760038,
+      "rating_avg": 4.29,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/ct-4CN6DxEH_FpJo8w9OFKH55ZUqL4wi1Cb48ZHw94k/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NjAw/MzgtMTM3NTY1NjIz/MC04MTE4LmpwZWc.jpeg"
+    }
+  ]
+}
