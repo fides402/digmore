@@ -1,0 +1,406 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-2",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Latin Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      }
+    ],
+    "countries": [
+      "Italy"
+    ],
+    "year_from": 1966,
+    "year_to": 2020,
+    "target": 10,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": false,
+    "coverage": {
+      "artists_asked": 20,
+      "artists_found": 18,
+      "fresh_lookups": 0,
+      "styles_considered": 84
+    }
+  },
+  "results": [
+    {
+      "artist": "Piero Umiliani",
+      "title": "My Face",
+      "release_title": "Piero Umiliani - La Morte Bussa Due Volte (Colonna Sonora Originale Del Film)",
+      "year": "2016",
+      "label": "AMS Records",
+      "country": "Italy",
+      "discogs_id": 7979898,
+      "rating_avg": 4.67,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/FpXlBYNL5UAwlSYqa8dh6fL6ARQwPJGoyVEwklUjS2o/rs:fit/g:sm/q:90/h:558/w:551/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Nzk4/OTgtMTQ1Mjg0NTk1/Mi03MDc3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Piero Umiliani",
+      "title": "Tidal Stream",
+      "release_title": "Piero Umiliani - Il Corpo (Original Soundtrack)",
+      "year": "1999",
+      "label": "Easy Tempo",
+      "country": "Italy",
+      "discogs_id": 1760032,
+      "rating_avg": 4.17,
+      "rating_count": 23,
+      "cover_image": "https://i.discogs.com/-6Tbr1SfHIYAhrtNgNRiqVzeIPJllNyyA_SSUWd8DKQ/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjAw/MzItMTY3OTQ4MTI3/Ni0xNTQ2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cincinnato",
+      "title": "L'Ebete",
+      "release_title": "Cincinnato - Cincinnato",
+      "year": "1974",
+      "label": "PDU",
+      "country": "Italy",
+      "discogs_id": 2046050,
+      "rating_avg": 4.08,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/rywnd0I19NC_l74L9-G7T8SBATvvw7aj-7D4yTR1fuM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDYw/NTAtMTI2MDYxOTE5/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bruno Martino",
+      "title": "I've Got You Under My Skin",
+      "release_title": "Bruno Martino - I Remember 1947",
+      "year": "1974",
+      "label": "Ariston",
+      "country": "Italy",
+      "discogs_id": 2554377,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/l_XmcJt638ekQOLu3pL8g5WH2bNRzmSNZqpAvNQSevs/rs:fit/g:sm/q:90/h:547/w:543/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTQz/NzctMTI5MDE5MDY4/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mina",
+      "title": "Per Ricominciare",
+      "release_title": "Mina (3) - Mina Alla Bussola Dal Vivo",
+      "year": "1968",
+      "label": "PDU",
+      "country": "Italy",
+      "discogs_id": 7822284,
+      "rating_avg": 4.13,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/2tgmFMHXQZ6iKDBtTA2hcbYCKLpx7_Tn7PY8hdX8yJM/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MjIy/ODQtMTQ0OTUxMTk5/MC05OTAzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Marco Di Marco",
+      "title": "Camparenda (Introduced By Chris Woods)",
+      "release_title": "Marco Di Marco - Best & Unreleased",
+      "year": "1994",
+      "label": "Modern Jazz Record",
+      "country": "Italy",
+      "discogs_id": 858577,
+      "rating_avg": 4.31,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/CVgIhitPMZN_Xlas2JsuNIvogBetK3suYjRv7tR2MRE/rs:fit/g:sm/q:90/h:397/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1ODU3/Ny0xMjk4OTA0Njkz/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rosalia De Souza",
+      "title": "Um Novo Dia",
+      "release_title": "Rosalia De Souza - Brasil Precisa Balançar",
+      "year": "2006",
+      "label": "Schema",
+      "country": "Italy",
+      "discogs_id": 951572,
+      "rating_avg": 4.08,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/WeNDMc4dYpElHHdP9dKvHri2ETzocFQ8_QyndKNKfPw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1MTU3/Mi0xMjY2NDM0Nzg3/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Carlo Pasceri",
+      "title": "Momo",
+      "release_title": "Carlo Pasceri - Cannibali Alchimie",
+      "year": "2001",
+      "label": "Not On Label",
+      "country": "Italy",
+      "discogs_id": 4817378,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/94QpF1CxSHJ5e3tzx50neoT5bVip0Rb7qYqVf1UKdg4/rs:fit/g:sm/q:90/h:400/w:401/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MTcz/NzgtMTM3NjQzMDIz/MS0yNzE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bruno Martino",
+      "title": "I Love Paris",
+      "release_title": "Bruno Martino - I Remember 1947",
+      "year": "1979",
+      "label": "Oxford",
+      "country": "Italy",
+      "discogs_id": 4527196,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/nquSfwPDm3pzblDxgP-tzmmK-meBEBNqiXYKRvmyWN4/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1Mjcx/OTYtMTM2NzQxNTk1/NS02MTQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Carlo Pasceri",
+      "title": "Cannibali",
+      "release_title": "Carlo Pasceri - Cannibali Alchimie",
+      "year": "2001",
+      "label": "Not On Label",
+      "country": "Italy",
+      "discogs_id": 4817378,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/94QpF1CxSHJ5e3tzx50neoT5bVip0Rb7qYqVf1UKdg4/rs:fit/g:sm/q:90/h:400/w:401/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MTcz/NzgtMTM3NjQzMDIz/MS0yNzE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Orchester Ferenc Aszodi",
+      "title": "Raggi-Gaggi",
+      "release_title": "Orchestra Ferenc Aszodi* - Sound Fever",
+      "year": "1983",
+      "label": "Devega Records",
+      "country": "Italy",
+      "discogs_id": 17380129,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/jAak3cIlQtHDW2UnMGioNnWYDhQw2hEyIzN1XR5Rqz0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mzgw/MTI5LTE2MTMxNDQ0/MDYtNDE2MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cincinnato",
+      "title": "Il Ribelle Ubriaco",
+      "release_title": "Cincinnato - Cincinnato",
+      "year": "1974",
+      "label": "PDU",
+      "country": "Italy",
+      "discogs_id": 2046050,
+      "rating_avg": 4.08,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/rywnd0I19NC_l74L9-G7T8SBATvvw7aj-7D4yTR1fuM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDYw/NTAtMTI2MDYxOTE5/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bruno Martino",
+      "title": "Yesterday",
+      "release_title": "Bruno Martino - I Remember 1947",
+      "year": "1979",
+      "label": "Oxford",
+      "country": "Italy",
+      "discogs_id": 4527196,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/nquSfwPDm3pzblDxgP-tzmmK-meBEBNqiXYKRvmyWN4/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1Mjcx/OTYtMTM2NzQxNTk1/NS02MTQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Blood, Sweat And Tears",
+      "title": "Back Up Against The Wall",
+      "release_title": "Blood, Sweat & Tears* - Back Up Against The Wall / Over The Hill",
+      "year": "1973",
+      "label": "CBS",
+      "country": "Italy",
+      "discogs_id": 4733185,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/M_UI3E2A014yGz9z1wmluZ3yTnGnFHhvaqKX0UG3gbI/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3MzMx/ODUtMTQyNjkxOTgz/NC04NzY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Augusto Martelli",
+      "title": "Loco Love Motor",
+      "release_title": "Augusto Martelli - Black Sound From White People",
+      "year": "1972",
+      "label": "Philips",
+      "country": "Italy",
+      "discogs_id": 3779222,
+      "rating_avg": 4.52,
+      "rating_count": 23,
+      "cover_image": "https://i.discogs.com/4JN3g8ZaMBoIRcyExK-ld9RpRV77TcII10o9DRPepKM/rs:fit/g:sm/q:90/h:361/w:364/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Nzky/MjItMTYwMzk5NzQ0/NC0zMjU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Augusto Martelli",
+      "title": "Kryptoblues",
+      "release_title": "Augusto Martelli - Black Sound From White People",
+      "year": "1972",
+      "label": "Philips",
+      "country": "Italy",
+      "discogs_id": 3779222,
+      "rating_avg": 4.52,
+      "rating_count": 23,
+      "cover_image": "https://i.discogs.com/4JN3g8ZaMBoIRcyExK-ld9RpRV77TcII10o9DRPepKM/rs:fit/g:sm/q:90/h:361/w:364/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Nzky/MjItMTYwMzk5NzQ0/NC0zMjU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Orchester Ferenc Aszodi",
+      "title": "Carribean Affair",
+      "release_title": "Orchestra Ferenc Aszodi* - Sound Fever",
+      "year": "1983",
+      "label": "Devega Records",
+      "country": "Italy",
+      "discogs_id": 17380129,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/jAak3cIlQtHDW2UnMGioNnWYDhQw2hEyIzN1XR5Rqz0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mzgw/MTI5LTE2MTMxNDQ0/MDYtNDE2MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bruno Martino",
+      "title": "Lady Be Good",
+      "release_title": "Bruno Martino - I Remember 1947",
+      "year": "1974",
+      "label": "Ariston",
+      "country": "Italy",
+      "discogs_id": 2554377,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/l_XmcJt638ekQOLu3pL8g5WH2bNRzmSNZqpAvNQSevs/rs:fit/g:sm/q:90/h:547/w:543/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NTQz/NzctMTI5MDE5MDY4/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Piero Umiliani",
+      "title": "At Present",
+      "release_title": "Piero Umiliani - La Morte Bussa Due Volte (Colonna Sonora Originale Del Film)",
+      "year": "2016",
+      "label": "AMS Records",
+      "country": "Italy",
+      "discogs_id": 7979898,
+      "rating_avg": 4.67,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/FpXlBYNL5UAwlSYqa8dh6fL6ARQwPJGoyVEwklUjS2o/rs:fit/g:sm/q:90/h:558/w:551/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5Nzk4/OTgtMTQ1Mjg0NTk1/Mi03MDc3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Piero Umiliani",
+      "title": "Hard Times",
+      "release_title": "Piero Umiliani - Il Corpo (Original Soundtrack)",
+      "year": "1999",
+      "label": "Easy Tempo",
+      "country": "Italy",
+      "discogs_id": 1760032,
+      "rating_avg": 4.17,
+      "rating_count": 23,
+      "cover_image": "https://i.discogs.com/-6Tbr1SfHIYAhrtNgNRiqVzeIPJllNyyA_SSUWd8DKQ/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NjAw/MzItMTY3OTQ4MTI3/Ni0xNTQ2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Franco Ambrosetti",
+      "title": "Multifilter",
+      "release_title": "Franco Ambrosetti - Jazz A Confronto 11",
+      "year": "1974",
+      "label": "Horo Records",
+      "country": "Italy",
+      "discogs_id": 3682210,
+      "rating_avg": 4.65,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/tvUmqIcCMxS9jjfsKRz7ZVqmdw7bvIs5lwvxeV_4TzA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODIy/MTAtMTcxOTE4NDI5/NC02NDQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Augusto Martelli",
+      "title": "90° Compleanno (90th Birthday)",
+      "release_title": "Augusto Martelli - Black Sound From White People",
+      "year": "1972",
+      "label": "Philips",
+      "country": "Italy",
+      "discogs_id": 3779222,
+      "rating_avg": 4.52,
+      "rating_count": 23,
+      "cover_image": "https://i.discogs.com/4JN3g8ZaMBoIRcyExK-ld9RpRV77TcII10o9DRPepKM/rs:fit/g:sm/q:90/h:361/w:364/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Nzky/MjItMTYwMzk5NzQ0/NC0zMjU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rosalia De Souza",
+      "title": "Brasil Precisa Balançar",
+      "release_title": "Rosalia De Souza - Brasil Precisa Balançar",
+      "year": "2006",
+      "label": "Schema",
+      "country": "Italy",
+      "discogs_id": 951572,
+      "rating_avg": 4.08,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/WeNDMc4dYpElHHdP9dKvHri2ETzocFQ8_QyndKNKfPw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1MTU3/Mi0xMjY2NDM0Nzg3/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cincinnato",
+      "title": "Tramonto D'Ottobre",
+      "release_title": "Cincinnato - Cincinnato",
+      "year": "1974",
+      "label": "PDU",
+      "country": "Italy",
+      "discogs_id": 2046050,
+      "rating_avg": 4.08,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/rywnd0I19NC_l74L9-G7T8SBATvvw7aj-7D4yTR1fuM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDYw/NTAtMTI2MDYxOTE5/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carlo Pasceri",
+      "title": "Dadi E Psiche",
+      "release_title": "Carlo Pasceri - Cannibali Alchimie",
+      "year": "2001",
+      "label": "Not On Label",
+      "country": "Italy",
+      "discogs_id": 4817378,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/94QpF1CxSHJ5e3tzx50neoT5bVip0Rb7qYqVf1UKdg4/rs:fit/g:sm/q:90/h:400/w:401/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MTcz/NzgtMTM3NjQzMDIz/MS0yNzE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Orchester Ferenc Aszodi",
+      "title": "March Of The Mates",
+      "release_title": "Orchestra Ferenc Aszodi* - Sound Fever",
+      "year": "1983",
+      "label": "Devega Records",
+      "country": "Italy",
+      "discogs_id": 17380129,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/jAak3cIlQtHDW2UnMGioNnWYDhQw2hEyIzN1XR5Rqz0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mzgw/MTI5LTE2MTMxNDQ0/MDYtNDE2MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Franco Ambrosetti",
+      "title": "In Memory Of Eric",
+      "release_title": "Franco Ambrosetti - Jazz A Confronto 11",
+      "year": "1974",
+      "label": "Horo Records",
+      "country": "Italy",
+      "discogs_id": 3682210,
+      "rating_avg": 4.65,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/tvUmqIcCMxS9jjfsKRz7ZVqmdw7bvIs5lwvxeV_4TzA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODIy/MTAtMTcxOTE4NDI5/NC02NDQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cincinnato",
+      "title": "Esperanto",
+      "release_title": "Cincinnato - Cincinnato",
+      "year": "1974",
+      "label": "PDU",
+      "country": "Italy",
+      "discogs_id": 2046050,
+      "rating_avg": 4.08,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/rywnd0I19NC_l74L9-G7T8SBATvvw7aj-7D4yTR1fuM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDYw/NTAtMTI2MDYxOTE5/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Franco Ambrosetti",
+      "title": "Flagellation",
+      "release_title": "Franco Ambrosetti - Jazz A Confronto 11",
+      "year": "1974",
+      "label": "Horo Records",
+      "country": "Italy",
+      "discogs_id": 3682210,
+      "rating_avg": 4.65,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/tvUmqIcCMxS9jjfsKRz7ZVqmdw7bvIs5lwvxeV_4TzA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2ODIy/MTAtMTcxOTE4NDI5/NC02NDQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Carlo Pasceri",
+      "title": "Vampiri",
+      "release_title": "Carlo Pasceri - Cannibali Alchimie",
+      "year": "2001",
+      "label": "Not On Label",
+      "country": "Italy",
+      "discogs_id": 4817378,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/94QpF1CxSHJ5e3tzx50neoT5bVip0Rb7qYqVf1UKdg4/rs:fit/g:sm/q:90/h:400/w:401/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MTcz/NzgtMTM3NjQzMDIz/MS0yNzE3LmpwZWc.jpeg"
+    }
+  ]
+}
