@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Paulinho Garcia",
+      "title": "Casinha Pequenina (The Little House Where Our Love Was Born)",
+      "release_title": "Paulinho Garcia - Beautiful Love",
+      "year": "2014",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 31047457,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/m2OrCNNaflCnNcccgfpziUmrBf98ADjBC_ZcU7pxQNU/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDQ3/NDU3LTE3MTkyNDI5/MDQtNjk1NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sonny & Perley & The John Hilton Trio",
+      "title": "Chovendo na Rosiera (Double Rainbow)",
+      "release_title": "Sonny & Perley With The John Hilton Trio - East Of The Sun",
+      "year": "1999",
+      "label": "Redentor Records",
+      "country": "US",
+      "discogs_id": 6479551,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/RNLznbbuUmWIL2XtBHWHgiFm8uKQXcvULeYUPR6KyzE/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0Nzk1/NTEtMTQyMDIzNTYy/Ny0zNzIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dizzy Gillespie",
+      "title": "Straight No Chaser",
+      "release_title": "Dizzy Gillespie - Triple Play",
+      "year": "1998",
+      "label": "Telarc Jazz",
+      "country": "US",
+      "discogs_id": 7775122,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/idMvCIXbsrBSzLh4pfbdtq1qmTDOZkp_A3kcgrak8cU/rs:fit/g:sm/q:90/h:436/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NzUx/MjItMTQ0ODUwNzA5/Ni05MzM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Camila Benson",
+      "title": "Eu Sei Que Vou Te Amar",
+      "release_title": "Camila Benson - Wave: Songs From Antonio Carlos Jobim",
+      "year": "1995",
+      "label": "One Voice",
+      "country": "US",
+      "discogs_id": 5989618,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/0uDnQ7kqfJV-GRw4PkrAAhZJYSxwJgefqvIRibr7DjY/rs:fit/g:sm/q:90/h:300/w:309/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5ODk2/MTgtMTQwODIxMjgx/OC00NzkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Flush Corporation",
+      "title": "The Flush (Pt. 1) (The Flush Is Here)",
+      "release_title": "The Flush Corporation - The Flush (The Flush Is Here)",
+      "year": "1979",
+      "label": "Leo Records",
+      "country": "US",
+      "discogs_id": 11619373,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/EWHooEpIMA2iRh0GGRQKc3ZWDYx7B7CexI9UoZwMnVU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjE5/MzczLTE1MTk2MDg0/ODUtNDgzNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Peter Blair Combo",
+      "title": "It Will Always Be You",
+      "release_title": "Peter Blair Combo - Blue Waves White Sand",
+      "year": "2016",
+      "label": "Fervor Records",
+      "country": "US",
+      "discogs_id": 15750053,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/B5cds-R_ZtxJvbNzAxyWNAIa263ybvbQ6a3F6I1uWKI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzUw/MDUzLTE1OTcwOTQw/OTYtNjQ3Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Vernon Burch",
+      "title": "Do It To Me",
+      "release_title": "Vernon Burch - Do It To Me",
+      "year": "1981",
+      "label": "Spector Records International",
+      "country": "US",
+      "discogs_id": 1510014,
+      "rating_avg": 4.63,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/Jb1eKZ1a5SFIbjl32KmNzd0iugEf09_DFqoYMuci_gU/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTAw/MTQtMTIyNjI3NjUz/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pat Metheny Group",
+      "title": "Naked Moon",
+      "release_title": "Pat Metheny Group - The Road To You (Recorded Live In Europe)",
+      "year": "1993",
+      "label": "Geffen Records",
+      "country": "US",
+      "discogs_id": 9481102,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/70Ere3jMPsHQ3qESN-LZeGPvJzYc6F9quFVQVXXpAg8/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0ODEx/MDItMTc2MjU2NTIy/Ni01MzU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stan Getz",
+      "title": "O Pato (The Duck)",
+      "release_title": "Stan Getz - Stan Getz",
+      "year": "1987",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 18662155,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/fSz_ZyL9XrDdPHl3WANI8WUKRZ3b7WmZBAPZEIAjLDg/rs:fit/g:sm/q:90/h:600/w:372/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjYy/MTU1LTE2MjA2MDQ1/MjUtMTQzMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "David Sanborn",
+      "title": "Cee",
+      "release_title": "David Sanborn - Another Hand",
+      "year": "1991",
+      "label": "Elektra Musician",
+      "country": "US",
+      "discogs_id": 33230289,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/44e957da2e6087262ef8bf6b33e42b1e089bd8e2/images/spacer.gif"
+    },
+    {
+      "artist": "The Oatmeal Jazz Combo",
+      "title": "Sunday Afternoon",
+      "release_title": "The Oatmeal Jazz Combo - Whole Wheat Oats",
+      "year": "2015",
+      "label": "LGY Records",
+      "country": "US",
+      "discogs_id": 8975318,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/oSKWJv1aJAtvZNUEXf6aGNf3RNLqdC0BNH4wfH7f0Mo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NzUz/MTgtMTQ3MjU4MTU3/NS0zNjgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Frankie Smith",
+      "title": "Double Dutch II (Instrumental)",
+      "release_title": "Frankie Smith - Double Dutch II",
+      "year": "1982",
+      "label": "Frills Records",
+      "country": "US",
+      "discogs_id": 838612,
+      "rating_avg": 3.86,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/zqSPPDNXFyp5UybByKrnljRbj-GfunQtm_nJOVCfr94/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODYx/Mi0xMjU1ODA4NTYy/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dizzy Gillespie",
+      "title": "Con Alma",
+      "release_title": "Dizzy Gillespie - Triple Play",
+      "year": "1998",
+      "label": "Telarc Jazz",
+      "country": "US",
+      "discogs_id": 7775122,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/idMvCIXbsrBSzLh4pfbdtq1qmTDOZkp_A3kcgrak8cU/rs:fit/g:sm/q:90/h:436/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NzUx/MjItMTQ0ODUwNzA5/Ni05MzM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Oatmeal Jazz Combo",
+      "title": "Contrigo En La Distancia",
+      "release_title": "The Oatmeal Jazz Combo - Whole Wheat Oats",
+      "year": "2015",
+      "label": "LGY Records",
+      "country": "US",
+      "discogs_id": 8975318,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/oSKWJv1aJAtvZNUEXf6aGNf3RNLqdC0BNH4wfH7f0Mo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5NzUz/MTgtMTQ3MjU4MTU3/NS0zNjgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sonny & Perley & The John Hilton Trio",
+      "title": "Molambo",
+      "release_title": "Sonny & Perley With The John Hilton Trio - East Of The Sun",
+      "year": "1999",
+      "label": "Redentor Records",
+      "country": "US",
+      "discogs_id": 6479551,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/RNLznbbuUmWIL2XtBHWHgiFm8uKQXcvULeYUPR6KyzE/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0Nzk1/NTEtMTQyMDIzNTYy/Ny0zNzIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dizzy Gillespie",
+      "title": "The Diamond Jubilee Blues",
+      "release_title": "Dizzy Gillespie - Triple Play",
+      "year": "1998",
+      "label": "Telarc Jazz",
+      "country": "US",
+      "discogs_id": 7775122,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/idMvCIXbsrBSzLh4pfbdtq1qmTDOZkp_A3kcgrak8cU/rs:fit/g:sm/q:90/h:436/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3NzUx/MjItMTQ0ODUwNzA5/Ni05MzM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sonny & Perley & The John Hilton Trio",
+      "title": "Time After Time",
+      "release_title": "Sonny & Perley With The John Hilton Trio - East Of The Sun",
+      "year": "1999",
+      "label": "Redentor Records",
+      "country": "US",
+      "discogs_id": 6479551,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/RNLznbbuUmWIL2XtBHWHgiFm8uKQXcvULeYUPR6KyzE/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0Nzk1/NTEtMTQyMDIzNTYy/Ny0zNzIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stan Getz",
+      "title": "O Grande Amor",
+      "release_title": "Stan Getz - Stan Getz",
+      "year": "1987",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 18662155,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/fSz_ZyL9XrDdPHl3WANI8WUKRZ3b7WmZBAPZEIAjLDg/rs:fit/g:sm/q:90/h:600/w:372/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjYy/MTU1LTE2MjA2MDQ1/MjUtMTQzMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ed Hamilton",
+      "title": "Gray Day",
+      "release_title": "Ed Hamilton - Planet Jazz",
+      "year": "1996",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 13013155,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/kAdN5AbGAifQToKQJIiAaXUVszUFyW6_Usm_hgJuLE4/rs:fit/g:sm/q:90/h:600/w:386/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDEz/MTU1LTE1NDg4MTU2/MDItODU3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "LA4",
+      "title": "Squatty Roo",
+      "release_title": "The LA4* - Montage",
+      "year": "1981",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 4123352,
+      "rating_avg": 4.0,
+      "rating_count": 23,
+      "cover_image": "https://i.discogs.com/p8cmDXdAOewJ_UVk-OvziuoxYNXD4qwgUEK297cfRp4/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMjMz/NTItMTM1NjA1MTc2/MC0zOTE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Paulinho Garcia",
+      "title": "Eu Sei Que Vou Te Amar (I Know I'm Going To Love You)",
+      "release_title": "Paulinho Garcia - Beautiful Love",
+      "year": "2014",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 31047457,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/m2OrCNNaflCnNcccgfpziUmrBf98ADjBC_ZcU7pxQNU/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDQ3/NDU3LTE3MTkyNDI5/MDQtNjk1NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sonny & Perley & The John Hilton Trio",
+      "title": "Fascinatin' Rhythm",
+      "release_title": "Sonny & Perley With The John Hilton Trio - East Of The Sun",
+      "year": "1999",
+      "label": "Redentor Records",
+      "country": "US",
+      "discogs_id": 6479551,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/RNLznbbuUmWIL2XtBHWHgiFm8uKQXcvULeYUPR6KyzE/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0Nzk1/NTEtMTQyMDIzNTYy/Ny0zNzIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Peter Blair Combo",
+      "title": "The Waters Of Spring",
+      "release_title": "Peter Blair Combo - Blue Waves White Sand",
+      "year": "2016",
+      "label": "Fervor Records",
+      "country": "US",
+      "discogs_id": 15750053,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/B5cds-R_ZtxJvbNzAxyWNAIa263ybvbQ6a3F6I1uWKI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzUw/MDUzLTE1OTcwOTQw/OTYtNjQ3Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Peter Blair Combo",
+      "title": "Shoreline Cruise",
+      "release_title": "Peter Blair Combo - Blue Waves White Sand",
+      "year": "2016",
+      "label": "Fervor Records",
+      "country": "US",
+      "discogs_id": 15750053,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/B5cds-R_ZtxJvbNzAxyWNAIa263ybvbQ6a3F6I1uWKI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzUw/MDUzLTE1OTcwOTQw/OTYtNjQ3Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ed Hamilton",
+      "title": "Better Days Ahead",
+      "release_title": "Ed Hamilton - Planet Jazz",
+      "year": "1996",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 13013155,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/kAdN5AbGAifQToKQJIiAaXUVszUFyW6_Usm_hgJuLE4/rs:fit/g:sm/q:90/h:600/w:386/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDEz/MTU1LTE1NDg4MTU2/MDItODU3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pat Metheny Group",
+      "title": "Half Life Of Absolution",
+      "release_title": "Pat Metheny Group - The Road To You (Recorded Live In Europe)",
+      "year": "1993",
+      "label": "Geffen Records",
+      "country": "US",
+      "discogs_id": 9481102,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/70Ere3jMPsHQ3qESN-LZeGPvJzYc6F9quFVQVXXpAg8/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0ODEx/MDItMTc2MjU2NTIy/Ni01MzU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Roger Troutman",
+      "title": "Papa's Got A Brand New Bag (Remix)",
+      "release_title": "Roger* - Papa's Got A Brand New Bag",
+      "year": "1988",
+      "label": "Reprise Records",
+      "country": "US",
+      "discogs_id": 212075,
+      "rating_avg": 4.52,
+      "rating_count": 21,
+      "cover_image": "https://i.discogs.com/s5wnlarw_QdTrIGqv_HRSUH6rJJA4r32D9SI10csw0I/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjA3/NS0xMTMxNjk3MzU5/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "True Design",
+      "title": "Party (Vocal)",
+      "release_title": "True Design - Party",
+      "year": "1987",
+      "label": "Modeo XX",
+      "country": "US",
+      "discogs_id": 2771418,
+      "rating_avg": 4.77,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/KJoV71sjPOxyw1zjoAG7C8EzXiw-ZUxs-HcmRzR3MxA/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NzE0/MTgtMTMxNjYwMzIx/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Joe Lovano",
+      "title": "Six And Four",
+      "release_title": "Various - Jazziz On Disc - April 2005 - Traditions In Transition 3",
+      "year": "2005",
+      "label": "Jazziz",
+      "country": "US",
+      "discogs_id": 9977363,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/C_pfPWpBtrlQYAOG9JLE-FpEcVErIYCP_3wDRz6k4ic/rs:fit/g:sm/q:90/h:600/w:581/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5Nzcz/NjMtMTQ4OTU1MTU0/OS02ODU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ed Hamilton",
+      "title": "Curtis Blues",
+      "release_title": "Ed Hamilton - Planet Jazz",
+      "year": "1996",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 13013155,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/kAdN5AbGAifQToKQJIiAaXUVszUFyW6_Usm_hgJuLE4/rs:fit/g:sm/q:90/h:600/w:386/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDEz/MTU1LTE1NDg4MTU2/MDItODU3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Herb Alpert & The Tijuana Brass",
+      "title": "Up Cherry Street",
+      "release_title": "Various - Jazziz On Disc - April 2005 - Traditions In Transition 3",
+      "year": "2005",
+      "label": "Jazziz",
+      "country": "US",
+      "discogs_id": 9977363,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/C_pfPWpBtrlQYAOG9JLE-FpEcVErIYCP_3wDRz6k4ic/rs:fit/g:sm/q:90/h:600/w:581/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5Nzcz/NjMtMTQ4OTU1MTU0/OS02ODU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ed Hamilton",
+      "title": "Life Dreams",
+      "release_title": "Ed Hamilton - Planet Jazz",
+      "year": "1996",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 13013155,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/kAdN5AbGAifQToKQJIiAaXUVszUFyW6_Usm_hgJuLE4/rs:fit/g:sm/q:90/h:600/w:386/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDEz/MTU1LTE1NDg4MTU2/MDItODU3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Paulinho Garcia",
+      "title": "Historia De Un Amor (History Of A Love)",
+      "release_title": "Paulinho Garcia - Beautiful Love",
+      "year": "2014",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 31047457,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/m2OrCNNaflCnNcccgfpziUmrBf98ADjBC_ZcU7pxQNU/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDQ3/NDU3LTE3MTkyNDI5/MDQtNjk1NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pat Metheny Group",
+      "title": "Solo From 'More Travels'",
+      "release_title": "Pat Metheny Group - The Road To You (Recorded Live In Europe)",
+      "year": "1993",
+      "label": "Geffen Records",
+      "country": "US",
+      "discogs_id": 9481102,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/70Ere3jMPsHQ3qESN-LZeGPvJzYc6F9quFVQVXXpAg8/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0ODEx/MDItMTc2MjU2NTIy/Ni01MzU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Miguel Zenon",
+      "title": "Jibaro",
+      "release_title": "Various - Jazziz On Disc - April 2005 - Traditions In Transition 3",
+      "year": "2005",
+      "label": "Jazziz",
+      "country": "US",
+      "discogs_id": 9977363,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/C_pfPWpBtrlQYAOG9JLE-FpEcVErIYCP_3wDRz6k4ic/rs:fit/g:sm/q:90/h:600/w:581/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5Nzcz/NjMtMTQ4OTU1MTU0/OS02ODU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Roger Troutman",
+      "title": "Papa's Got A Brand New Bag (Remix/Edit)",
+      "release_title": "Roger* - Papa's Got A Brand New Bag",
+      "year": "1988",
+      "label": "Reprise Records",
+      "country": "US",
+      "discogs_id": 212075,
+      "rating_avg": 4.52,
+      "rating_count": 21,
+      "cover_image": "https://i.discogs.com/s5wnlarw_QdTrIGqv_HRSUH6rJJA4r32D9SI10csw0I/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjA3/NS0xMTMxNjk3MzU5/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stan Getz",
+      "title": "The Girl From Ipanema",
+      "release_title": "Stan Getz - Stan Getz",
+      "year": "1987",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 18662155,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/fSz_ZyL9XrDdPHl3WANI8WUKRZ3b7WmZBAPZEIAjLDg/rs:fit/g:sm/q:90/h:600/w:372/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjYy/MTU1LTE2MjA2MDQ1/MjUtMTQzMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pat Metheny Group",
+      "title": "Have You Heard",
+      "release_title": "Pat Metheny Group - The Road To You (Recorded Live In Europe)",
+      "year": "1993",
+      "label": "Geffen Records",
+      "country": "US",
+      "discogs_id": 9481102,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/70Ere3jMPsHQ3qESN-LZeGPvJzYc6F9quFVQVXXpAg8/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0ODEx/MDItMTc2MjU2NTIy/Ni01MzU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Peter Blair Combo",
+      "title": "Blue Waves White Sand",
+      "release_title": "Peter Blair Combo - Blue Waves White Sand",
+      "year": "2016",
+      "label": "Fervor Records",
+      "country": "US",
+      "discogs_id": 15750053,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/B5cds-R_ZtxJvbNzAxyWNAIa263ybvbQ6a3F6I1uWKI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NzUw/MDUzLTE1OTcwOTQw/OTYtNjQ3Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Camila Benson",
+      "title": "No More Blues",
+      "release_title": "Camila Benson - Wave: Songs From Antonio Carlos Jobim",
+      "year": "1995",
+      "label": "One Voice",
+      "country": "US",
+      "discogs_id": 5989618,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/0uDnQ7kqfJV-GRw4PkrAAhZJYSxwJgefqvIRibr7DjY/rs:fit/g:sm/q:90/h:300/w:309/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5ODk2/MTgtMTQwODIxMjgx/OC00NzkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Paulinho Garcia",
+      "title": "But Beautiful",
+      "release_title": "Paulinho Garcia - Beautiful Love",
+      "year": "2014",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 31047457,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/m2OrCNNaflCnNcccgfpziUmrBf98ADjBC_ZcU7pxQNU/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxMDQ3/NDU3LTE3MTkyNDI5/MDQtNjk1NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "James Jr.",
+      "title": "When We First Meet",
+      "release_title": "James Jr. (2) - Making It To The Top (The Remix)",
+      "year": "2008",
+      "label": "Rough Edge New Experience Records",
+      "country": "US",
+      "discogs_id": 15807002,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/2z8KuYSItn6wW8KX-xs0LkPiL-VktqmO_dDz9j4IuaE/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODA3/MDAyLTE1OTgxNTY2/ODMtMTM3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "David Sanborn",
+      "title": "Monica Jane",
+      "release_title": "David Sanborn - Another Hand",
+      "year": "1991",
+      "label": "Elektra Musician",
+      "country": "US",
+      "discogs_id": 33230289,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/44e957da2e6087262ef8bf6b33e42b1e089bd8e2/images/spacer.gif"
+    },
+    {
+      "artist": "Ravi Coltrane",
+      "title": "Dear Alice",
+      "release_title": "Various - Jazziz On Disc - April 2005 - Traditions In Transition 3",
+      "year": "2005",
+      "label": "Jazziz",
+      "country": "US",
+      "discogs_id": 9977363,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/C_pfPWpBtrlQYAOG9JLE-FpEcVErIYCP_3wDRz6k4ic/rs:fit/g:sm/q:90/h:600/w:581/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5Nzcz/NjMtMTQ4OTU1MTU0/OS02ODU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "LA4",
+      "title": "Samba For Ray",
+      "release_title": "The LA4* - Montage",
+      "year": "1981",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 4123352,
+      "rating_avg": 4.0,
+      "rating_count": 23,
+      "cover_image": "https://i.discogs.com/p8cmDXdAOewJ_UVk-OvziuoxYNXD4qwgUEK297cfRp4/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxMjMz/NTItMTM1NjA1MTc2/MC0zOTE1LmpwZWc.jpeg"
+    }
+  ]
+}
