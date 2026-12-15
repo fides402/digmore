@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Kurt Rosenwinkel",
+      "title": "Kama",
+      "release_title": "Kurt Rosenwinkel - Caipi",
+      "year": "2017",
+      "label": "Sunnyside",
+      "country": "US",
+      "discogs_id": 10673211,
+      "rating_avg": 4.09,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/Oz4EdbuC0MsMh9k6AsO3SnfDalXAhsUV4Bd34bMN2VE/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjcz/MjExLTE1MDIxMzY3/MDctMjUzMS5wbmc.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "O Morro",
+      "release_title": "Antonio Carlos Jobim - The Composer Plays",
+      "year": "1984",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 8732082,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/jm3vAnBLtqWv-2gqnGT0i_nkyHqMYkY1ihtM7SxDwqU/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MzIw/ODItMTQ2NzU2NjQz/My00ODU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Trilok Gurtu",
+      "title": "Baba",
+      "release_title": "Trilok Gurtu - The Trilok Gurtu Collection",
+      "year": "1997",
+      "label": "Silva Screen",
+      "country": "US",
+      "discogs_id": 2282656,
+      "rating_avg": 4.5,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/Bk2ODO1b0iYpCwcUfHjJN679DiwPzilx0Yiy3RXMubk/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODI2/NTYtMTI3NDI4NDU2/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Dreamer",
+      "release_title": "Antonio Carlos Jobim - The Composer Plays",
+      "year": "1984",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 8732082,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/jm3vAnBLtqWv-2gqnGT0i_nkyHqMYkY1ihtM7SxDwqU/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MzIw/ODItMTQ2NzU2NjQz/My00ODU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Wayne Shorter Quartet & Danilo Perez & John Patitucci & Brian Blade",
+      "title": "Flying Down To Rio",
+      "release_title": "The Wayne Shorter Quartet* Featuring Danilo Perez, John Patitucci And Brian Blade - Without A Net",
+      "year": "2013",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 13322375,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/PMwvAzwVshlEtia9TLkvwssm9O08MJzMFwtyPSQiVDI/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzIy/Mzc1LTE1NTIxMjU4/MTEtNDAzNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dave Koz",
+      "title": "Endless Summer Nights",
+      "release_title": "Dave Koz - Dave Koz",
+      "year": "1990",
+      "label": "Capitol Records",
+      "country": "US",
+      "discogs_id": 12595213,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Yqb5BIgqCdpn6YunsTAi4kcPIg0qGhnHdJw8w4yk5TQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTk1/MjEzLTE1MzgyNjUx/NjYtNTg4My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Andrew D'Angelo Trio",
+      "title": "Lame",
+      "release_title": "Andrew D'Angelo Trio - Skadra Degis",
+      "year": "2008",
+      "label": "Skirl Records",
+      "country": "US",
+      "discogs_id": 1798623,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/eWLozztaIWsAHn7KhizGOwWUZfacc6qlM2ZLi5ETa8w/rs:fit/g:sm/q:90/h:600/w:445/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTg2/MjMtMTI0NDA1MDA5/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Trilok Gurtu",
+      "title": "Om",
+      "release_title": "Trilok Gurtu - The Trilok Gurtu Collection",
+      "year": "1997",
+      "label": "Silva Screen",
+      "country": "US",
+      "discogs_id": 2282656,
+      "rating_avg": 4.5,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/Bk2ODO1b0iYpCwcUfHjJN679DiwPzilx0Yiy3RXMubk/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODI2/NTYtMTI3NDI4NDU2/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kurt Rosenwinkel",
+      "title": "Little B",
+      "release_title": "Kurt Rosenwinkel - Caipi",
+      "year": "2017",
+      "label": "Sunnyside",
+      "country": "US",
+      "discogs_id": 10673211,
+      "rating_avg": 4.09,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/Oz4EdbuC0MsMh9k6AsO3SnfDalXAhsUV4Bd34bMN2VE/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjcz/MjExLTE1MDIxMzY3/MDctMjUzMS5wbmc.jpeg"
+    },
+    {
+      "artist": "Mark Sherman",
+      "title": "Faith",
+      "release_title": "Mark Sherman - A New Balance",
+      "year": "1986",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 5125534,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/cL7sZ_tAkNg5v8GOwhkiXwnY-mg3ECwwLuAwrRLlKkA/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMjU1/MzQtMTU4NDM3MDMw/My0xMDY2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "George Johnson",
+      "title": "Back Against The Wall (Instrumental)",
+      "release_title": "Brother Johnson (George Johnson)* - Back Against The Wall",
+      "year": "1985",
+      "label": "Qwest Records",
+      "country": "US",
+      "discogs_id": 1063825,
+      "rating_avg": 4.31,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/qqvqsxIXYumY6pOAGxxDUiDcjm1I9wuVsZpnBe55DxY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjM4/MjUtMTQ3NTI5NzQ3/Mi04ODY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Wayne Shorter Quartet & Danilo Perez & John Patitucci & Brian Blade",
+      "title": "(The Notes) Unidentified Flying Objects",
+      "release_title": "The Wayne Shorter Quartet* Featuring Danilo Perez, John Patitucci And Brian Blade - Without A Net",
+      "year": "2013",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 13322375,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/PMwvAzwVshlEtia9TLkvwssm9O08MJzMFwtyPSQiVDI/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzIy/Mzc1LTE1NTIxMjU4/MTEtNDAzNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Jazz Samba (So Danco Samba)",
+      "release_title": "Antonio Carlos Jobim - The Composer Plays",
+      "year": "1984",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 8732082,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/jm3vAnBLtqWv-2gqnGT0i_nkyHqMYkY1ihtM7SxDwqU/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MzIw/ODItMTQ2NzU2NjQz/My00ODU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dave Koz",
+      "title": "Perfect Stranger",
+      "release_title": "Dave Koz - Dave Koz",
+      "year": "1990",
+      "label": "Capitol Records",
+      "country": "US",
+      "discogs_id": 12595213,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Yqb5BIgqCdpn6YunsTAi4kcPIg0qGhnHdJw8w4yk5TQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTk1/MjEzLTE1MzgyNjUx/NjYtNTg4My5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Isley Brothers",
+      "title": "Fight The Power Part 1",
+      "release_title": "The Isley Brothers - Fight The Power Part 1",
+      "year": "1975",
+      "label": "T-Neck",
+      "country": "US",
+      "discogs_id": 12389541,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/C0_eTQTVp8REF6zPSa3O6eLzAo7cYdoyalP0ukojokc/rs:fit/g:sm/q:90/h:572/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzg5/NTQxLTE1MzQyNzQ3/OTItMTI5MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dave Koz",
+      "title": "Nothing But The Radio On",
+      "release_title": "Dave Koz - Dave Koz",
+      "year": "1990",
+      "label": "Capitol Records",
+      "country": "US",
+      "discogs_id": 12595213,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Yqb5BIgqCdpn6YunsTAi4kcPIg0qGhnHdJw8w4yk5TQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTk1/MjEzLTE1MzgyNjUx/NjYtNTg4My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hendrik Meurkens & Gabriel Espinosa & Anat Cohen & Antonio Sanchez",
+      "title": "La Esperanza",
+      "release_title": "Hendrik Meurkens, Gabriel Espinosa With Anat Cohen & Antonio Sanchez (2) - Celebrando",
+      "year": "2012",
+      "label": "ZOHO",
+      "country": "US",
+      "discogs_id": 11164608,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/Dc5muMDNmoiXuj_VReNqPQNEdRRHM64F7_MLIr98m78/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTY0/NjA4LTE1MjA1NDQ0/MjgtMjgyNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mark Sherman",
+      "title": "Our Love",
+      "release_title": "Mark Sherman - A New Balance",
+      "year": "1986",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 5125534,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/cL7sZ_tAkNg5v8GOwhkiXwnY-mg3ECwwLuAwrRLlKkA/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMjU1/MzQtMTU4NDM3MDMw/My0xMDY2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stan Getz & João Gilberto",
+      "title": "Samba Da Minha Terra",
+      "release_title": "Stan Getz, João Gilberto - Getz/Gilberto '76",
+      "year": "2016",
+      "label": "2xHD",
+      "country": "US",
+      "discogs_id": 12438859,
+      "rating_avg": 4.75,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/pGg4P-46VHqZu-GbDurn07LqHToY3bta3VYpZyMA3Xk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDM4/ODU5LTE1MzUzMDI3/NDUtNDk5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Four Freshmen",
+      "title": "Avalon",
+      "release_title": "The Four Freshmen - Four Freshmen And Friends",
+      "year": "2015",
+      "label": "Four Freshmen Society",
+      "country": "US",
+      "discogs_id": 15392743,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/032pKIJ2BTGSME5u7TNQg1gf85E7Nh7YcFM_jswZoqc/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mzky/NzQzLTE1OTA3ODg5/ODEtNTAwMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Three Degrees",
+      "title": "My Simple Heart",
+      "release_title": "The Three Degrees - Hot Summer Night / My Simple Heart",
+      "year": "1979",
+      "label": "Ariola",
+      "country": "US",
+      "discogs_id": 5199630,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/CEYGq3u-2fSp7p6-l1wX8lGZmeMAjMx_74bZm9-RXHY/rs:fit/g:sm/q:90/h:600/w:572/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxOTk2/MzAtMTYxMDE4NTcx/Mi01NzU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eliane Elias",
+      "title": "Kissed By Nature (Album Version)",
+      "release_title": "Eliane Elias - Kissed By Nature",
+      "year": "2002",
+      "label": "Bluebird",
+      "country": "US",
+      "discogs_id": 28479544,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/n_4SwI9KjE7ZiVbSBBuINDkQoD2qKhSHpC6My8KSxbA/rs:fit/g:sm/q:90/h:521/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDc5/NTQ0LTE2OTYyODgx/NzctNjUwNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "George Johnson",
+      "title": "Back Against The Wall (Extended Mix)",
+      "release_title": "Brother Johnson (George Johnson)* - Back Against The Wall",
+      "year": "1985",
+      "label": "Qwest Records",
+      "country": "US",
+      "discogs_id": 1063825,
+      "rating_avg": 4.31,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/qqvqsxIXYumY6pOAGxxDUiDcjm1I9wuVsZpnBe55DxY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjM4/MjUtMTQ3NTI5NzQ3/Mi04ODY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Favela",
+      "release_title": "Antonio Carlos Jobim - The Composer Plays",
+      "year": "1984",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 8732082,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/jm3vAnBLtqWv-2gqnGT0i_nkyHqMYkY1ihtM7SxDwqU/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3MzIw/ODItMTQ2NzU2NjQz/My00ODU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dave Koz",
+      "title": "So Far From Home",
+      "release_title": "Dave Koz - Dave Koz",
+      "year": "1990",
+      "label": "Capitol Records",
+      "country": "US",
+      "discogs_id": 12595213,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Yqb5BIgqCdpn6YunsTAi4kcPIg0qGhnHdJw8w4yk5TQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTk1/MjEzLTE1MzgyNjUx/NjYtNTg4My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hendrik Meurkens & Gabriel Espinosa & Anat Cohen & Antonio Sanchez",
+      "title": "She LIves In Braqzil",
+      "release_title": "Hendrik Meurkens, Gabriel Espinosa With Anat Cohen & Antonio Sanchez (2) - Celebrando",
+      "year": "2012",
+      "label": "ZOHO",
+      "country": "US",
+      "discogs_id": 11164608,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/Dc5muMDNmoiXuj_VReNqPQNEdRRHM64F7_MLIr98m78/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTY0/NjA4LTE1MjA1NDQ0/MjgtMjgyNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Andrew D'Angelo Trio",
+      "title": "Gay Disco",
+      "release_title": "Andrew D'Angelo Trio - Skadra Degis",
+      "year": "2008",
+      "label": "Skirl Records",
+      "country": "US",
+      "discogs_id": 1798623,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/eWLozztaIWsAHn7KhizGOwWUZfacc6qlM2ZLi5ETa8w/rs:fit/g:sm/q:90/h:600/w:445/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTg2/MjMtMTI0NDA1MDA5/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Andrew D'Angelo Trio",
+      "title": "Fam Hana",
+      "release_title": "Andrew D'Angelo Trio - Skadra Degis",
+      "year": "2008",
+      "label": "Skirl Records",
+      "country": "US",
+      "discogs_id": 1798623,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/eWLozztaIWsAHn7KhizGOwWUZfacc6qlM2ZLi5ETa8w/rs:fit/g:sm/q:90/h:600/w:445/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTg2/MjMtMTI0NDA1MDA5/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Four Freshmen",
+      "title": "Here's That Rainy Day",
+      "release_title": "The Four Freshmen - Four Freshmen And Friends",
+      "year": "2015",
+      "label": "Four Freshmen Society",
+      "country": "US",
+      "discogs_id": 15392743,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/032pKIJ2BTGSME5u7TNQg1gf85E7Nh7YcFM_jswZoqc/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mzky/NzQzLTE1OTA3ODg5/ODEtNTAwMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Wayne Shorter Quartet & Danilo Perez & John Patitucci & Brian Blade",
+      "title": "Zero Gravity To The 10th Power",
+      "release_title": "The Wayne Shorter Quartet* Featuring Danilo Perez, John Patitucci And Brian Blade - Without A Net",
+      "year": "2013",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 13322375,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/PMwvAzwVshlEtia9TLkvwssm9O08MJzMFwtyPSQiVDI/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzIy/Mzc1LTE1NTIxMjU4/MTEtNDAzNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Four Freshmen",
+      "title": "So Danco Samba",
+      "release_title": "The Four Freshmen - Four Freshmen And Friends",
+      "year": "2015",
+      "label": "Four Freshmen Society",
+      "country": "US",
+      "discogs_id": 15392743,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/032pKIJ2BTGSME5u7TNQg1gf85E7Nh7YcFM_jswZoqc/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mzky/NzQzLTE1OTA3ODg5/ODEtNTAwMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Trilok Gurtu",
+      "title": "Shobharock",
+      "release_title": "Trilok Gurtu - The Trilok Gurtu Collection",
+      "year": "1997",
+      "label": "Silva Screen",
+      "country": "US",
+      "discogs_id": 2282656,
+      "rating_avg": 4.5,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/Bk2ODO1b0iYpCwcUfHjJN679DiwPzilx0Yiy3RXMubk/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODI2/NTYtMTI3NDI4NDU2/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hendrik Meurkens & Gabriel Espinosa & Anat Cohen & Antonio Sanchez",
+      "title": "Slow Breeze",
+      "release_title": "Hendrik Meurkens, Gabriel Espinosa With Anat Cohen & Antonio Sanchez (2) - Celebrando",
+      "year": "2012",
+      "label": "ZOHO",
+      "country": "US",
+      "discogs_id": 11164608,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/Dc5muMDNmoiXuj_VReNqPQNEdRRHM64F7_MLIr98m78/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTY0/NjA4LTE1MjA1NDQ0/MjgtMjgyNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Four Freshmen",
+      "title": "Central Park West",
+      "release_title": "The Four Freshmen - Four Freshmen And Friends",
+      "year": "2015",
+      "label": "Four Freshmen Society",
+      "country": "US",
+      "discogs_id": 15392743,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/032pKIJ2BTGSME5u7TNQg1gf85E7Nh7YcFM_jswZoqc/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Mzky/NzQzLTE1OTA3ODg5/ODEtNTAwMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eliane Elias",
+      "title": "Kissed By Nature (Bossacucanova Remix)",
+      "release_title": "Eliane Elias - Kissed By Nature",
+      "year": "2002",
+      "label": "Bluebird",
+      "country": "US",
+      "discogs_id": 28479544,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/n_4SwI9KjE7ZiVbSBBuINDkQoD2qKhSHpC6My8KSxbA/rs:fit/g:sm/q:90/h:521/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDc5/NTQ0LTE2OTYyODgx/NzctNjUwNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mark Sherman",
+      "title": "Kanda",
+      "release_title": "Mark Sherman - A New Balance",
+      "year": "1986",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 5125534,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/cL7sZ_tAkNg5v8GOwhkiXwnY-mg3ECwwLuAwrRLlKkA/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMjU1/MzQtMTU4NDM3MDMw/My0xMDY2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "The Girl From Ipanema",
+      "release_title": "Antonio Carlos Jobim - The Composer Plays",
+      "year": "1994",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 34443733,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/bUjz79ut8Pp1Xjstgk8o8ZDxpZ5Y2HlVn1nQ3B1Yps4/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NDQz/NzMzLTE3NTIwMTc1/MzktNTQzMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stan Getz & João Gilberto",
+      "title": "Chega De Saudade",
+      "release_title": "Stan Getz, João Gilberto - Getz/Gilberto '76",
+      "year": "2016",
+      "label": "2xHD",
+      "country": "US",
+      "discogs_id": 12438859,
+      "rating_avg": 4.75,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/pGg4P-46VHqZu-GbDurn07LqHToY3bta3VYpZyMA3Xk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDM4/ODU5LTE1MzUzMDI3/NDUtNDk5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stan Getz & João Gilberto",
+      "title": "Retrato Em Branco E Preto",
+      "release_title": "Stan Getz, João Gilberto - Getz/Gilberto '76",
+      "year": "2016",
+      "label": "2xHD",
+      "country": "US",
+      "discogs_id": 12438859,
+      "rating_avg": 4.75,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/pGg4P-46VHqZu-GbDurn07LqHToY3bta3VYpZyMA3Xk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDM4/ODU5LTE1MzUzMDI3/NDUtNDk5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Meditation",
+      "release_title": "Antonio Carlos Jobim - The Composer Plays",
+      "year": "1994",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 34443733,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/bUjz79ut8Pp1Xjstgk8o8ZDxpZ5Y2HlVn1nQ3B1Yps4/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NDQz/NzMzLTE3NTIwMTc1/MzktNTQzMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mark Sherman",
+      "title": "A New Balance",
+      "release_title": "Mark Sherman - A New Balance",
+      "year": "1986",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 5125534,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/cL7sZ_tAkNg5v8GOwhkiXwnY-mg3ECwwLuAwrRLlKkA/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMjU1/MzQtMTU4NDM3MDMw/My0xMDY2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kurt Rosenwinkel",
+      "title": "Hold On",
+      "release_title": "Kurt Rosenwinkel - Caipi",
+      "year": "2017",
+      "label": "Sunnyside",
+      "country": "US",
+      "discogs_id": 10673211,
+      "rating_avg": 4.09,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/Oz4EdbuC0MsMh9k6AsO3SnfDalXAhsUV4Bd34bMN2VE/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjcz/MjExLTE1MDIxMzY3/MDctMjUzMS5wbmc.jpeg"
+    },
+    {
+      "artist": "Hendrik Meurkens & Gabriel Espinosa & Anat Cohen & Antonio Sanchez",
+      "title": "Odessa In April",
+      "release_title": "Hendrik Meurkens, Gabriel Espinosa With Anat Cohen & Antonio Sanchez (2) - Celebrando",
+      "year": "2012",
+      "label": "ZOHO",
+      "country": "US",
+      "discogs_id": 11164608,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/Dc5muMDNmoiXuj_VReNqPQNEdRRHM64F7_MLIr98m78/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTY0/NjA4LTE1MjA1NDQ0/MjgtMjgyNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Wayne Shorter Quartet & Danilo Perez & John Patitucci & Brian Blade",
+      "title": "S.S. Golden Mean",
+      "release_title": "The Wayne Shorter Quartet* Featuring Danilo Perez, John Patitucci And Brian Blade - Without A Net",
+      "year": "2013",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 13322375,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/PMwvAzwVshlEtia9TLkvwssm9O08MJzMFwtyPSQiVDI/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzIy/Mzc1LTE1NTIxMjU4/MTEtNDAzNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kurt Rosenwinkel",
+      "title": "Casio Vanguard",
+      "release_title": "Kurt Rosenwinkel - Caipi",
+      "year": "2017",
+      "label": "Sunnyside",
+      "country": "US",
+      "discogs_id": 10673211,
+      "rating_avg": 4.09,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/Oz4EdbuC0MsMh9k6AsO3SnfDalXAhsUV4Bd34bMN2VE/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjcz/MjExLTE1MDIxMzY3/MDctMjUzMS5wbmc.jpeg"
+    }
+  ]
+}
