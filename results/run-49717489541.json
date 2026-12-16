@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Brand X",
+      "title": "Nuclear Burn",
+      "release_title": "Brand X (3) - Brand X Squared",
+      "year": "1982",
+      "label": "Mirror Image Pressings",
+      "country": "US",
+      "discogs_id": 13389335,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/yNNRpX-JoWMMtGK-jRx-_ZLs-fIX_TfdnNYbFOqIY8Y/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzg5/MzM1LTE1NTMyODM0/MjMtNTc1NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Coffee",
+      "title": "Say It, It's Good To You",
+      "release_title": "Coffee - I Wanna Be With You / Say It, It's Good To You",
+      "year": "1980",
+      "label": "Midwest International Records",
+      "country": "US",
+      "discogs_id": 1824288,
+      "rating_avg": 4.5,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/MIT-WViQfvkr7Qh31G-ztuGIeFL6DQVDlbvJZdiQKEg/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MjQy/ODgtMTI0NTgxNDM2/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gross Negligence",
+      "title": "Love Games",
+      "release_title": "Gross Negligence (2) - Somewhere / Love Games",
+      "year": "1982",
+      "label": "Daxwood Recording Studio",
+      "country": "US",
+      "discogs_id": 29290291,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/b3X7nmoliiGmlQ3WH5-VDQfnTKuqfzmv2xvvdcOSNlY/rs:fit/g:sm/q:90/h:441/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mjkw/MjkxLTE3Nzg3ODIz/MzYtOTExOC5wbmc.jpeg"
+    },
+    {
+      "artist": "Steely Dan",
+      "title": "Everything Must Go",
+      "release_title": "Steely Dan - Everything Must Go",
+      "year": "2003",
+      "label": "Reprise Records",
+      "country": "US",
+      "discogs_id": 1879082,
+      "rating_avg": 4.0,
+      "rating_count": 45,
+      "cover_image": "https://i.discogs.com/b_TlMTIZ5DGIS_rbe2oNfKduyfTet57QGziMl6JTdAo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzkw/ODItMTU5MTMwMzc5/MC02MzQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Steely Dan",
+      "title": "The Last Mall",
+      "release_title": "Steely Dan - Everything Must Go",
+      "year": "2003",
+      "label": "Reprise Records",
+      "country": "US",
+      "discogs_id": 1879082,
+      "rating_avg": 4.0,
+      "rating_count": 45,
+      "cover_image": "https://i.discogs.com/b_TlMTIZ5DGIS_rbe2oNfKduyfTet57QGziMl6JTdAo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzkw/ODItMTU5MTMwMzc5/MC02MzQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gross Negligence",
+      "title": "Somewhere",
+      "release_title": "Gross Negligence (2) - Somewhere / Love Games",
+      "year": "1982",
+      "label": "Daxwood Recording Studio",
+      "country": "US",
+      "discogs_id": 29290291,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/b3X7nmoliiGmlQ3WH5-VDQfnTKuqfzmv2xvvdcOSNlY/rs:fit/g:sm/q:90/h:441/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5Mjkw/MjkxLTE3Nzg3ODIz/MzYtOTExOC5wbmc.jpeg"
+    },
+    {
+      "artist": "Brand X",
+      "title": "Disco Suicide",
+      "release_title": "Brand X (3) - Brand X Squared",
+      "year": "1982",
+      "label": "Mirror Image Pressings",
+      "country": "US",
+      "discogs_id": 13389335,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/yNNRpX-JoWMMtGK-jRx-_ZLs-fIX_TfdnNYbFOqIY8Y/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzg5/MzM1LTE1NTMyODM0/MjMtNTc1NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Cristo Redentor",
+      "release_title": "Donald Byrd - A New Perspective",
+      "year": "1984",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 2779377,
+      "rating_avg": 4.66,
+      "rating_count": 41,
+      "cover_image": "https://i.discogs.com/8raUCiQ4mmhLdX_ZyIQNpK7T4WDgGzrllz4nBNnr9Ic/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Nzkz/NzctMTUzMjIyMzU4/My04MTMxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Casey Kelly",
+      "title": "Where You Been (Stereo)",
+      "release_title": "Casey Kelly - Where You Been",
+      "year": "1977",
+      "label": "Private Stock",
+      "country": "US",
+      "discogs_id": 3299290,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/vQPTsKsKQ8oe5vU9u7o0hh8DCz3lzDbB5hjf1P2HtmA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTky/OTAtMTM2OTE5MDcw/OS02NTc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Young Holt Trio",
+      "title": "Wack Wack",
+      "release_title": "Young Holt Trio - Wack Wack",
+      "year": "2004",
+      "label": "Brunswick",
+      "country": "US",
+      "discogs_id": 1459386,
+      "rating_avg": 4.06,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/tswAbMGrZAJnyhMwdQmNUMouAYuL1t6OFf094hE-qP4/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTkz/ODYtMTU3ODUwODgw/OC0xOTY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bitches Brew",
+      "title": "Rated X",
+      "release_title": "Bitches Brew (2) - Gooey Dewey",
+      "year": "2001",
+      "label": "Flatbed Lamborgini Records",
+      "country": "US",
+      "discogs_id": 17192920,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/7D0sOK3gLSWm-j6XH2zDRX8RFSHHInlMs65_jKzBcwI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTky/OTIwLTE2MTIxMDAy/NzYtODg2Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ethel Merman",
+      "title": "Something For The Boys",
+      "release_title": "Ethel Merman - There's No Business Like Show Business / Something For The Boys",
+      "year": "1979",
+      "label": "A&M Records",
+      "country": "US",
+      "discogs_id": 1220748,
+      "rating_avg": 3.8,
+      "rating_count": 15,
+      "cover_image": "https://i.discogs.com/m8vcGQwCXBA_PxaA-E12D0iatWnlgVEjRWVPf9gMZZ0/rs:fit/g:sm/q:90/h:400/w:399/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjA3/NDgtMTIxMjk5MDUx/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Hit Men",
+      "title": "Football Pete Training Song",
+      "release_title": "Rita Zapel / The Hit Men (9) - Football Pete / Football Pete Training Song",
+      "year": "1982",
+      "label": "The Hit Man Records",
+      "country": "US",
+      "discogs_id": 32449248,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/MEGN7P4g30V8WJOlTd0gf5z18EHLZBmpd2j5W9FeaUM/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDQ5/MjQ4LTE3MzMwNzU0/NDctNzA5Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bitches Brew",
+      "title": "Black Satin",
+      "release_title": "Bitches Brew (2) - Gooey Dewey",
+      "year": "2001",
+      "label": "Flatbed Lamborgini Records",
+      "country": "US",
+      "discogs_id": 17192920,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/7D0sOK3gLSWm-j6XH2zDRX8RFSHHInlMs65_jKzBcwI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTky/OTIwLTE2MTIxMDAy/NzYtODg2Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Boz Scaggs",
+      "title": "But Beautiful",
+      "release_title": "Boz Scaggs - But Beautiful",
+      "year": "2003",
+      "label": "Gray Cat Records",
+      "country": "US",
+      "discogs_id": 8729140,
+      "rating_avg": 4.59,
+      "rating_count": 32,
+      "cover_image": "https://i.discogs.com/tHM30Yj3P_uq1DUDKEB6fHCr5Mm36Pi5oeQnbW8XsjY/rs:fit/g:sm/q:90/h:546/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3Mjkx/NDAtMTQ4OTQzNjQ4/MS0yMzgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Steely Dan",
+      "title": "Steely Dan Confessions",
+      "release_title": "Steely Dan - Everything Must Go",
+      "year": "2003",
+      "label": "Reprise Records",
+      "country": "US",
+      "discogs_id": 1879082,
+      "rating_avg": 4.0,
+      "rating_count": 45,
+      "cover_image": "https://i.discogs.com/b_TlMTIZ5DGIS_rbe2oNfKduyfTet57QGziMl6JTdAo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzkw/ODItMTU5MTMwMzc5/MC02MzQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lou Donaldson",
+      "title": "Goose Grease",
+      "release_title": "Lou Donaldson - Sunny Side Up",
+      "year": "1995",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3097828,
+      "rating_avg": 4.08,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/Q-eQpHPl-kPya6RRt5QOD3qn82Isn5UzDkv5R9cMBpY/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTc4/MjgtMTMxNTc3MjU1/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Boz Scaggs",
+      "title": "Bewitched, Bothered And Bewildered",
+      "release_title": "Boz Scaggs - But Beautiful",
+      "year": "2003",
+      "label": "Gray Cat Records",
+      "country": "US",
+      "discogs_id": 8729140,
+      "rating_avg": 4.59,
+      "rating_count": 32,
+      "cover_image": "https://i.discogs.com/tHM30Yj3P_uq1DUDKEB6fHCr5Mm36Pi5oeQnbW8XsjY/rs:fit/g:sm/q:90/h:546/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3Mjkx/NDAtMTQ4OTQzNjQ4/MS0yMzgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Young Holt Trio",
+      "title": "The Little Light Of Mine",
+      "release_title": "Young Holt Trio - Wack Wack",
+      "year": "2004",
+      "label": "Brunswick",
+      "country": "US",
+      "discogs_id": 1459386,
+      "rating_avg": 4.06,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/tswAbMGrZAJnyhMwdQmNUMouAYuL1t6OFf094hE-qP4/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTkz/ODYtMTU3ODUwODgw/OC0xOTY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Allan Holdsworth",
+      "title": "Good Clean Filth",
+      "release_title": "Allan Holdsworth - Velvet Darkness ",
+      "year": "1976",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 11950236,
+      "rating_avg": 4.33,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/_oCM0FIR5y9GpwdWfA6eECnnF1tjiIj898B_HvjhvI8/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTUw/MjM2LTE1MjUzMTc1/ODktNTAwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "The Black Disciple",
+      "release_title": "Donald Byrd - A New Perspective",
+      "year": "1984",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 2779377,
+      "rating_avg": 4.66,
+      "rating_count": 41,
+      "cover_image": "https://i.discogs.com/8raUCiQ4mmhLdX_ZyIQNpK7T4WDgGzrllz4nBNnr9Ic/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Nzkz/NzctMTUzMjIyMzU4/My04MTMxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bitches Brew",
+      "title": "Interlude",
+      "release_title": "Bitches Brew (2) - Gooey Dewey",
+      "year": "2001",
+      "label": "Flatbed Lamborgini Records",
+      "country": "US",
+      "discogs_id": 17192920,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/7D0sOK3gLSWm-j6XH2zDRX8RFSHHInlMs65_jKzBcwI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTky/OTIwLTE2MTIxMDAy/NzYtODg2Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Boz Scaggs",
+      "title": "Sophisticated Lady",
+      "release_title": "Boz Scaggs - But Beautiful",
+      "year": "2003",
+      "label": "Gray Cat Records",
+      "country": "US",
+      "discogs_id": 8729140,
+      "rating_avg": 4.59,
+      "rating_count": 32,
+      "cover_image": "https://i.discogs.com/tHM30Yj3P_uq1DUDKEB6fHCr5Mm36Pi5oeQnbW8XsjY/rs:fit/g:sm/q:90/h:546/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3Mjkx/NDAtMTQ4OTQzNjQ4/MS0yMzgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ramsey Lewis",
+      "title": "Wade In The Water",
+      "release_title": "Ramsey Lewis - Wade In The Water",
+      "year": "1987",
+      "label": "Garland",
+      "country": "US",
+      "discogs_id": 3372799,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/_X_DuffA44JM9U14OkSIXFjqnrN4rxUdwpyyan-Ic7k/rs:fit/g:sm/q:90/h:554/w:556/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzI3/OTktMTMyNzgyNDU5/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Allan Holdsworth",
+      "title": "Floppy Hat",
+      "release_title": "Allan Holdsworth - Velvet Darkness ",
+      "year": "1976",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 11950236,
+      "rating_avg": 4.33,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/_oCM0FIR5y9GpwdWfA6eECnnF1tjiIj898B_HvjhvI8/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTUw/MjM2LTE1MjUzMTc1/ODktNTAwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Casey Kelly",
+      "title": "Where You Been (Mono)",
+      "release_title": "Casey Kelly - Where You Been",
+      "year": "1977",
+      "label": "Private Stock",
+      "country": "US",
+      "discogs_id": 3299290,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/vQPTsKsKQ8oe5vU9u7o0hh8DCz3lzDbB5hjf1P2HtmA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyOTky/OTAtMTM2OTE5MDcw/OS02NTc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Boz Scaggs",
+      "title": "Easy Living",
+      "release_title": "Boz Scaggs - But Beautiful",
+      "year": "2003",
+      "label": "Gray Cat Records",
+      "country": "US",
+      "discogs_id": 8729140,
+      "rating_avg": 4.59,
+      "rating_count": 32,
+      "cover_image": "https://i.discogs.com/tHM30Yj3P_uq1DUDKEB6fHCr5Mm36Pi5oeQnbW8XsjY/rs:fit/g:sm/q:90/h:546/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3Mjkx/NDAtMTQ4OTQzNjQ4/MS0yMzgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ramsey Lewis",
+      "title": "Uptight",
+      "release_title": "Ramsey Lewis - Wade In The Water",
+      "year": "1987",
+      "label": "Garland",
+      "country": "US",
+      "discogs_id": 3372799,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/_X_DuffA44JM9U14OkSIXFjqnrN4rxUdwpyyan-Ic7k/rs:fit/g:sm/q:90/h:554/w:556/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzI3/OTktMTMyNzgyNDU5/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ramsey Lewis",
+      "title": "Les Fleurs",
+      "release_title": "Ramsey Lewis - Wade In The Water",
+      "year": "1987",
+      "label": "Garland",
+      "country": "US",
+      "discogs_id": 3372799,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/_X_DuffA44JM9U14OkSIXFjqnrN4rxUdwpyyan-Ic7k/rs:fit/g:sm/q:90/h:554/w:556/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzI3/OTktMTMyNzgyNDU5/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Andrea True Connection",
+      "title": "N.Y., You Got Me Dancing",
+      "release_title": "Andrea True Connection - N.Y., You Got Me Dancing",
+      "year": "1977",
+      "label": "Buddah Records",
+      "country": "US",
+      "discogs_id": 29801995,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/9CoctOFt92N38IQ_R0C2K0gygtzGlh0Nm7yrACU8Hvg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5ODAx/OTk1LTE3MTE0NzM2/ODUtMjc0OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Allan Holdsworth",
+      "title": "Wish",
+      "release_title": "Allan Holdsworth - Velvet Darkness ",
+      "year": "1976",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 11950236,
+      "rating_avg": 4.33,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/_oCM0FIR5y9GpwdWfA6eECnnF1tjiIj898B_HvjhvI8/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTUw/MjM2LTE1MjUzMTc1/ODktNTAwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bitches Brew",
+      "title": "Coagulation",
+      "release_title": "Bitches Brew (2) - Gooey Dewey",
+      "year": "2001",
+      "label": "Flatbed Lamborgini Records",
+      "country": "US",
+      "discogs_id": 17192920,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/7D0sOK3gLSWm-j6XH2zDRX8RFSHHInlMs65_jKzBcwI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTky/OTIwLTE2MTIxMDAy/NzYtODg2Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lou Donaldson",
+      "title": "Way Down Upon The Swanee River",
+      "release_title": "Lou Donaldson - Sunny Side Up",
+      "year": "1995",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3097828,
+      "rating_avg": 4.08,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/Q-eQpHPl-kPya6RRt5QOD3qn82Isn5UzDkv5R9cMBpY/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTc4/MjgtMTMxNTc3MjU1/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lou Donaldson",
+      "title": "The Truth",
+      "release_title": "Lou Donaldson - Sunny Side Up",
+      "year": "1995",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3097828,
+      "rating_avg": 4.08,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/Q-eQpHPl-kPya6RRt5QOD3qn82Isn5UzDkv5R9cMBpY/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTc4/MjgtMTMxNTc3MjU1/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jimmy Smith",
+      "title": "Smith Walk",
+      "release_title": "Jimmy Smith - Prayer Meetin'",
+      "year": "1988",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3097497,
+      "rating_avg": 4.64,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/izh4rgiiLXbQdncLQGxvkZTIl3V8P3JI_UF4Y8Aa0RU/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTc0/OTctMTU2MDI5NTEy/Ni04NjA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lou Donaldson",
+      "title": "Politely",
+      "release_title": "Lou Donaldson - Sunny Side Up",
+      "year": "1995",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3097828,
+      "rating_avg": 4.08,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/Q-eQpHPl-kPya6RRt5QOD3qn82Isn5UzDkv5R9cMBpY/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTc4/MjgtMTMxNTc3MjU1/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Brand X",
+      "title": "Nightmare Patrol",
+      "release_title": "Brand X (3) - Brand X Squared",
+      "year": "1982",
+      "label": "Mirror Image Pressings",
+      "country": "US",
+      "discogs_id": 13389335,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/yNNRpX-JoWMMtGK-jRx-_ZLs-fIX_TfdnNYbFOqIY8Y/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzg5/MzM1LTE1NTMyODM0/MjMtNTc1NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jimmy Smith",
+      "title": "Prayer Meetin'",
+      "release_title": "Jimmy Smith - Prayer Meetin'",
+      "year": "1988",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3097497,
+      "rating_avg": 4.64,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/izh4rgiiLXbQdncLQGxvkZTIl3V8P3JI_UF4Y8Aa0RU/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTc0/OTctMTU2MDI5NTEy/Ni04NjA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Steely Dan",
+      "title": "Godwhacker",
+      "release_title": "Steely Dan - Everything Must Go",
+      "year": "2003",
+      "label": "Reprise Records",
+      "country": "US",
+      "discogs_id": 1879082,
+      "rating_avg": 4.0,
+      "rating_count": 45,
+      "cover_image": "https://i.discogs.com/b_TlMTIZ5DGIS_rbe2oNfKduyfTet57QGziMl6JTdAo/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4Nzkw/ODItMTU5MTMwMzc5/MC02MzQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ramsey Lewis",
+      "title": "1 - 2 - 3",
+      "release_title": "Ramsey Lewis - Wade In The Water",
+      "year": "1987",
+      "label": "Garland",
+      "country": "US",
+      "discogs_id": 3372799,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/_X_DuffA44JM9U14OkSIXFjqnrN4rxUdwpyyan-Ic7k/rs:fit/g:sm/q:90/h:554/w:556/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzI3/OTktMTMyNzgyNDU5/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Shigeo Tamaru",
+      "title": "Orange Day",
+      "release_title": "Shigeo Tamaru - Orange Day",
+      "year": "2015",
+      "label": "One Dot Records",
+      "country": "US",
+      "discogs_id": 6959565,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/NAZRpmK6K03pWJgH34TFDPfja7DnWi4c530OsLTcM50/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5NTk1/NjUtMTQzMDQzMTQw/OS00ODUxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jimmy Smith",
+      "title": "I Almost Lost My Mind",
+      "release_title": "Jimmy Smith - Prayer Meetin'",
+      "year": "1988",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 3097497,
+      "rating_avg": 4.64,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/izh4rgiiLXbQdncLQGxvkZTIl3V8P3JI_UF4Y8Aa0RU/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTc0/OTctMTU2MDI5NTEy/Ni04NjA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Young Holt Trio",
+      "title": "You Know That I Love You",
+      "release_title": "Young Holt Trio - Wack Wack",
+      "year": "2004",
+      "label": "Brunswick",
+      "country": "US",
+      "discogs_id": 1459386,
+      "rating_avg": 4.06,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/tswAbMGrZAJnyhMwdQmNUMouAYuL1t6OFf094hE-qP4/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTkz/ODYtMTU3ODUwODgw/OC0xOTY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Young Holt Trio",
+      "title": "Girl Talk",
+      "release_title": "Young Holt Trio - Wack Wack",
+      "year": "2004",
+      "label": "Brunswick",
+      "country": "US",
+      "discogs_id": 1459386,
+      "rating_avg": 4.06,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/tswAbMGrZAJnyhMwdQmNUMouAYuL1t6OFf094hE-qP4/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTkz/ODYtMTU3ODUwODgw/OC0xOTY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Andrea True Connection",
+      "title": "Keep It Up Longer",
+      "release_title": "Andrea True Connection - N.Y., You Got Me Dancing",
+      "year": "1977",
+      "label": "Buddah Records",
+      "country": "US",
+      "discogs_id": 29801995,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/9CoctOFt92N38IQ_R0C2K0gygtzGlh0Nm7yrACU8Hvg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5ODAx/OTk1LTE3MTE0NzM2/ODUtMjc0OS5qcGVn.jpeg"
+    }
+  ]
+}
