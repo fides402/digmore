@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Biréli Lagrène",
+      "title": "Hips",
+      "release_title": "Bireli Lagrene* - Inferno",
+      "year": "1987",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 25933021,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/hu3ImzMxs1rGXsMNODe0WfWC25nye51MeWes0DggsJs/rs:fit/g:sm/q:90/h:361/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTMz/MDIxLTE2NzUwNzAy/NDEtMzMxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Bad Plus",
+      "title": "We Are The Champions (Unreleased Studio Outtake)",
+      "release_title": "The Bad Plus - 3 Pack - 3 Exclusive Unreleased Tracks",
+      "year": "2005",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 3590394,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/0ZDKYmMLy7bYVQXBW0elAUQWTUcX6fcCPjYr0LYSEJk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1OTAz/OTQtMTMzNjQ5MzU1/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "T-Connection",
+      "title": "Party Night",
+      "release_title": "T-Connection - Party Night",
+      "year": "1982",
+      "label": "Capitol Records",
+      "country": "US",
+      "discogs_id": 5402466,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/AOHKiS9aEZGmEuvashRQCXGU7rfvQnODz8w3kw5VQ2E/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MDI0/NjYtMTQ2OTU3MTQ0/My03MDQ3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "General Caine",
+      "title": "True Love",
+      "release_title": "General Caine - Dangerous",
+      "year": "1983",
+      "label": "Tabu Records",
+      "country": "US",
+      "discogs_id": 13067622,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/pvhpWeAkp32XAqjzTJTfAkUTBNkafP5RUitQ7JQ1bOM/rs:fit/g:sm/q:90/h:600/w:376/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDY3/NjIyLTE1NDc0ODU5/MzctNjU4Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cannonball Adderley",
+      "title": "Tensity",
+      "release_title": "David Axelrod - The Edge (David Axelrod At Capitol Records 1966-1970)",
+      "year": "2005",
+      "label": "Capitol Jazz",
+      "country": "US",
+      "discogs_id": 36391606,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/TFYbAkV9VahUBfS-sVkf0LIHYJwHTiM0EUI5b4-mrBs/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Mzkx/NjA2LTE3NzMzNjM1/MjctNDc3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ray Gehring & Commonwealth",
+      "title": "Motion Pictures",
+      "release_title": "Ray Gehring & Commonwealth - Radio Trails",
+      "year": "2008",
+      "label": "Evan Music",
+      "country": "US",
+      "discogs_id": 14287828,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/nMqUfuHJHZjsFVG1CCwqpC812gjJVzA2i0rXb39zV2g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mjg3/ODI4LTE1NzE1MDM5/MDMtNjE1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ray Gehring & Commonwealth",
+      "title": "Amor Brasileiro",
+      "release_title": "Ray Gehring & Commonwealth - Radio Trails",
+      "year": "2008",
+      "label": "Evan Music",
+      "country": "US",
+      "discogs_id": 14287828,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/nMqUfuHJHZjsFVG1CCwqpC812gjJVzA2i0rXb39zV2g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mjg3/ODI4LTE1NzE1MDM5/MDMtNjE1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Free Life",
+      "title": "Dance Fantasy",
+      "release_title": "Free Life - Dance Fantasy",
+      "year": "1979",
+      "label": "Epic",
+      "country": "US",
+      "discogs_id": 2381345,
+      "rating_avg": 4.55,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/vB-87JoQ2aYqJAMHS-fm_EUgF1lxkAypFfNnuFn3l8U/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODEz/NDUtMTQzODIzMDE0/MS01MTg3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Papa Grows Funk",
+      "title": "Stage Banter",
+      "release_title": "Papa Grows Funk - Recorded Live At The 2007 New Orleans Jazz & Heritage Festival",
+      "year": "2007",
+      "label": "JazzFestLive",
+      "country": "US",
+      "discogs_id": 26629100,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/M7BCQuSVKysvvOi9mUytsaNY2IAio_QtLsxunKGfcoI/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NjI5/MTAwLTE3NjYyNzc1/NjMtMzE5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hamilton Bohannon",
+      "title": "East Coast Groove",
+      "release_title": "Hamilton Bohannon - Insides Out",
+      "year": "1975",
+      "label": "Dakar Records",
+      "country": "US",
+      "discogs_id": 10816927,
+      "rating_avg": 3.88,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/hXCTr9uySlvakAj3h7dawkYl0Z_7DqM30-CL0JuXCH4/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODE2/OTI3LTE1MDQ3OTY0/OTQtNjU3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "David Axelrod",
+      "title": "Human Abstract",
+      "release_title": "David Axelrod - The Edge (David Axelrod At Capitol Records 1966-1970)",
+      "year": "2005",
+      "label": "Capitol Jazz",
+      "country": "US",
+      "discogs_id": 36391606,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/TFYbAkV9VahUBfS-sVkf0LIHYJwHTiM0EUI5b4-mrBs/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Mzkx/NjA2LTE3NzMzNjM1/MjctNDc3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Bad Plus",
+      "title": "Human Behavior (Unreleased Studio Outtake)",
+      "release_title": "The Bad Plus - 3 Pack - 3 Exclusive Unreleased Tracks",
+      "year": "2005",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 3590394,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/0ZDKYmMLy7bYVQXBW0elAUQWTUcX6fcCPjYr0LYSEJk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1OTAz/OTQtMTMzNjQ5MzU1/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Bad Plus",
+      "title": "Immigrant Song (Unreleased Studio Outtake)",
+      "release_title": "The Bad Plus - 3 Pack - 3 Exclusive Unreleased Tracks",
+      "year": "2005",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 3590394,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/0ZDKYmMLy7bYVQXBW0elAUQWTUcX6fcCPjYr0LYSEJk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1OTAz/OTQtMTMzNjQ5MzU1/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Biréli Lagrène",
+      "title": "Rock It",
+      "release_title": "Bireli Lagrene* - Inferno",
+      "year": "1987",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 25933021,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/hu3ImzMxs1rGXsMNODe0WfWC25nye51MeWes0DggsJs/rs:fit/g:sm/q:90/h:361/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTMz/MDIxLTE2NzUwNzAy/NDEtMzMxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Richard McDowell & Chessmen Brothers",
+      "title": "A Change Is Coming On",
+      "release_title": "Richard McDowell (3), Chessmen Brothers - Through",
+      "year": "1977",
+      "label": "Pann Records",
+      "country": "US",
+      "discogs_id": 9768719,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/uAMNknF4-gKdQCxJbFvSo8UqSDofk4WMpGuj-y7Z28A/rs:fit/g:sm/q:90/h:399/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3Njg3/MTktMTQ4NjA1NDcx/NS0yMzM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Raydiant & Deborah Benjamin",
+      "title": "Our Love (Instrumental)",
+      "release_title": "Raydiant Featuring Deborah Benjamin - Our Love",
+      "year": "1986",
+      "label": "Lucy Bee Records",
+      "country": "US",
+      "discogs_id": 3562599,
+      "rating_avg": 4.05,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/wKRL9L9_ZE6PbPPZRCgxaoibgTQBeXTUsP1jCSoh5rw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjI1/OTktMTU5MjA1OTgy/OC04OTA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Richard McDowell & Chessmen Brothers",
+      "title": "Through",
+      "release_title": "Richard McDowell (3), Chessmen Brothers - Through",
+      "year": "1977",
+      "label": "Pann Records",
+      "country": "US",
+      "discogs_id": 9768719,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/uAMNknF4-gKdQCxJbFvSo8UqSDofk4WMpGuj-y7Z28A/rs:fit/g:sm/q:90/h:399/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk3Njg3/MTktMTQ4NjA1NDcx/NS0yMzM1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Blue Magic",
+      "title": "Welcome To The Dub (Moplen Remix)",
+      "release_title": "Roberta Flack / Blue Magic - Don't Make Me Wait / Welcome To The Dub",
+      "year": "2017",
+      "label": "Brooklyn South",
+      "country": "US",
+      "discogs_id": 11033611,
+      "rating_avg": 4.79,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/sjJGJzRcvULgoUZ-JSHEVFz69Em_xR5zmndHKDeE9gQ/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDMz/NjExLTE1MDg2MTkx/MTAtOTA3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Papa Grows Funk",
+      "title": "Injun Intro> Tootie w/ Monk Boudreaux",
+      "release_title": "Papa Grows Funk - Recorded Live At The 2007 New Orleans Jazz & Heritage Festival",
+      "year": "2007",
+      "label": "JazzFestLive",
+      "country": "US",
+      "discogs_id": 26629100,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/M7BCQuSVKysvvOi9mUytsaNY2IAio_QtLsxunKGfcoI/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NjI5/MTAwLTE3NjYyNzc1/NjMtMzE5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eastside Connection",
+      "title": "It's Real",
+      "release_title": "Eastside Connection - Frisco Disco",
+      "year": "2016",
+      "label": "Rampart Records",
+      "country": "US",
+      "discogs_id": 9545348,
+      "rating_avg": 4.5,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/Z9_N9iw4ORimrmWzk_n41hFge6sxD0kkx1Wzbvl_LFw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1NDUz/NDgtMTQ4MjQ1Mzcx/Ni0zMjAxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "General Caine",
+      "title": "The Bus",
+      "release_title": "General Caine - Dangerous",
+      "year": "1983",
+      "label": "Tabu Records",
+      "country": "US",
+      "discogs_id": 13067622,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/pvhpWeAkp32XAqjzTJTfAkUTBNkafP5RUitQ7JQ1bOM/rs:fit/g:sm/q:90/h:600/w:376/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDY3/NjIyLTE1NDc0ODU5/MzctNjU4Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ray Gehring & Commonwealth",
+      "title": "Radial Tales",
+      "release_title": "Ray Gehring & Commonwealth - Radio Trails",
+      "year": "2008",
+      "label": "Evan Music",
+      "country": "US",
+      "discogs_id": 14287828,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/nMqUfuHJHZjsFVG1CCwqpC812gjJVzA2i0rXb39zV2g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mjg3/ODI4LTE1NzE1MDM5/MDMtNjE1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hamilton Bohannon",
+      "title": "Happy Feeling",
+      "release_title": "Hamilton Bohannon - Insides Out",
+      "year": "1975",
+      "label": "Dakar Records",
+      "country": "US",
+      "discogs_id": 10816927,
+      "rating_avg": 3.88,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/hXCTr9uySlvakAj3h7dawkYl0Z_7DqM30-CL0JuXCH4/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODE2/OTI3LTE1MDQ3OTY0/OTQtNjU3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "General Caine",
+      "title": "Upside Down",
+      "release_title": "General Caine - Dangerous",
+      "year": "1983",
+      "label": "Tabu Records",
+      "country": "US",
+      "discogs_id": 13067622,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/pvhpWeAkp32XAqjzTJTfAkUTBNkafP5RUitQ7JQ1bOM/rs:fit/g:sm/q:90/h:600/w:376/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDY3/NjIyLTE1NDc0ODU5/MzctNjU4Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jimmy James & The Vagabonds",
+      "title": "I'll Go Where Your Music Takes Me",
+      "release_title": "Jimmy James* - Now Is The Time / I'll Go Where Your Music Takes Me",
+      "year": "1976",
+      "label": "Pye Records",
+      "country": "US",
+      "discogs_id": 1343668,
+      "rating_avg": 4.24,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/3Mqp3-WFVe9QPPLut3fz-dK4m8jtSQsSc2w3L9N6N5M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDM2/NjgtMTIzNTEzOTc0/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "David Axelrod",
+      "title": "London",
+      "release_title": "David Axelrod - The Edge (David Axelrod At Capitol Records 1966-1970)",
+      "year": "2005",
+      "label": "Capitol Jazz",
+      "country": "US",
+      "discogs_id": 36391606,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/TFYbAkV9VahUBfS-sVkf0LIHYJwHTiM0EUI5b4-mrBs/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Mzkx/NjA2LTE3NzMzNjM1/MjctNDc3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mark Ledford",
+      "title": "Someday...?",
+      "release_title": "Mark Ledford - Miles 2 Go",
+      "year": "1997",
+      "label": "Verve Forecast",
+      "country": "US",
+      "discogs_id": 6654264,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/2jxhb2jVmoWvjXE6Ybo8vePG6TsS63nPewr_S-9YhP4/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NTQy/NjQtMTY4MDI3MzYz/NC02OTQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lou Rawls",
+      "title": "You've Made Me So Very Happy",
+      "release_title": "David Axelrod - The Edge (David Axelrod At Capitol Records 1966-1970)",
+      "year": "2005",
+      "label": "Capitol Jazz",
+      "country": "US",
+      "discogs_id": 36391606,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/TFYbAkV9VahUBfS-sVkf0LIHYJwHTiM0EUI5b4-mrBs/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Mzkx/NjA2LTE3NzMzNjM1/MjctNDc3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jimmy James & The Vagabonds",
+      "title": "Now Is The Time",
+      "release_title": "Jimmy James* - Now Is The Time / I'll Go Where Your Music Takes Me",
+      "year": "1976",
+      "label": "Pye Records",
+      "country": "US",
+      "discogs_id": 1343668,
+      "rating_avg": 4.24,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/3Mqp3-WFVe9QPPLut3fz-dK4m8jtSQsSc2w3L9N6N5M/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDM2/NjgtMTIzNTEzOTc0/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Papa Grows Funk",
+      "title": "My Man",
+      "release_title": "Papa Grows Funk - Recorded Live At The 2007 New Orleans Jazz & Heritage Festival",
+      "year": "2007",
+      "label": "JazzFestLive",
+      "country": "US",
+      "discogs_id": 26629100,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/M7BCQuSVKysvvOi9mUytsaNY2IAio_QtLsxunKGfcoI/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NjI5/MTAwLTE3NjYyNzc1/NjMtMzE5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mark Ledford",
+      "title": "Walkin' (Miles 2 Go)",
+      "release_title": "Mark Ledford - Miles 2 Go",
+      "year": "1997",
+      "label": "Verve Forecast",
+      "country": "US",
+      "discogs_id": 6654264,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/2jxhb2jVmoWvjXE6Ybo8vePG6TsS63nPewr_S-9YhP4/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NTQy/NjQtMTY4MDI3MzYz/NC02OTQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mr. Wigg & Co.",
+      "title": "You've Got A Lot Of Living (Part One)",
+      "release_title": "Mr. Wigg & Co. - You've Got A Lot Of Living",
+      "year": "1980",
+      "label": "Wiglet Records",
+      "country": "US",
+      "discogs_id": 3690676,
+      "rating_avg": 4.64,
+      "rating_count": 58,
+      "cover_image": "https://i.discogs.com/thxvo5nM_2Atc6j5VnNWTSuFH5b5Lqf0t2YMLM7k4yk/rs:fit/g:sm/q:90/h:569/w:560/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTA2/NzYtMTM0MDUzMDAw/OS01MjkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mark Ledford",
+      "title": "I Will",
+      "release_title": "Mark Ledford - Miles 2 Go",
+      "year": "1997",
+      "label": "Verve Forecast",
+      "country": "US",
+      "discogs_id": 6654264,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/2jxhb2jVmoWvjXE6Ybo8vePG6TsS63nPewr_S-9YhP4/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NTQy/NjQtMTY4MDI3MzYz/NC02OTQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Raydiant & Deborah Benjamin",
+      "title": "Our Love",
+      "release_title": "Raydiant Featuring Deborah Benjamin - Our Love",
+      "year": "1986",
+      "label": "Lucy Bee Records",
+      "country": "US",
+      "discogs_id": 3562599,
+      "rating_avg": 4.05,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/wKRL9L9_ZE6PbPPZRCgxaoibgTQBeXTUsP1jCSoh5rw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NjI1/OTktMTU5MjA1OTgy/OC04OTA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lonnie Wall",
+      "title": "All In Love With U",
+      "release_title": "Lonnie Wall - Ice Breaker / All In Love With U",
+      "year": "1986",
+      "label": "W.B.A.C. Records",
+      "country": "US",
+      "discogs_id": 7609478,
+      "rating_avg": 4.75,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/CinZVnwQ58tuzS7s1NSZVS9wgYaPR2eiEhb4EorWceA/rs:fit/g:sm/q:90/h:557/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MDk0/NzgtMTQ0NTA4NTQ4/My02NzE5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Biréli Lagrène",
+      "title": "Incertitude",
+      "release_title": "Bireli Lagrene* - Inferno",
+      "year": "1987",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 25933021,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/hu3ImzMxs1rGXsMNODe0WfWC25nye51MeWes0DggsJs/rs:fit/g:sm/q:90/h:361/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTMz/MDIxLTE2NzUwNzAy/NDEtMzMxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mr. Wigg & Co.",
+      "title": "You've Got A Lot Of Living (Part Two)",
+      "release_title": "Mr. Wigg & Co. - You've Got A Lot Of Living",
+      "year": "1980",
+      "label": "Wiglet Records",
+      "country": "US",
+      "discogs_id": 3690676,
+      "rating_avg": 4.64,
+      "rating_count": 58,
+      "cover_image": "https://i.discogs.com/thxvo5nM_2Atc6j5VnNWTSuFH5b5Lqf0t2YMLM7k4yk/rs:fit/g:sm/q:90/h:569/w:560/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2OTA2/NzYtMTM0MDUzMDAw/OS01MjkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mark Ledford",
+      "title": "Blu 'N' Green",
+      "release_title": "Mark Ledford - Miles 2 Go",
+      "year": "1997",
+      "label": "Verve Forecast",
+      "country": "US",
+      "discogs_id": 6654264,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/2jxhb2jVmoWvjXE6Ybo8vePG6TsS63nPewr_S-9YhP4/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2NTQy/NjQtMTY4MDI3MzYz/NC02OTQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ray Gehring & Commonwealth",
+      "title": "She",
+      "release_title": "Ray Gehring & Commonwealth - Radio Trails",
+      "year": "2008",
+      "label": "Evan Music",
+      "country": "US",
+      "discogs_id": 14287828,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/nMqUfuHJHZjsFVG1CCwqpC812gjJVzA2i0rXb39zV2g/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0Mjg3/ODI4LTE1NzE1MDM5/MDMtNjE1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Biréli Lagrène",
+      "title": "Berga",
+      "release_title": "Bireli Lagrene* - Inferno",
+      "year": "1987",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 25933021,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/hu3ImzMxs1rGXsMNODe0WfWC25nye51MeWes0DggsJs/rs:fit/g:sm/q:90/h:361/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTMz/MDIxLTE2NzUwNzAy/NDEtMzMxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lonnie Wall",
+      "title": "Ice Breaker",
+      "release_title": "Lonnie Wall - Ice Breaker / All In Love With U",
+      "year": "1986",
+      "label": "W.B.A.C. Records",
+      "country": "US",
+      "discogs_id": 7609478,
+      "rating_avg": 4.75,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/CinZVnwQ58tuzS7s1NSZVS9wgYaPR2eiEhb4EorWceA/rs:fit/g:sm/q:90/h:557/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2MDk0/NzgtMTQ0NTA4NTQ4/My02NzE5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Papa Grows Funk",
+      "title": "Walkin' In Our Own Shoes",
+      "release_title": "Papa Grows Funk - Recorded Live At The 2007 New Orleans Jazz & Heritage Festival",
+      "year": "2007",
+      "label": "JazzFestLive",
+      "country": "US",
+      "discogs_id": 26629100,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/M7BCQuSVKysvvOi9mUytsaNY2IAio_QtLsxunKGfcoI/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NjI5/MTAwLTE3NjYyNzc1/NjMtMzE5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "T-Connection",
+      "title": "Rushing Through The Crowd",
+      "release_title": "T-Connection - Party Night",
+      "year": "1982",
+      "label": "Capitol Records",
+      "country": "US",
+      "discogs_id": 5402466,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/AOHKiS9aEZGmEuvashRQCXGU7rfvQnODz8w3kw5VQ2E/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MDI0/NjYtMTQ2OTU3MTQ0/My03MDQ3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Hamilton Bohannon",
+      "title": "Love Is Fading",
+      "release_title": "Hamilton Bohannon - Insides Out",
+      "year": "1975",
+      "label": "Dakar Records",
+      "country": "US",
+      "discogs_id": 10816927,
+      "rating_avg": 3.88,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/hXCTr9uySlvakAj3h7dawkYl0Z_7DqM30-CL0JuXCH4/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODE2/OTI3LTE1MDQ3OTY0/OTQtNjU3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "General Caine",
+      "title": "Get Closer",
+      "release_title": "General Caine - Dangerous",
+      "year": "1983",
+      "label": "Tabu Records",
+      "country": "US",
+      "discogs_id": 13067622,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/pvhpWeAkp32XAqjzTJTfAkUTBNkafP5RUitQ7JQ1bOM/rs:fit/g:sm/q:90/h:600/w:376/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDY3/NjIyLTE1NDc0ODU5/MzctNjU4Mi5qcGVn.jpeg"
+    }
+  ]
+}
