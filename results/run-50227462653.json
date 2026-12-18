@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Clifton Dyson",
+      "title": "You Gotta Keep Dancin'",
+      "release_title": "Clifton Dyson - You Gotta Keep Dancin' / Body In Motion",
+      "year": "1979",
+      "label": "All-American",
+      "country": "US",
+      "discogs_id": 12096466,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/mOcW31piL4SPyym2tbFClSDv4OF7a8WbLLdqPKWx8P8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDk2/NDY2LTE1MjgyMTY5/NDYtNjQ2MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Cavaliers Unlimited",
+      "title": "Soul Vein",
+      "release_title": "The Cavaliers Unlimited - The Nasty / Soul Vein",
+      "year": "2005",
+      "label": "Cali-Tex Records",
+      "country": "US",
+      "discogs_id": 574275,
+      "rating_avg": 4.0,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/hFZW4Xtf4hItqMgt96Cjg9r-AtMqAIzEqUx2IPrayck/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NDI3/NS0xMzkyNDcxMzk2/LTU0NjkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Tom Coster",
+      "title": "Journey's End",
+      "release_title": "Tom Coster - Ivory Expedition",
+      "year": "1983",
+      "label": "Fantasy",
+      "country": "US",
+      "discogs_id": 9880002,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/47-1I-bFcvGx04XZSAO9Z4F1mJJJW5EfUCveSJgkmxc/rs:fit/g:sm/q:90/h:480/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4ODAw/MDItMTQ4ODk4MDE1/My00Mjc4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Billy Cobham",
+      "title": "Kinky Dee",
+      "release_title": "Billy Cobham - Mirror's Image",
+      "year": "2017",
+      "label": "Purple Pyramid",
+      "country": "US",
+      "discogs_id": 14207891,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/oFRmXpJzfXpi3DA2qdwUQXZHoFbvDuOw0-28vW1-fe0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjA3/ODkxLTE1Njk4Njkx/NDQtODk3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gayle Adams",
+      "title": "Love Attraction",
+      "release_title": "Gayle Adams - Emergency / Love Attraction ",
+      "year": "1983",
+      "label": "Prelude Records",
+      "country": "US",
+      "discogs_id": 9136316,
+      "rating_avg": 4.75,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/SKRVqqI5PWalqECRMBzyawbwI5jDP3_m169lt0v3qlw/rs:fit/g:sm/q:90/h:300/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMzYz/MTYtMTQ3NTQwNTcz/OC0yMzkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "In Search Of Orchestra",
+      "title": "Phenomena Theme",
+      "release_title": "In Search Of ... Orchestra* - Phenomena Theme",
+      "year": "1977",
+      "label": "AVI Records",
+      "country": "US",
+      "discogs_id": 1516862,
+      "rating_avg": 4.53,
+      "rating_count": 19,
+      "cover_image": "https://i.discogs.com/becbNXatL_qMhw1pwFtsRwKKnozcLGFla-Tv54uS-v8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTY4/NjItMTMxODU5Mzg5/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Billy Cobham",
+      "title": "Mirror's Image",
+      "release_title": "Billy Cobham - Mirror's Image",
+      "year": "2017",
+      "label": "Purple Pyramid",
+      "country": "US",
+      "discogs_id": 14207891,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/oFRmXpJzfXpi3DA2qdwUQXZHoFbvDuOw0-28vW1-fe0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjA3/ODkxLTE1Njk4Njkx/NDQtODk3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Newcleus",
+      "title": "She's Bad (Extended Version)",
+      "release_title": "Newcleus - She's Bad",
+      "year": "1988",
+      "label": "Super Power Records",
+      "country": "US",
+      "discogs_id": 8319228,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/VwQ-quaCuvELMax-r6UXAOaScMORGrOsUt5GSI8aKcE/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMTky/MjgtMTQ1OTI2OTUy/My0xMjYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Billy Cobham",
+      "title": "Mirror Crack'd",
+      "release_title": "Billy Cobham - Mirror's Image",
+      "year": "2017",
+      "label": "Purple Pyramid",
+      "country": "US",
+      "discogs_id": 14207891,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/oFRmXpJzfXpi3DA2qdwUQXZHoFbvDuOw0-28vW1-fe0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjA3/ODkxLTE1Njk4Njkx/NDQtODk3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Irene Cara",
+      "title": "Out Here On My Own",
+      "release_title": "Various - Fame - The Original Soundtrack From The Motion Picture",
+      "year": "1990",
+      "label": "PolyGram",
+      "country": "US",
+      "discogs_id": 821736,
+      "rating_avg": 4.27,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/J0MGJjqT1RCnMxI32SXoe8BDKK3UuN1_GbHFtEGKcNY/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMTcz/Ni0xMjQzMzcyMzg1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Béla Fleck & The Flecktones",
+      "title": "The Sinister Minister",
+      "release_title": "Bela Fleck & The Flecktone* - Flight Of The Cosmic Hippo",
+      "year": "1991",
+      "label": "Warner Reprise Video",
+      "country": "US",
+      "discogs_id": 10560028,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/_pohkWEN3KLblZuXV7x4rFbdkFpFjuiZdhOeKrBqC6s/rs:fit/g:sm/q:90/h:600/w:332/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTYw/MDI4LTE1MDAxNDQ0/ODMtNDUyOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Béla Fleck & The Flecktones",
+      "title": "The Flecktone Rap",
+      "release_title": "Bela Fleck & The Flecktone* - Flight Of The Cosmic Hippo",
+      "year": "1991",
+      "label": "Warner Reprise Video",
+      "country": "US",
+      "discogs_id": 10560028,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/_pohkWEN3KLblZuXV7x4rFbdkFpFjuiZdhOeKrBqC6s/rs:fit/g:sm/q:90/h:600/w:332/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTYw/MDI4LTE1MDAxNDQ0/ODMtNDUyOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Madame X",
+      "title": "Marry Me (If You Really Love Me)",
+      "release_title": "Madame X - I Want Your Body / Marry Me",
+      "year": "1987",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 5701826,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/dSTH95p3qmCItaR2q-BqlXJOxPJvNb9WSEDdYcHhIh0/rs:fit/g:sm/q:90/h:561/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MDE4/MjYtMTU0MTE4NzYw/My03MzQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Newcleus",
+      "title": "She's Bad (Instrumental)",
+      "release_title": "Newcleus - She's Bad",
+      "year": "1988",
+      "label": "Super Power Records",
+      "country": "US",
+      "discogs_id": 8319228,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/VwQ-quaCuvELMax-r6UXAOaScMORGrOsUt5GSI8aKcE/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMTky/MjgtMTQ1OTI2OTUy/My0xMjYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Billy Cobham",
+      "title": "Layed Back Lifestyle",
+      "release_title": "Billy Cobham - Mirror's Image",
+      "year": "2017",
+      "label": "Purple Pyramid",
+      "country": "US",
+      "discogs_id": 14207891,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/oFRmXpJzfXpi3DA2qdwUQXZHoFbvDuOw0-28vW1-fe0/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjA3/ODkxLTE1Njk4Njkx/NDQtODk3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Irene Cara",
+      "title": "Hot Lunch Jam",
+      "release_title": "Various - Fame - The Original Soundtrack From The Motion Picture",
+      "year": "1990",
+      "label": "PolyGram",
+      "country": "US",
+      "discogs_id": 821736,
+      "rating_avg": 4.27,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/J0MGJjqT1RCnMxI32SXoe8BDKK3UuN1_GbHFtEGKcNY/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMTcz/Ni0xMjQzMzcyMzg1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Barry Finnerty & SuperFriends",
+      "title": "Tune 2B Named Later",
+      "release_title": "Barry Finnerty & SuperFriends (2) - 2B Named Later",
+      "year": "1988",
+      "label": "Cheetah Records",
+      "country": "US",
+      "discogs_id": 15151264,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/0c2ca1cdf60cebe92703e937132539d8c678ec2a/images/spacer.gif"
+    },
+    {
+      "artist": "James Brown",
+      "title": "Sex Machine",
+      "release_title": "James Brown - Revolution Of The Mind",
+      "year": "1993",
+      "label": "Polydor",
+      "country": "US",
+      "discogs_id": 106603,
+      "rating_avg": 4.45,
+      "rating_count": 42,
+      "cover_image": "https://i.discogs.com/qDJFS2d1xfWrV4KyRwcC2J4Ke1BZsZXAoPovVQcWFxE/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjYw/My0xMjg5OTE2MTUw/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Billy Cobham's Glass Menagerie",
+      "title": "Looks Bad, Feels Good",
+      "release_title": "Billy Cobham's Glass Menagerie - Smokin'",
+      "year": "1983",
+      "label": "Elektra Musician",
+      "country": "US",
+      "discogs_id": 3329977,
+      "rating_avg": 3.83,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/1Rs8htnAU7J4zS4d-qPKXKBi_4Wfy5casfYlSDxJ2Yg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjk5/NzctMTU0NjQzOTEx/NC01MDUxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Irene Cara",
+      "title": "Fame",
+      "release_title": "Various - Fame - The Original Soundtrack From The Motion Picture",
+      "year": "1990",
+      "label": "PolyGram",
+      "country": "US",
+      "discogs_id": 821736,
+      "rating_avg": 4.27,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/J0MGJjqT1RCnMxI32SXoe8BDKK3UuN1_GbHFtEGKcNY/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMTcz/Ni0xMjQzMzcyMzg1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Madame X",
+      "title": "I Want Your Body",
+      "release_title": "Madame X - I Want Your Body / Marry Me",
+      "year": "1987",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 5701826,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/dSTH95p3qmCItaR2q-BqlXJOxPJvNb9WSEDdYcHhIh0/rs:fit/g:sm/q:90/h:561/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MDE4/MjYtMTU0MTE4NzYw/My03MzQ1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tom Coster",
+      "title": "Caravan",
+      "release_title": "Tom Coster - Ivory Expedition",
+      "year": "1983",
+      "label": "Fantasy",
+      "country": "US",
+      "discogs_id": 9880002,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/47-1I-bFcvGx04XZSAO9Z4F1mJJJW5EfUCveSJgkmxc/rs:fit/g:sm/q:90/h:480/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4ODAw/MDItMTQ4ODk4MDE1/My00Mjc4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "James Brown",
+      "title": "Bewildered",
+      "release_title": "James Brown - Revolution Of The Mind",
+      "year": "1993",
+      "label": "Polydor",
+      "country": "US",
+      "discogs_id": 106603,
+      "rating_avg": 4.45,
+      "rating_count": 42,
+      "cover_image": "https://i.discogs.com/qDJFS2d1xfWrV4KyRwcC2J4Ke1BZsZXAoPovVQcWFxE/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjYw/My0xMjg5OTE2MTUw/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Newcleus",
+      "title": "She's Bad",
+      "release_title": "Newcleus - She's Bad",
+      "year": "1988",
+      "label": "Super Power Records",
+      "country": "US",
+      "discogs_id": 8319228,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/VwQ-quaCuvELMax-r6UXAOaScMORGrOsUt5GSI8aKcE/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMTky/MjgtMTQ1OTI2OTUy/My0xMjYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Béla Fleck & The Flecktones",
+      "title": "Tell It To The Gov'nor",
+      "release_title": "Bela Fleck & The Flecktone* - Flight Of The Cosmic Hippo",
+      "year": "1991",
+      "label": "Warner Reprise Video",
+      "country": "US",
+      "discogs_id": 10560028,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/_pohkWEN3KLblZuXV7x4rFbdkFpFjuiZdhOeKrBqC6s/rs:fit/g:sm/q:90/h:600/w:332/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTYw/MDI4LTE1MDAxNDQ0/ODMtNDUyOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "James Brown",
+      "title": "Give It Up Or Turnit A Loose",
+      "release_title": "James Brown - Revolution Of The Mind",
+      "year": "1993",
+      "label": "Polydor",
+      "country": "US",
+      "discogs_id": 106603,
+      "rating_avg": 4.45,
+      "rating_count": 42,
+      "cover_image": "https://i.discogs.com/qDJFS2d1xfWrV4KyRwcC2J4Ke1BZsZXAoPovVQcWFxE/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNjYw/My0xMjg5OTE2MTUw/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Heart And Soul Orchestra",
+      "title": "Be My Love",
+      "release_title": "Frankie Crocker's Heart And Soul Orchestra* - Presents The Disco Suite Symphony No. 1 In Rhythm And Excellence",
+      "year": "1976",
+      "label": "Casablanca",
+      "country": "US",
+      "discogs_id": 27177621,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/sL-qCFjxKslazF6WAk7WJKB-liLHNXqJNBUjqTlkxwQ/rs:fit/g:sm/q:90/h:600/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTc3/NjIxLTE2ODQ5Mzky/MjktODIwNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Billy Cobham's Glass Menagerie",
+      "title": "Some Other Kind",
+      "release_title": "Billy Cobham's Glass Menagerie - Smokin'",
+      "year": "1983",
+      "label": "Elektra Musician",
+      "country": "US",
+      "discogs_id": 3329977,
+      "rating_avg": 3.83,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/1Rs8htnAU7J4zS4d-qPKXKBi_4Wfy5casfYlSDxJ2Yg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjk5/NzctMTU0NjQzOTEx/NC01MDUxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Willie Hutch",
+      "title": "Talk To Me",
+      "release_title": "Willie Hutch - Love Power / Talk To Me",
+      "year": "1975",
+      "label": "Motown",
+      "country": "US",
+      "discogs_id": 10586261,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/n-lADsFfZF7HMeT2QWM6S5lBA03cTb_K4nJXs_5apbY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTg2/MjYxLTE2OTAyMTYw/NTItMTI3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Heart And Soul Orchestra",
+      "title": "Friendly Persuasion",
+      "release_title": "Frankie Crocker's Heart And Soul Orchestra* - Presents The Disco Suite Symphony No. 1 In Rhythm And Excellence",
+      "year": "1976",
+      "label": "Casablanca",
+      "country": "US",
+      "discogs_id": 27177621,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/sL-qCFjxKslazF6WAk7WJKB-liLHNXqJNBUjqTlkxwQ/rs:fit/g:sm/q:90/h:600/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTc3/NjIxLTE2ODQ5Mzky/MjktODIwNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gayle Adams",
+      "title": "Emergency",
+      "release_title": "Gayle Adams - Emergency / Love Attraction ",
+      "year": "1983",
+      "label": "Prelude Records",
+      "country": "US",
+      "discogs_id": 9136316,
+      "rating_avg": 4.75,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/SKRVqqI5PWalqECRMBzyawbwI5jDP3_m169lt0v3qlw/rs:fit/g:sm/q:90/h:300/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMzYz/MTYtMTQ3NTQwNTcz/OC0yMzkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tony Benton",
+      "title": "I'll Be Cool This Time",
+      "release_title": "Tony Benton - Are You Qualified (2 Dance Wit Me)",
+      "year": "1985",
+      "label": "Telemusic Productions",
+      "country": "US",
+      "discogs_id": 3229225,
+      "rating_avg": 4.5,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/rGspmP1eleRhGzuEOF9cnYK_z376BG9hwZ6TUdiFmK4/rs:fit/g:sm/q:90/h:400/w:393/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMjky/MjUtMTU1MzkzOTU1/MS01NDg3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Willie Hutch",
+      "title": "Love Power",
+      "release_title": "Willie Hutch - Love Power / Talk To Me",
+      "year": "1975",
+      "label": "Motown",
+      "country": "US",
+      "discogs_id": 10586261,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/n-lADsFfZF7HMeT2QWM6S5lBA03cTb_K4nJXs_5apbY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTg2/MjYxLTE2OTAyMTYw/NTItMTI3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Barry Finnerty & SuperFriends",
+      "title": "Syncopation Situation",
+      "release_title": "Barry Finnerty & SuperFriends (2) - 2B Named Later",
+      "year": "1988",
+      "label": "Cheetah Records",
+      "country": "US",
+      "discogs_id": 15151264,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/0c2ca1cdf60cebe92703e937132539d8c678ec2a/images/spacer.gif"
+    },
+    {
+      "artist": "EYOT",
+      "title": "Horizon",
+      "release_title": "EYOT - Horizon",
+      "year": "2010",
+      "label": "Ninety And Nine Records",
+      "country": "US",
+      "discogs_id": 2288274,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/a5EmiFeddr2MyzKvnrKFcN1VFcoJceZVUVe2qrt_s0s/rs:fit/g:sm/q:90/h:475/w:414/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODgy/NzQtMTI3NDY0MDM0/Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Heart And Soul Orchestra",
+      "title": "Skylark",
+      "release_title": "Frankie Crocker's Heart And Soul Orchestra* - Presents The Disco Suite Symphony No. 1 In Rhythm And Excellence",
+      "year": "1976",
+      "label": "Casablanca",
+      "country": "US",
+      "discogs_id": 27177621,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/sL-qCFjxKslazF6WAk7WJKB-liLHNXqJNBUjqTlkxwQ/rs:fit/g:sm/q:90/h:600/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTc3/NjIxLTE2ODQ5Mzky/MjktODIwNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Barry Finnerty & SuperFriends",
+      "title": "Roller Skates",
+      "release_title": "Barry Finnerty & SuperFriends (2) - 2B Named Later",
+      "year": "1988",
+      "label": "Cheetah Records",
+      "country": "US",
+      "discogs_id": 15151264,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/0c2ca1cdf60cebe92703e937132539d8c678ec2a/images/spacer.gif"
+    },
+    {
+      "artist": "Michael Gore",
+      "title": "Ralph And Monty (Dressing Room Piano)",
+      "release_title": "Various - Fame - The Original Soundtrack From The Motion Picture",
+      "year": "1990",
+      "label": "PolyGram",
+      "country": "US",
+      "discogs_id": 821736,
+      "rating_avg": 4.27,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/J0MGJjqT1RCnMxI32SXoe8BDKK3UuN1_GbHFtEGKcNY/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMTcz/Ni0xMjQzMzcyMzg1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Billy Cobham's Glass Menagerie",
+      "title": "Chiquita Linda",
+      "release_title": "Billy Cobham's Glass Menagerie - Smokin'",
+      "year": "1983",
+      "label": "Elektra Musician",
+      "country": "US",
+      "discogs_id": 3329977,
+      "rating_avg": 3.83,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/1Rs8htnAU7J4zS4d-qPKXKBi_4Wfy5casfYlSDxJ2Yg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjk5/NzctMTU0NjQzOTEx/NC01MDUxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Clifford Nyren",
+      "title": "Keep Running Away",
+      "release_title": "Clifford Nyren - Keep Running Away",
+      "year": "2006",
+      "label": "Soul Cal",
+      "country": "US",
+      "discogs_id": 874845,
+      "rating_avg": 4.87,
+      "rating_count": 38,
+      "cover_image": "https://i.discogs.com/B1mc14tE77tz5nZoPakladWkhccvVwsrd5SSbavffp4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NDg0/NS0xMjI5OTA5OTk2/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Clifford Nyren",
+      "title": "Keep Running Away (Egon's Extended Edit)",
+      "release_title": "Clifford Nyren - Keep Running Away",
+      "year": "2006",
+      "label": "Soul Cal",
+      "country": "US",
+      "discogs_id": 874845,
+      "rating_avg": 4.87,
+      "rating_count": 38,
+      "cover_image": "https://i.discogs.com/B1mc14tE77tz5nZoPakladWkhccvVwsrd5SSbavffp4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg3NDg0/NS0xMjI5OTA5OTk2/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "In Search Of Orchestra",
+      "title": "Afterthought",
+      "release_title": "In Search Of ... Orchestra* - Phenomena Theme",
+      "year": "1977",
+      "label": "AVI Records",
+      "country": "US",
+      "discogs_id": 1516862,
+      "rating_avg": 4.53,
+      "rating_count": 19,
+      "cover_image": "https://i.discogs.com/becbNXatL_qMhw1pwFtsRwKKnozcLGFla-Tv54uS-v8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTY4/NjItMTMxODU5Mzg5/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Barry Finnerty & SuperFriends",
+      "title": "Could It Be?",
+      "release_title": "Barry Finnerty & SuperFriends (2) - 2B Named Later",
+      "year": "1988",
+      "label": "Cheetah Records",
+      "country": "US",
+      "discogs_id": 15151264,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/0c2ca1cdf60cebe92703e937132539d8c678ec2a/images/spacer.gif"
+    },
+    {
+      "artist": "Tony Benton",
+      "title": "Are You Qualified (2 Dance Wit Me)",
+      "release_title": "Tony Benton - Are You Qualified (2 Dance Wit Me)",
+      "year": "1985",
+      "label": "Telemusic Productions",
+      "country": "US",
+      "discogs_id": 3229225,
+      "rating_avg": 4.5,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/rGspmP1eleRhGzuEOF9cnYK_z376BG9hwZ6TUdiFmK4/rs:fit/g:sm/q:90/h:400/w:393/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMjky/MjUtMTU1MzkzOTU1/MS01NDg3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Billy Cobham's Glass Menagerie",
+      "title": "Red Baron",
+      "release_title": "Billy Cobham's Glass Menagerie - Smokin'",
+      "year": "1983",
+      "label": "Elektra Musician",
+      "country": "US",
+      "discogs_id": 3329977,
+      "rating_avg": 3.83,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/1Rs8htnAU7J4zS4d-qPKXKBi_4Wfy5casfYlSDxJ2Yg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjk5/NzctMTU0NjQzOTEx/NC01MDUxLmpwZWc.jpeg"
+    }
+  ]
+}
