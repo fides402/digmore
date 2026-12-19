@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "The Chick Corea Elektric Band",
+      "title": "Light Years",
+      "release_title": "Chick Corea Elektric Band* - Light Years",
+      "year": "1987",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 18446161,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/hF-JSzhH8Rbhf941o8_U4zLtlU4ZbvYRPq1rabSfl8M/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDQ2/MTYxLTE2MTkzMDA3/MjktNzc1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Raja-Neé",
+      "title": "Taunted (LP Version)",
+      "release_title": "Raja-Neé - Walking Away With It",
+      "year": "1994",
+      "label": "Perspective Records",
+      "country": "US",
+      "discogs_id": 1162463,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/LwCAK897XQrR4vuQhq8jdSin2V-oubFTIbngZDh3F-8/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjI0/NjMtMTY2NjYzMTE3/Ni05MjkwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Denroy Morgan",
+      "title": "I'll Do Anything For You",
+      "release_title": "Various - Super Dance Classics Vol.2",
+      "year": "1991",
+      "label": "Dancefloor Records",
+      "country": "US",
+      "discogs_id": 2530863,
+      "rating_avg": 4.71,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/bGx7orhAxIMuPwItVZI3tqwj0g0ctipgVTMVgIRlJbM/rs:fit/g:sm/q:90/h:591/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MzA4/NjMtMTI4OTA2Mzc3/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lamont Dozier",
+      "title": "Going Back To My Roots",
+      "release_title": "Various - Super Dance Classics Vol.2",
+      "year": "1991",
+      "label": "Dancefloor Records",
+      "country": "US",
+      "discogs_id": 2530863,
+      "rating_avg": 4.71,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/bGx7orhAxIMuPwItVZI3tqwj0g0ctipgVTMVgIRlJbM/rs:fit/g:sm/q:90/h:591/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MzA4/NjMtMTI4OTA2Mzc3/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Andy Narell",
+      "title": "Chamcha's Cha Cha",
+      "release_title": "Andy Narell - Little Secrets",
+      "year": "1989",
+      "label": "Windham Hill Jazz",
+      "country": "US",
+      "discogs_id": 6049091,
+      "rating_avg": 4.1,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/XVdukXI4OEvav6vgx-9ySZkOTpCtcVqQ55doUpZfjdU/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNDkw/OTEtMTY2MTM2NDg2/Mi05MjA3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Raja-Neé",
+      "title": "Walking Away With It (LP Version)",
+      "release_title": "Raja-Neé - Walking Away With It",
+      "year": "1994",
+      "label": "Perspective Records",
+      "country": "US",
+      "discogs_id": 1162463,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/LwCAK897XQrR4vuQhq8jdSin2V-oubFTIbngZDh3F-8/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjI0/NjMtMTY2NjYzMTE3/Ni05MjkwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Chick Corea Elektric Band",
+      "title": "Your Eyes",
+      "release_title": "Chick Corea Elektric Band* - Light Years",
+      "year": "1987",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 18446161,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/hF-JSzhH8Rbhf941o8_U4zLtlU4ZbvYRPq1rabSfl8M/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDQ2/MTYxLTE2MTkzMDA3/MjktNzc1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lee Ritenour & Larry Carlton",
+      "title": "Fun In The Dark",
+      "release_title": "Lee Ritenour & Larry Carlton - Larry & Lee",
+      "year": "1995",
+      "label": "Jazz Heritage",
+      "country": "US",
+      "discogs_id": 11707529,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/WnZ5fmEuTN72Uzgim93qZ4E-hpBuntAOC_ZDbMHfrDw/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzA3/NTI5LTE1MjExNDEw/ODAtNDc4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jorge Santana",
+      "title": "Nobody's Perfect",
+      "release_title": "Jorge Santana - Jorge Santana",
+      "year": "1978",
+      "label": "Tomato",
+      "country": "US",
+      "discogs_id": 3064492,
+      "rating_avg": 4.22,
+      "rating_count": 18,
+      "cover_image": "https://i.discogs.com/_UK2oqwVtR6zqk3SSnsgZDdwL-pDOWh4sMsRUbS7EoM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjQ0/OTItMTMxNDA0OTA5/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dan Hartman",
+      "title": "Relight My Fire",
+      "release_title": "Dan Hartman - Vertigo / Relight My Fire",
+      "year": "1979",
+      "label": "Blue Sky",
+      "country": "US",
+      "discogs_id": 7660932,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/2ujDtrzKvL94GwELejlS7kJWGWH0ycAGXF4zZkPaomA/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NjA5/MzItMTQ0NjE3MDY5/NC00OTAxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Keith Diamond Band",
+      "title": "All Night Rocker",
+      "release_title": "The Keith Diamond Band - All Night Rocker",
+      "year": "1981",
+      "label": "Millennium",
+      "country": "US",
+      "discogs_id": 8614274,
+      "rating_avg": 4.44,
+      "rating_count": 25,
+      "cover_image": "https://i.discogs.com/Gu1KcNX8p_5-wX90i5A9nZ7QWfFcnx94rsDth44pXAk/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MTQy/NzQtMTQ2NTE1NzI1/Mi0zODMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jeff Sipe & Paul Hanson & Jonas Hellborg",
+      "title": "The Meeting",
+      "release_title": "Jeff Sipe, Paul Hanson, Jonas Hellborg - Jeff Sipe Paul Hanson Jonas Hellborg",
+      "year": "2005",
+      "label": "Dynasonic",
+      "country": "US",
+      "discogs_id": 2311650,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/duYp9bB-GHhKMWFrcK-zlY5weCVE-EVXfecm3emzlog/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTE2/NTAtMTI3NjI4MjI3/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jorge Santana",
+      "title": "Love You, Love You",
+      "release_title": "Jorge Santana - Jorge Santana",
+      "year": "1978",
+      "label": "Tomato",
+      "country": "US",
+      "discogs_id": 3064492,
+      "rating_avg": 4.22,
+      "rating_count": 18,
+      "cover_image": "https://i.discogs.com/_UK2oqwVtR6zqk3SSnsgZDdwL-pDOWh4sMsRUbS7EoM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjQ0/OTItMTMxNDA0OTA5/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "En Vogue",
+      "title": "Desire (Album Version)",
+      "release_title": "En Vogue - Desire",
+      "year": "1993",
+      "label": "EastWest Records America",
+      "country": "US",
+      "discogs_id": 3185550,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/Et05iEw2EBE9ma0zqasHaJuXlA84-SGEztWZ0neEwwo/rs:fit/g:sm/q:90/h:462/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxODU1/NTAtMTUyMjMwMDE3/NS0zNjk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lee Ritenour & Larry Carlton",
+      "title": "Crosstown Kids",
+      "release_title": "Lee Ritenour & Larry Carlton - Larry & Lee",
+      "year": "1995",
+      "label": "Jazz Heritage",
+      "country": "US",
+      "discogs_id": 11707529,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/WnZ5fmEuTN72Uzgim93qZ4E-hpBuntAOC_ZDbMHfrDw/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzA3/NTI5LTE1MjExNDEw/ODAtNDc4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "En Vogue",
+      "title": "Desire (E.P. Version)",
+      "release_title": "En Vogue - Desire",
+      "year": "1993",
+      "label": "EastWest Records America",
+      "country": "US",
+      "discogs_id": 3185550,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/Et05iEw2EBE9ma0zqasHaJuXlA84-SGEztWZ0neEwwo/rs:fit/g:sm/q:90/h:462/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxODU1/NTAtMTUyMjMwMDE3/NS0zNjk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Chick Corea Elektric Band",
+      "title": "View From The Outside",
+      "release_title": "Chick Corea Elektric Band* - Light Years",
+      "year": "1987",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 18446161,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/hF-JSzhH8Rbhf941o8_U4zLtlU4ZbvYRPq1rabSfl8M/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDQ2/MTYxLTE2MTkzMDA3/MjktNzc1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Soul Dog",
+      "title": "Soul Dog, Part 1",
+      "release_title": "Soul Dog - Soul Dog",
+      "year": "1976",
+      "label": "Amherst Records",
+      "country": "US",
+      "discogs_id": 5753234,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Ij-mSUQ3a5mO0HO-Hf1v416Vw-2Z3u73kVGShkYd2CY/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NTMy/MzQtMTQwMTcxMDcz/My0xNzA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Colosseum II",
+      "title": "The Inquisition",
+      "release_title": "Colosseum II - War Dance",
+      "year": "1977",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 11986190,
+      "rating_avg": 4.05,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/gdEKoDBBnQL06FX14OwErlX5HUI4B-qvaDo8cS6tsKU/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTg2/MTkwLTE1MjYxMDk1/MjUtMjgwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jorge Santana",
+      "title": "Love The Way",
+      "release_title": "Jorge Santana - Jorge Santana",
+      "year": "1978",
+      "label": "Tomato",
+      "country": "US",
+      "discogs_id": 3064492,
+      "rating_avg": 4.22,
+      "rating_count": 18,
+      "cover_image": "https://i.discogs.com/_UK2oqwVtR6zqk3SSnsgZDdwL-pDOWh4sMsRUbS7EoM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjQ0/OTItMTMxNDA0OTA5/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jorge Santana",
+      "title": "Sandy",
+      "release_title": "Jorge Santana - Jorge Santana",
+      "year": "1978",
+      "label": "Tomato",
+      "country": "US",
+      "discogs_id": 3064492,
+      "rating_avg": 4.22,
+      "rating_count": 18,
+      "cover_image": "https://i.discogs.com/_UK2oqwVtR6zqk3SSnsgZDdwL-pDOWh4sMsRUbS7EoM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNjQ0/OTItMTMxNDA0OTA5/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Chick Corea Elektric Band",
+      "title": "Second Sight",
+      "release_title": "Chick Corea Elektric Band* - Light Years",
+      "year": "1987",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 18446161,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/hF-JSzhH8Rbhf941o8_U4zLtlU4ZbvYRPq1rabSfl8M/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDQ2/MTYxLTE2MTkzMDA3/MjktNzc1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Soul Dog",
+      "title": "Soul Dog, Part 2",
+      "release_title": "Soul Dog - Soul Dog",
+      "year": "1976",
+      "label": "Amherst Records",
+      "country": "US",
+      "discogs_id": 5753234,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Ij-mSUQ3a5mO0HO-Hf1v416Vw-2Z3u73kVGShkYd2CY/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3NTMy/MzQtMTQwMTcxMDcz/My0xNzA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lee Ritenour & Larry Carlton",
+      "title": "Remembering J.P.",
+      "release_title": "Lee Ritenour & Larry Carlton - Larry & Lee",
+      "year": "1995",
+      "label": "Jazz Heritage",
+      "country": "US",
+      "discogs_id": 11707529,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/WnZ5fmEuTN72Uzgim93qZ4E-hpBuntAOC_ZDbMHfrDw/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzA3/NTI5LTE1MjExNDEw/ODAtNDc4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "George Duke",
+      "title": "Shine On",
+      "release_title": "Various - Super Dance Classics Vol.2",
+      "year": "1991",
+      "label": "Dancefloor Records",
+      "country": "US",
+      "discogs_id": 2530863,
+      "rating_avg": 4.71,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/bGx7orhAxIMuPwItVZI3tqwj0g0ctipgVTMVgIRlJbM/rs:fit/g:sm/q:90/h:591/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MzA4/NjMtMTI4OTA2Mzc3/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dan Hartman",
+      "title": "Vertigo",
+      "release_title": "Dan Hartman - Vertigo / Relight My Fire",
+      "year": "1979",
+      "label": "Blue Sky",
+      "country": "US",
+      "discogs_id": 7660932,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/2ujDtrzKvL94GwELejlS7kJWGWH0ycAGXF4zZkPaomA/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NjA5/MzItMTQ0NjE3MDY5/NC00OTAxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pieces Of A Dream",
+      "title": "Ice Cream (Edit)",
+      "release_title": "Pieces Of A Dream - Ice Cream",
+      "year": "1983",
+      "label": "Elektra",
+      "country": "US",
+      "discogs_id": 2510102,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/mBPqQnunPqsY4hZRG4CzvY18s4RzxTt6OUonwAZwGJ0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTAx/MDItMTI5MzQ5NDY0/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Plush",
+      "title": "Free And Easy",
+      "release_title": "Various - Super Dance Classics Vol.2",
+      "year": "1991",
+      "label": "Dancefloor Records",
+      "country": "US",
+      "discogs_id": 2530863,
+      "rating_avg": 4.71,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/bGx7orhAxIMuPwItVZI3tqwj0g0ctipgVTMVgIRlJbM/rs:fit/g:sm/q:90/h:591/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MzA4/NjMtMTI4OTA2Mzc3/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jeff Sipe & Paul Hanson & Jonas Hellborg",
+      "title": "Global Warm Thing",
+      "release_title": "Jeff Sipe, Paul Hanson, Jonas Hellborg - Jeff Sipe Paul Hanson Jonas Hellborg",
+      "year": "2005",
+      "label": "Dynasonic",
+      "country": "US",
+      "discogs_id": 2311650,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/duYp9bB-GHhKMWFrcK-zlY5weCVE-EVXfecm3emzlog/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTE2/NTAtMTI3NjI4MjI3/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pieces Of A Dream",
+      "title": "Imagine This",
+      "release_title": "Pieces Of A Dream - Ice Cream",
+      "year": "1983",
+      "label": "Elektra",
+      "country": "US",
+      "discogs_id": 2510102,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/mBPqQnunPqsY4hZRG4CzvY18s4RzxTt6OUonwAZwGJ0/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTAx/MDItMTI5MzQ5NDY0/OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Andy Narell",
+      "title": "We Kinda Music",
+      "release_title": "Andy Narell - Little Secrets",
+      "year": "1989",
+      "label": "Windham Hill Jazz",
+      "country": "US",
+      "discogs_id": 6049091,
+      "rating_avg": 4.1,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/XVdukXI4OEvav6vgx-9ySZkOTpCtcVqQ55doUpZfjdU/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNDkw/OTEtMTY2MTM2NDg2/Mi05MjA3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gladys Knight And The Pips",
+      "title": "Save The Overtime (For Me)",
+      "release_title": "Gladys Knight & The Pips* - Save The Overtime (For Me)",
+      "year": "1983",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 1495090,
+      "rating_avg": 4.63,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/uG4wELSgv8GTilZeKATr0CI4n3_XQ7yRKB1becF6uCg/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTUw/OTAtMTIyNTYyNzU4/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Colosseum II",
+      "title": "Major Keys",
+      "release_title": "Colosseum II - War Dance",
+      "year": "1977",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 11986190,
+      "rating_avg": 4.05,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/gdEKoDBBnQL06FX14OwErlX5HUI4B-qvaDo8cS6tsKU/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTg2/MTkwLTE1MjYxMDk1/MjUtMjgwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Colosseum II",
+      "title": "Put It That Way",
+      "release_title": "Colosseum II - War Dance",
+      "year": "1977",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 11986190,
+      "rating_avg": 4.05,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/gdEKoDBBnQL06FX14OwErlX5HUI4B-qvaDo8cS6tsKU/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTg2/MTkwLTE1MjYxMDk1/MjUtMjgwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jeff Sipe & Paul Hanson & Jonas Hellborg",
+      "title": "Astral Communications",
+      "release_title": "Jeff Sipe, Paul Hanson, Jonas Hellborg - Jeff Sipe Paul Hanson Jonas Hellborg",
+      "year": "2005",
+      "label": "Dynasonic",
+      "country": "US",
+      "discogs_id": 2311650,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/duYp9bB-GHhKMWFrcK-zlY5weCVE-EVXfecm3emzlog/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTE2/NTAtMTI3NjI4MjI3/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Andy Narell",
+      "title": "The Songlines",
+      "release_title": "Andy Narell - Little Secrets",
+      "year": "1989",
+      "label": "Windham Hill Jazz",
+      "country": "US",
+      "discogs_id": 6049091,
+      "rating_avg": 4.1,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/XVdukXI4OEvav6vgx-9ySZkOTpCtcVqQ55doUpZfjdU/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNDkw/OTEtMTY2MTM2NDg2/Mi05MjA3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ozone",
+      "title": "Li'l Suzy (Instrumental)",
+      "release_title": "Ozone (5) - Li'l Suzy",
+      "year": "1982",
+      "label": "Motown",
+      "country": "US",
+      "discogs_id": 1745040,
+      "rating_avg": 4.0,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/qvPRu3kkO3O1jul1AwNMqoMDU_-hSM4oF6qDdaSz650/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDUw/NDAtMTI0MDYxNDYx/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lee Ritenour & Larry Carlton",
+      "title": "Up And Adam",
+      "release_title": "Lee Ritenour & Larry Carlton - Larry & Lee",
+      "year": "1995",
+      "label": "Jazz Heritage",
+      "country": "US",
+      "discogs_id": 11707529,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/WnZ5fmEuTN72Uzgim93qZ4E-hpBuntAOC_ZDbMHfrDw/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzA3/NTI5LTE1MjExNDEw/ODAtNDc4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Keith Diamond Band",
+      "title": "Body Talk",
+      "release_title": "The Keith Diamond Band - All Night Rocker",
+      "year": "1981",
+      "label": "Millennium",
+      "country": "US",
+      "discogs_id": 8614274,
+      "rating_avg": 4.44,
+      "rating_count": 25,
+      "cover_image": "https://i.discogs.com/Gu1KcNX8p_5-wX90i5A9nZ7QWfFcnx94rsDth44pXAk/rs:fit/g:sm/q:90/h:350/w:350/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MTQy/NzQtMTQ2NTE1NzI1/Mi0zODMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Raja-Neé",
+      "title": "Walking Away With It (K.A. Funk Remix)",
+      "release_title": "Raja-Neé - Walking Away With It",
+      "year": "1994",
+      "label": "Perspective Records",
+      "country": "US",
+      "discogs_id": 1162463,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/LwCAK897XQrR4vuQhq8jdSin2V-oubFTIbngZDh3F-8/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjI0/NjMtMTY2NjYzMTE3/Ni05MjkwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ozone",
+      "title": "Li'l Suzy (Vocal)",
+      "release_title": "Ozone (5) - Li'l Suzy",
+      "year": "1982",
+      "label": "Motown",
+      "country": "US",
+      "discogs_id": 1745040,
+      "rating_avg": 4.0,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/qvPRu3kkO3O1jul1AwNMqoMDU_-hSM4oF6qDdaSz650/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDUw/NDAtMTI0MDYxNDYx/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dan Hartman",
+      "title": "Vertigo/Relight My Fire (Progressive Instrumental Remix)",
+      "release_title": "Dan Hartman - Vertigo / Relight My Fire",
+      "year": "1979",
+      "label": "Blue Sky",
+      "country": "US",
+      "discogs_id": 7660932,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/2ujDtrzKvL94GwELejlS7kJWGWH0ycAGXF4zZkPaomA/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NjA5/MzItMTQ0NjE3MDY5/NC00OTAxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Colosseum II",
+      "title": "Last Exit",
+      "release_title": "Colosseum II - War Dance",
+      "year": "1977",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 11986190,
+      "rating_avg": 4.05,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/gdEKoDBBnQL06FX14OwErlX5HUI4B-qvaDo8cS6tsKU/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTg2/MTkwLTE1MjYxMDk1/MjUtMjgwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Raja-Neé",
+      "title": "Walking Away With It (A Cappella)",
+      "release_title": "Raja-Neé - Walking Away With It",
+      "year": "1994",
+      "label": "Perspective Records",
+      "country": "US",
+      "discogs_id": 1162463,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/LwCAK897XQrR4vuQhq8jdSin2V-oubFTIbngZDh3F-8/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjI0/NjMtMTY2NjYzMTE3/Ni05MjkwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Andy Narell",
+      "title": "Armchair Psychology",
+      "release_title": "Andy Narell - Little Secrets",
+      "year": "1989",
+      "label": "Windham Hill Jazz",
+      "country": "US",
+      "discogs_id": 6049091,
+      "rating_avg": 4.1,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/XVdukXI4OEvav6vgx-9ySZkOTpCtcVqQ55doUpZfjdU/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNDkw/OTEtMTY2MTM2NDg2/Mi05MjA3LmpwZWc.jpeg"
+    }
+  ]
+}
