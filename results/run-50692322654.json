@@ -1,0 +1,406 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-2",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Latin Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      }
+    ],
+    "countries": [
+      "Italy"
+    ],
+    "year_from": 1966,
+    "year_to": 2020,
+    "target": 10,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": false,
+    "coverage": {
+      "artists_asked": 20,
+      "artists_found": 18,
+      "fresh_lookups": 0,
+      "styles_considered": 84
+    }
+  },
+  "results": [
+    {
+      "artist": "Riccardo Chiarion",
+      "title": "Mare D'Inverno",
+      "release_title": "Riccardo Chiarion - Mosaico",
+      "year": "2013",
+      "label": "Caligola",
+      "country": "Italy",
+      "discogs_id": 5677375,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/FwyDzdJUmYdeeRAMUCKSMZwqaVez-JF_sXBkiSUj8S4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2Nzcz/NzUtMTM5OTY2NzYw/OC01ODU0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Modern Sound Quartet",
+      "title": "Papaveri",
+      "release_title": "Modern Sound Quartet - Floreama",
+      "year": "1977",
+      "label": "Fonovideo",
+      "country": "Italy",
+      "discogs_id": 1940730,
+      "rating_avg": 4.05,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/ay3-eXw6EIJqh9mB5XH9blhfIXCDxaLovOzoMEyJPRY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NDA3/MzAtMTUzNzA3MDY5/OS00NTUzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Maria Pia De Vito & Huw Warren",
+      "title": "Allirallena",
+      "release_title": "Maria Pia De Vito & Huw Warren - Dialektos",
+      "year": "2008",
+      "label": "Parco Della Musica Records",
+      "country": "Italy",
+      "discogs_id": 2984546,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/928PC5tjz37hThHKJixHs-EOMHYkFVC3rCRIU_YcRYM/rs:fit/g:sm/q:90/h:549/w:545/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5ODQ1/NDYtMTMxMDQwODc5/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fabrizio Spadea Latin Band",
+      "title": "Hola, Cómo Estás?",
+      "release_title": "Fabrizio Spadea Latin Band - Algo Sobre Ti",
+      "year": "2020",
+      "label": "TRJ Records",
+      "country": "Italy",
+      "discogs_id": 14720032,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/tXq6ASNgXp3LsCTsURGBFhFThb0-618Zz2HXD2HgiRg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzIw/MDMyLTE1ODAyODcw/MjAtMzEwNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Brian Auger's Oblivion Express",
+      "title": "Compared To What",
+      "release_title": "Brian Auger's Oblivion Express - Closer To It",
+      "year": "1973",
+      "label": "RCA Victor",
+      "country": "Italy",
+      "discogs_id": 13471055,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/GmHRe-yeaQoqEDAus_Tdcvv-Q2ZiRWHzIQKaG-IC5KQ/rs:fit/g:sm/q:90/h:600/w:385/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDcx/MDU1LTE1NTQ4MzEw/MzMtMjI1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Riccardo Chiarion",
+      "title": "Un Anno",
+      "release_title": "Riccardo Chiarion - Mosaico",
+      "year": "2013",
+      "label": "Caligola",
+      "country": "Italy",
+      "discogs_id": 5677375,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/FwyDzdJUmYdeeRAMUCKSMZwqaVez-JF_sXBkiSUj8S4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2Nzcz/NzUtMTM5OTY2NzYw/OC01ODU0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Walter Murphy",
+      "title": "Slaughter On Tenth Avenue",
+      "release_title": "Walter Murphy - Rhapsody In Blue",
+      "year": "1977",
+      "label": "Private Stock",
+      "country": "Italy",
+      "discogs_id": 14252073,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/ucWaX4Zp4eoGE-P9PorIZmWTximq-3wpp3w7BKS-TWw/rs:fit/g:sm/q:90/h:354/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MjUy/MDczLTE2NzIwNDc2/MDktNzQ4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dario Piccioni",
+      "title": "Carrer Del Mediterrani #1",
+      "release_title": "Dario Piccioni - Līměsnauta",
+      "year": "2019",
+      "label": "Caligola",
+      "country": "Italy",
+      "discogs_id": 14457037,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/l7JKqCVOtw1jgt6H3JqZb4M3Kr3tmAmcnBfIPwIt3XM/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDU3/MDM3LTE1NzQ5MTc1/NDAtODk3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Brian Auger's Oblivion Express",
+      "title": "Whenever You're Ready",
+      "release_title": "Brian Auger's Oblivion Express - Closer To It",
+      "year": "1973",
+      "label": "RCA Victor",
+      "country": "Italy",
+      "discogs_id": 13471055,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/GmHRe-yeaQoqEDAus_Tdcvv-Q2ZiRWHzIQKaG-IC5KQ/rs:fit/g:sm/q:90/h:600/w:385/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDcx/MDU1LTE1NTQ4MzEw/MzMtMjI1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rosalia De Souza",
+      "title": "Ao Amigo Tom",
+      "release_title": "Rosalia De Souza - Brasil Precisa Balançar",
+      "year": "2006",
+      "label": "Schema",
+      "country": "Italy",
+      "discogs_id": 779402,
+      "rating_avg": 4.04,
+      "rating_count": 24,
+      "cover_image": "https://i.discogs.com/YYNAS8-XoARwjbBPL6zH3_WdS3QEYA2hUIeCcg8F20A/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc3OTQw/Mi0xNjk5MjY5OTEx/LTQ0MDkucG5n.jpeg"
+    },
+    {
+      "artist": "Paolo Damiani Ensemble",
+      "title": "Laula, Bailando",
+      "release_title": "Paolo Damiani Ensemble - Song Tong",
+      "year": "1997",
+      "label": "Splasc(H) Records",
+      "country": "Italy",
+      "discogs_id": 2883874,
+      "rating_avg": 4.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/16UzqFcafnnIKtaH8i5KE-AHbqKa8KT-YwVJ1rMxrcU/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODM4/NzQtMTQzMjA2NTI4/Mi00MzQwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Orchestra Pedro Alvarez",
+      "title": "Muchachita Linda",
+      "release_title": "Orchestra Pedro Alvarez - La Cumparsita... Stanca",
+      "year": "1974",
+      "label": "Quadrifoglio International",
+      "country": "Italy",
+      "discogs_id": 4587665,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/jkIs_7yIjuZdbWpyt9K3u2ukuepfntUhjBHP_70iO0A/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODc2/NjUtMTQxNDQyNjU0/Ny0xNTQ0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Paolo Damiani Ensemble",
+      "title": "Senza",
+      "release_title": "Paolo Damiani Ensemble - Song Tong",
+      "year": "1997",
+      "label": "Splasc(H) Records",
+      "country": "Italy",
+      "discogs_id": 2883874,
+      "rating_avg": 4.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/16UzqFcafnnIKtaH8i5KE-AHbqKa8KT-YwVJ1rMxrcU/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODM4/NzQtMTQzMjA2NTI4/Mi00MzQwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "XYQuartet & Ensemble Di Percussioni Pedrollo",
+      "title": "Titov",
+      "release_title": "XYQuartet & Ensemble Di Percussioni Pedrollo - QuartettoQuartetto",
+      "year": "2020",
+      "label": "Nusica.org",
+      "country": "Italy",
+      "discogs_id": 25176322,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/O1Ik64PY6BNm5Kegsk0WFrxU41uNYKGk8VQAxRmNzkc/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTc2/MzIyLTE2Njg1NDQx/MzYtMzU5My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Roberto Caon",
+      "title": "At The Smalls",
+      "release_title": "Roberto Caon - Second Change",
+      "year": "2000",
+      "label": "Caligola",
+      "country": "Italy",
+      "discogs_id": 18664189,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/bSl9OVCcGbziG2A0FcYxyy75fLMbbT1MpjfRf6Gfi5c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjY0/MTg5LTE2MjA2MjY4/MTEtNDA3NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fabrizio Spadea Latin Band",
+      "title": "El Niño d’Angelo (Si crisciuto dint'a sti man)",
+      "release_title": "Fabrizio Spadea Latin Band - Algo Sobre Ti",
+      "year": "2020",
+      "label": "TRJ Records",
+      "country": "Italy",
+      "discogs_id": 14720032,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/tXq6ASNgXp3LsCTsURGBFhFThb0-618Zz2HXD2HgiRg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzIw/MDMyLTE1ODAyODcw/MjAtMzEwNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Riccardo Chiarion",
+      "title": "Lontano",
+      "release_title": "Riccardo Chiarion - Mosaico",
+      "year": "2013",
+      "label": "Caligola",
+      "country": "Italy",
+      "discogs_id": 5677375,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/FwyDzdJUmYdeeRAMUCKSMZwqaVez-JF_sXBkiSUj8S4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2Nzcz/NzUtMTM5OTY2NzYw/OC01ODU0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Paolo Achenza Trio",
+      "title": "Chameleon - Part 1",
+      "release_title": "Paolo Achenza Trio - Chameleon - Part 1 & Part 2",
+      "year": "2012",
+      "label": "Schema",
+      "country": "Italy",
+      "discogs_id": 4045525,
+      "rating_avg": 4.44,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/EcR6kpBf0_Pzyo4gVMtN45RUfsIr6i4TXpBaEPWYPzc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNDU1/MjUtMTM1MzQxODYw/MC05MDczLmpwZWc.jpeg"
+    },
+    {
+      "artist": "George Benson",
+      "title": "Octane",
+      "release_title": "George Benson - Space",
+      "year": "1979",
+      "label": "CTI Records",
+      "country": "Italy",
+      "discogs_id": 4547624,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/oD4LziiSp4EzUz6dtxCGSvjHMQ-MstqzlVXyBdsVlH4/rs:fit/g:sm/q:90/h:595/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NDc2/MjQtMTQwMTQ0ODE2/NS05ODU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "George Benson",
+      "title": "Sky Dive",
+      "release_title": "George Benson - Space",
+      "year": "1979",
+      "label": "CTI Records",
+      "country": "Italy",
+      "discogs_id": 4547624,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/oD4LziiSp4EzUz6dtxCGSvjHMQ-MstqzlVXyBdsVlH4/rs:fit/g:sm/q:90/h:595/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NDc2/MjQtMTQwMTQ0ODE2/NS05ODU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Calibro 35",
+      "title": "Tutta Donna",
+      "release_title": "Calibro 35 - Calibro 35 (Deluxe Edition)",
+      "year": "2020",
+      "label": "Record Kicks",
+      "country": "Italy",
+      "discogs_id": 34476496,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/MrBRxjT-nYlkA4UMz0wqexborAnjkUPmHH-R7LzfKc4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NDc2/NDk2LTE3NTE5MTU2/OTEtMjI1NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "George Benson",
+      "title": "Hold On I'm Coming",
+      "release_title": "George Benson - Space",
+      "year": "1979",
+      "label": "CTI Records",
+      "country": "Italy",
+      "discogs_id": 4547624,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/oD4LziiSp4EzUz6dtxCGSvjHMQ-MstqzlVXyBdsVlH4/rs:fit/g:sm/q:90/h:595/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1NDc2/MjQtMTQwMTQ0ODE2/NS05ODU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Riccardo Chiarion",
+      "title": "Fuoriporta",
+      "release_title": "Riccardo Chiarion - Mosaico",
+      "year": "2013",
+      "label": "Caligola",
+      "country": "Italy",
+      "discogs_id": 5677375,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/FwyDzdJUmYdeeRAMUCKSMZwqaVez-JF_sXBkiSUj8S4/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2Nzcz/NzUtMTM5OTY2NzYw/OC01ODU0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "New Sound Quartet",
+      "title": "Il Mondo",
+      "release_title": "New Sound Quartet - I Tarocchi",
+      "year": "1980",
+      "label": "Flam",
+      "country": "Italy",
+      "discogs_id": 25894237,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/8FF0P5oCPAHBybhaDkivxL3Gk6vGirxaEI1pJx0dDfs/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODk0/MjM3LTE2NzQ3NTc1/NTktNjA4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dario Piccioni",
+      "title": "Carrer Del Mediterrani #2",
+      "release_title": "Dario Piccioni - Līměsnauta",
+      "year": "2019",
+      "label": "Caligola",
+      "country": "Italy",
+      "discogs_id": 14457037,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/l7JKqCVOtw1jgt6H3JqZb4M3Kr3tmAmcnBfIPwIt3XM/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDU3/MDM3LTE1NzQ5MTc1/NDAtODk3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Maria Pia De Vito & Huw Warren",
+      "title": "Whistling Rufus",
+      "release_title": "Maria Pia De Vito & Huw Warren - Dialektos",
+      "year": "2008",
+      "label": "Parco Della Musica Records",
+      "country": "Italy",
+      "discogs_id": 2984546,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/928PC5tjz37hThHKJixHs-EOMHYkFVC3rCRIU_YcRYM/rs:fit/g:sm/q:90/h:549/w:545/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5ODQ1/NDYtMTMxMDQwODc5/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "XYQuartet & Ensemble Di Percussioni Pedrollo",
+      "title": "Malcolm Carpenter",
+      "release_title": "XYQuartet & Ensemble Di Percussioni Pedrollo - QuartettoQuartetto",
+      "year": "2020",
+      "label": "Nusica.org",
+      "country": "Italy",
+      "discogs_id": 25176322,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/O1Ik64PY6BNm5Kegsk0WFrxU41uNYKGk8VQAxRmNzkc/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MTc2/MzIyLTE2Njg1NDQx/MzYtMzU5My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Roberto Caon",
+      "title": "Encanto",
+      "release_title": "Roberto Caon - Second Change",
+      "year": "2000",
+      "label": "Caligola",
+      "country": "Italy",
+      "discogs_id": 18664189,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/bSl9OVCcGbziG2A0FcYxyy75fLMbbT1MpjfRf6Gfi5c/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NjY0/MTg5LTE2MjA2MjY4/MTEtNDA3NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Calibro 35",
+      "title": "Notte In Bovisa",
+      "release_title": "Calibro 35 - Calibro 35 (Deluxe Edition)",
+      "year": "2020",
+      "label": "Record Kicks",
+      "country": "Italy",
+      "discogs_id": 34476496,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/MrBRxjT-nYlkA4UMz0wqexborAnjkUPmHH-R7LzfKc4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NDc2/NDk2LTE3NTE5MTU2/OTEtMjI1NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Calibro 35",
+      "title": "Preludio",
+      "release_title": "Calibro 35 - Calibro 35 (Deluxe Edition)",
+      "year": "2020",
+      "label": "Record Kicks",
+      "country": "Italy",
+      "discogs_id": 34476496,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/MrBRxjT-nYlkA4UMz0wqexborAnjkUPmHH-R7LzfKc4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NDc2/NDk2LTE3NTE5MTU2/OTEtMjI1NC5qcGVn.jpeg"
+    }
+  ]
+}
