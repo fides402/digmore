@@ -1,0 +1,402 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-3",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1969,
+    "year_to": 2022,
+    "target": 10,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": false,
+    "coverage": {
+      "artists_asked": 19,
+      "artists_found": 18,
+      "fresh_lookups": 0,
+      "styles_considered": 91
+    }
+  },
+  "results": [
+    {
+      "artist": "World's Experience Orchestra",
+      "title": "Nine Degrees And Cold",
+      "release_title": "Worlds'* - As Time Flows On",
+      "year": "2021",
+      "label": "World Productions",
+      "country": "US",
+      "discogs_id": 20700757,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/6e1723e9e10961e0d30cf8cc812abf9f3f3c1f43/images/spacer.gif"
+    },
+    {
+      "artist": "Burnt Sugar The Arkestra Chamber",
+      "title": "Kirk Bit My Hand",
+      "release_title": "Burnt Sugar The Arkestra Chamber - That Depends On What You Know: 2:3 The Crepescularium",
+      "year": "2001",
+      "label": "Trugroid",
+      "country": "US",
+      "discogs_id": 13894777,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/OgGfKL4ocXwrMa8c4eog5kti6GIlP5s2PyPd3Jr7CgE/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODk0/Nzc3LTE1NjM1MTg5/MzUtMjIxOC5wbmc.jpeg"
+    },
+    {
+      "artist": "Clay Giberson",
+      "title": "The Willing",
+      "release_title": "Clay Giberson - Upper Road",
+      "year": "2002",
+      "label": "Origin Records",
+      "country": "US",
+      "discogs_id": 11780965,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/aMXGLkKAJL2Y-hElkpgxZA__uQuki1zeQUcEJALe8Fk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzgw/OTY1LTE1MjIyNjI3/MDUtNjY4MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Nando Michelin Quintet & Jerry Bergonzi",
+      "title": "Juggler",
+      "release_title": "Nando Michelin Quintet Featuring Jerry Bergonzi - Common Grounds",
+      "year": "1997",
+      "label": "Brownstone Recordings",
+      "country": "US",
+      "discogs_id": 6010271,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/DuIEkQqyByTf1e0qn4_sG320o81kYRv6m-zuq5WR2v0/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMTAy/NzEtMTYyOTg0OTQ1/MS0yNDA5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Les DeMerle",
+      "title": "Spectrum",
+      "release_title": "Les DeMerle - Spectrum",
+      "year": "1969",
+      "label": "United Artists Records",
+      "country": "US",
+      "discogs_id": 15665521,
+      "rating_avg": 4.91,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/-DDmzXxC_WGO2rO1Mgjm2x7BQ5ogc6mZAW3jqj_OrQg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjY1/NTIxLTE1OTU1MjQ5/MTktMzc3My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Johnny Lytle",
+      "title": "Little Sunflower",
+      "release_title": "Johnny Lytle - Happy Ground",
+      "year": "1991",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 1847663,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/6K1L7J3lOOuFpIJ5AZZJeWDgOFruYndXyW9Gw6TwuUQ/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDc2/NjMtMTI0ODI4MDkz/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Johnny Lytle",
+      "title": "What Now My Love",
+      "release_title": "Johnny Lytle - Happy Ground",
+      "year": "1991",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 1847663,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/6K1L7J3lOOuFpIJ5AZZJeWDgOFruYndXyW9Gw6TwuUQ/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDc2/NjMtMTI0ODI4MDkz/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Clay Giberson",
+      "title": "Homegrown",
+      "release_title": "Clay Giberson - Upper Road",
+      "year": "2002",
+      "label": "Origin Records",
+      "country": "US",
+      "discogs_id": 11780965,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/aMXGLkKAJL2Y-hElkpgxZA__uQuki1zeQUcEJALe8Fk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzgw/OTY1LTE1MjIyNjI3/MDUtNjY4MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Robben Ford",
+      "title": "For The One I Love",
+      "release_title": "Robben Ford - The Inside Story",
+      "year": "1979",
+      "label": "Elektra",
+      "country": "US",
+      "discogs_id": 22360918,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/15X8I34d85Fpz0zmdrGO9YnFoD0rYWXDMmNhFVXE_ZM/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzYw/OTE4LTE2NDYyNDI3/NDAtNzE2NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Robben Ford",
+      "title": "Need Somebody",
+      "release_title": "Robben Ford - The Inside Story",
+      "year": "1979",
+      "label": "Elektra",
+      "country": "US",
+      "discogs_id": 22360918,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/15X8I34d85Fpz0zmdrGO9YnFoD0rYWXDMmNhFVXE_ZM/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzYw/OTE4LTE2NDYyNDI3/NDAtNzE2NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Burnt Sugar The Arkestra Chamber",
+      "title": "The Crepescularium / At Midnight (My Love Will Lift You Up)",
+      "release_title": "Burnt Sugar The Arkestra Chamber - That Depends On What You Know: 2:3 The Crepescularium",
+      "year": "2001",
+      "label": "Trugroid",
+      "country": "US",
+      "discogs_id": 13894777,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/OgGfKL4ocXwrMa8c4eog5kti6GIlP5s2PyPd3Jr7CgE/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODk0/Nzc3LTE1NjM1MTg5/MzUtMjIxOC5wbmc.jpeg"
+    },
+    {
+      "artist": "Burnt Sugar The Arkestra Chamber",
+      "title": "No Poema Concrete Blues",
+      "release_title": "Burnt Sugar The Arkestra Chamber - That Depends On What You Know: 2:3 The Crepescularium",
+      "year": "2001",
+      "label": "Trugroid",
+      "country": "US",
+      "discogs_id": 13894777,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/OgGfKL4ocXwrMa8c4eog5kti6GIlP5s2PyPd3Jr7CgE/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODk0/Nzc3LTE1NjM1MTg5/MzUtMjIxOC5wbmc.jpeg"
+    },
+    {
+      "artist": "Blue Montreux",
+      "title": "Candles",
+      "release_title": "Blue Montreux - Blue Montreux II",
+      "year": "1979",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 15647126,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/NJkF1KKfCMQdObk2w8_UilIxawij2X_6u_n6ZEOHJFs/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjQ3/MTI2LTE2OTYwODI4/MTUtNDExOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Les DeMerle",
+      "title": "Aquarius",
+      "release_title": "Les DeMerle - Spectrum",
+      "year": "1969",
+      "label": "United Artists Records",
+      "country": "US",
+      "discogs_id": 15665521,
+      "rating_avg": 4.91,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/-DDmzXxC_WGO2rO1Mgjm2x7BQ5ogc6mZAW3jqj_OrQg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjY1/NTIxLTE1OTU1MjQ5/MTktMzc3My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Don Grolnick & Michael Brecker",
+      "title": "Pools",
+      "release_title": "Don Grolnick Featuring Michael Brecker - Hearts And Numbers",
+      "year": "2010",
+      "label": "Art Of Life Records",
+      "country": "US",
+      "discogs_id": 5137270,
+      "rating_avg": 4.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/bUW-tn6wMSr0LHlc2XUjNhk8HqzHZGiBsbVEh3j9yLA/rs:fit/g:sm/q:90/h:288/w:288/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxMzcy/NzAtMTM4NTQ5NjIw/Ni0xMTExLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Esther Phillips",
+      "title": "Too Late To Worry, Too Blue To Cry",
+      "release_title": "Esther Phillips - Too Late To Worry, Too Blue To Cry / I'm In The Mood For Love",
+      "year": "1969",
+      "label": "Roulette",
+      "country": "US",
+      "discogs_id": 4515839,
+      "rating_avg": 4.33,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/XjhDw4xWVtFkVzGg4hUUBjmfnPwmDR5uDy7lLomrhgQ/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTU4/MzktMTM4NTgxMjMw/MS04NDU1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nando Michelin Quintet & Jerry Bergonzi",
+      "title": "Sergio's Magic Touch",
+      "release_title": "Nando Michelin Quintet Featuring Jerry Bergonzi - Common Grounds",
+      "year": "1997",
+      "label": "Brownstone Recordings",
+      "country": "US",
+      "discogs_id": 6010271,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/DuIEkQqyByTf1e0qn4_sG320o81kYRv6m-zuq5WR2v0/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMTAy/NzEtMTYyOTg0OTQ1/MS0yNDA5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Burnt Sugar The Arkestra Chamber",
+      "title": "Fubraction",
+      "release_title": "Burnt Sugar The Arkestra Chamber - That Depends On What You Know: 2:3 The Crepescularium",
+      "year": "2001",
+      "label": "Trugroid",
+      "country": "US",
+      "discogs_id": 13894777,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/OgGfKL4ocXwrMa8c4eog5kti6GIlP5s2PyPd3Jr7CgE/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzODk0/Nzc3LTE1NjM1MTg5/MzUtMjIxOC5wbmc.jpeg"
+    },
+    {
+      "artist": "Nicole Mitchell",
+      "title": "Momentum",
+      "release_title": "Nicole Mitchell - Awakening",
+      "year": "2011",
+      "label": "Delmark Records",
+      "country": "US",
+      "discogs_id": 11970032,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/QymPWHXtjF_WtfuZDDww3kyR6CdE6_C1XuSfnjBJkIs/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTcw/MDMyLTE1MjU3MTg5/NDAtMjQ5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Esther Phillips",
+      "title": "I'm In The Mood For Love",
+      "release_title": "Esther Phillips - Too Late To Worry, Too Blue To Cry / I'm In The Mood For Love",
+      "year": "1969",
+      "label": "Roulette",
+      "country": "US",
+      "discogs_id": 4515839,
+      "rating_avg": 4.33,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/XjhDw4xWVtFkVzGg4hUUBjmfnPwmDR5uDy7lLomrhgQ/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MTU4/MzktMTM4NTgxMjMw/MS04NDU1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rusty Bryant",
+      "title": "Soul Liberation",
+      "release_title": "Rusty Bryant - Soul Liberation",
+      "year": "1970",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 23566457,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/Tj3Y4Dse1tn-gWRGUgipC_aZwpnTtWsgzGhuD4da7uQ/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTY2/NDU3LTE2NTUxNjQ0/ODctMjU4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Johnny Lytle",
+      "title": "Melinda",
+      "release_title": "Johnny Lytle - Happy Ground",
+      "year": "1991",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 1847663,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/6K1L7J3lOOuFpIJ5AZZJeWDgOFruYndXyW9Gw6TwuUQ/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NDc2/NjMtMTI0ODI4MDkz/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Water Shed 5tet",
+      "title": "Blue Rider",
+      "release_title": "Water Shed 5tet - Circuit Breaker",
+      "year": "1999",
+      "label": "Tautology",
+      "country": "US",
+      "discogs_id": 13378868,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/jXLljN41qICDUvl4q8ZoUFn-4Tp2GDC33e2nKCWIwtk/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzc4/ODY4LTE1NTMwODkx/NTItNDY4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "World's Experience Orchestra",
+      "title": "Rain",
+      "release_title": "Worlds'* - As Time Flows On",
+      "year": "2021",
+      "label": "World Productions",
+      "country": "US",
+      "discogs_id": 20700757,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/6e1723e9e10961e0d30cf8cc812abf9f3f3c1f43/images/spacer.gif"
+    },
+    {
+      "artist": "Nando Michelin Quintet & Jerry Bergonzi",
+      "title": "Minas Gerais",
+      "release_title": "Nando Michelin Quintet Featuring Jerry Bergonzi - Common Grounds",
+      "year": "1997",
+      "label": "Brownstone Recordings",
+      "country": "US",
+      "discogs_id": 6010271,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/DuIEkQqyByTf1e0qn4_sG320o81kYRv6m-zuq5WR2v0/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMTAy/NzEtMTYyOTg0OTQ1/MS0yNDA5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nicole Mitchell",
+      "title": "Center Of The Earth",
+      "release_title": "Nicole Mitchell - Awakening",
+      "year": "2011",
+      "label": "Delmark Records",
+      "country": "US",
+      "discogs_id": 11970032,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/QymPWHXtjF_WtfuZDDww3kyR6CdE6_C1XuSfnjBJkIs/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTcw/MDMyLTE1MjU3MTg5/NDAtMjQ5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Blue Montreux",
+      "title": "A Funky Waltz",
+      "release_title": "Blue Montreux - Blue Montreux II",
+      "year": "1979",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 15647126,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/NJkF1KKfCMQdObk2w8_UilIxawij2X_6u_n6ZEOHJFs/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjQ3/MTI2LTE2OTYwODI4/MTUtNDExOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Les DeMerle",
+      "title": "A Day In The Life",
+      "release_title": "Les DeMerle - Spectrum",
+      "year": "1969",
+      "label": "United Artists Records",
+      "country": "US",
+      "discogs_id": 15665521,
+      "rating_avg": 4.91,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/-DDmzXxC_WGO2rO1Mgjm2x7BQ5ogc6mZAW3jqj_OrQg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjY1/NTIxLTE1OTU1MjQ5/MTktMzc3My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Nicole Mitchell",
+      "title": "There",
+      "release_title": "Nicole Mitchell - Awakening",
+      "year": "2011",
+      "label": "Delmark Records",
+      "country": "US",
+      "discogs_id": 11970032,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/QymPWHXtjF_WtfuZDDww3kyR6CdE6_C1XuSfnjBJkIs/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTcw/MDMyLTE1MjU3MTg5/NDAtMjQ5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Nicole Mitchell",
+      "title": "F.O.C.",
+      "release_title": "Nicole Mitchell - Awakening",
+      "year": "2011",
+      "label": "Delmark Records",
+      "country": "US",
+      "discogs_id": 11970032,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/QymPWHXtjF_WtfuZDDww3kyR6CdE6_C1XuSfnjBJkIs/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTcw/MDMyLTE1MjU3MTg5/NDAtMjQ5NS5qcGVn.jpeg"
+    }
+  ]
+}
