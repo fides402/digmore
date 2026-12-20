@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "John Klemmer",
+      "title": "Prelude I",
+      "release_title": "John Klemmer - Waterfalls",
+      "year": "1980",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 1434052,
+      "rating_avg": 4.16,
+      "rating_count": 19,
+      "cover_image": "https://i.discogs.com/eSv8Vn7eu8Re9cX654duB50h5wTsJ9rATp2Sr8kwVJE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzQw/NTItMTIxOTM5MTYy/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Monty Alexander",
+      "title": "You Are The Sunshine Of My Life",
+      "release_title": "Monty Alexander - Love And Sunshine",
+      "year": "1975",
+      "label": "MPS Records",
+      "country": "US",
+      "discogs_id": 2301107,
+      "rating_avg": 3.95,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/_0BA4fPtWxZpE2H24XSg3KcBJd7M3zAaOzF9EpxpCgE/rs:fit/g:sm/q:90/h:450/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDEx/MDctMTU2NzQ3NzI0/MS04NTQ5LnBuZw.jpeg"
+    },
+    {
+      "artist": "Hubert Laws",
+      "title": "Love Gets Better",
+      "release_title": "Hubert Laws - Love Gets Better",
+      "year": "1978",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 3976396,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/wrJeA37SHwh9-4ZPz1S05TTQolcs5F7TW7OR-5btBro/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzYz/OTYtMTUzNTgyODI0/MS0yOTc0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Doc Severinsen & National Philharmonic Orchestra",
+      "title": "How Did We Get This Far?",
+      "release_title": "Doc Severinsen With The National Philharmonic Orchestra Of London* - London Sessions",
+      "year": "1980",
+      "label": "Firstline Records",
+      "country": "US",
+      "discogs_id": 12676478,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/dZVti_0QEWlK14-BXZaa403DWFj40HzuQwmWBQ2Dn8s/rs:fit/g:sm/q:90/h:600/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjc2/NDc4LTE1Mzk4NTk1/NDYtNjU0Mi5wbmc.jpeg"
+    },
+    {
+      "artist": "Dick Bauerle Group",
+      "title": "Marcia",
+      "release_title": "The Dick Bauerle Group* - ...Measure For Measure",
+      "year": "1989",
+      "label": "Atlantic Jazz",
+      "country": "US",
+      "discogs_id": 3501518,
+      "rating_avg": 4.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/if36NSJb2s8ZsMBm_bjITXbJb4cJtHU_yqNrzMacoZM/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDE1/MTgtMTY3NjEyNDE3/MC03MDkyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Doc Severinsen & National Philharmonic Orchestra",
+      "title": "Do You Think I'm Sexy?",
+      "release_title": "Doc Severinsen With The National Philharmonic Orchestra Of London* - London Sessions",
+      "year": "1980",
+      "label": "Firstline Records",
+      "country": "US",
+      "discogs_id": 12676478,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/dZVti_0QEWlK14-BXZaa403DWFj40HzuQwmWBQ2Dn8s/rs:fit/g:sm/q:90/h:600/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjc2/NDc4LTE1Mzk4NTk1/NDYtNjU0Mi5wbmc.jpeg"
+    },
+    {
+      "artist": "World's Experience Orchestra",
+      "title": "Rain",
+      "release_title": "World's Experience Orchestra - As Time Flows On",
+      "year": "2017",
+      "label": "Now-Again Records",
+      "country": "US",
+      "discogs_id": 11057892,
+      "rating_avg": 4.53,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/uOnfxp143YYydE1nGqyQ8Ydco_L-8_WSq2BP7_d3GeY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDU3/ODkyLTE1ODkzOTc5/MDMtNzU3MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lenny Williams",
+      "title": "Love Came And Rescued Me",
+      "release_title": "Lenny Williams - Spark Of Love",
+      "year": "1978",
+      "label": "ABC Records",
+      "country": "US",
+      "discogs_id": 4219987,
+      "rating_avg": 3.9,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/VIrwXBwcDfXZ-rQ5bQN84w7ybmyFAuomu7hgoa639As/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTk5/ODctMTM1ODg5MjUz/Ni00MzgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dick Bauerle Group",
+      "title": "Just A Minute",
+      "release_title": "The Dick Bauerle Group* - ...Measure For Measure",
+      "year": "1989",
+      "label": "Atlantic Jazz",
+      "country": "US",
+      "discogs_id": 3501518,
+      "rating_avg": 4.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/if36NSJb2s8ZsMBm_bjITXbJb4cJtHU_yqNrzMacoZM/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDE1/MTgtMTY3NjEyNDE3/MC03MDkyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rinder & Lewis",
+      "title": "Love Potion #9",
+      "release_title": "Rinder & Lewis - Willie And The Hand Jive",
+      "year": "1979",
+      "label": "AVI Records",
+      "country": "US",
+      "discogs_id": 1440640,
+      "rating_avg": 4.61,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/F4ErB7waxw7bBFuhnYZuFMXrLS6SB0jUWWa1kQEYeSo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDA2/NDAtMTMxODYwODcz/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "B.D. Lenz",
+      "title": "Another Brick In The Wall (Pt. 2)",
+      "release_title": "B.D. Lenz - Five & Live",
+      "year": "2010",
+      "label": "Bdlenz Music",
+      "country": "US",
+      "discogs_id": 7282533,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/51dqF_4vkYG2OueqwhWZfJxG-PZPKXjPXEDwdgX4Vy8/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyODI1/MzMtMTUxMzkwOTAw/NS0xMTE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Monty Alexander",
+      "title": "Feel Like Making Love",
+      "release_title": "Monty Alexander - Love And Sunshine",
+      "year": "1975",
+      "label": "MPS Records",
+      "country": "US",
+      "discogs_id": 2301107,
+      "rating_avg": 3.95,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/_0BA4fPtWxZpE2H24XSg3KcBJd7M3zAaOzF9EpxpCgE/rs:fit/g:sm/q:90/h:450/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDEx/MDctMTU2NzQ3NzI0/MS04NTQ5LnBuZw.jpeg"
+    },
+    {
+      "artist": "Monty Alexander",
+      "title": "Now Is The Time",
+      "release_title": "Monty Alexander - Love And Sunshine",
+      "year": "1975",
+      "label": "MPS Records",
+      "country": "US",
+      "discogs_id": 2301107,
+      "rating_avg": 3.95,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/_0BA4fPtWxZpE2H24XSg3KcBJd7M3zAaOzF9EpxpCgE/rs:fit/g:sm/q:90/h:450/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDEx/MDctMTU2NzQ3NzI0/MS04NTQ5LnBuZw.jpeg"
+    },
+    {
+      "artist": "Jimmy \"Bo\" Horne",
+      "title": "You Get Me Hot",
+      "release_title": "Jimmy \"Bo\" Horne - Goin' Home For Love",
+      "year": "1979",
+      "label": "Sunshine Sound",
+      "country": "US",
+      "discogs_id": 6401478,
+      "rating_avg": 4.4,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/_n42ruBKnkTBxdgyH_rKXqmtB5V3lrV6YJQY5GfZtSU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDE0/NzgtMTQxODMzMDcy/Mi04ODgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bevin Turnbull",
+      "title": "Headstrong",
+      "release_title": "Bevin Turnbull - Now!",
+      "year": "1989",
+      "label": "Turn-Tay-Bull Enterprises",
+      "country": "US",
+      "discogs_id": 28869568,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/3mwEDBN-Nmk7JSCPGjIbDHFj_HC2HjzpKGkAAm3AOsg/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODY5/NTY4LTE2OTk3NTA5/MDAtMTc0Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Doc Severinsen & National Philharmonic Orchestra",
+      "title": "I'll Never Love This Way Again",
+      "release_title": "Doc Severinsen With The National Philharmonic Orchestra Of London* - London Sessions",
+      "year": "1980",
+      "label": "Firstline Records",
+      "country": "US",
+      "discogs_id": 12676478,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/dZVti_0QEWlK14-BXZaa403DWFj40HzuQwmWBQ2Dn8s/rs:fit/g:sm/q:90/h:600/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjc2/NDc4LTE1Mzk4NTk1/NDYtNjU0Mi5wbmc.jpeg"
+    },
+    {
+      "artist": "John Klemmer",
+      "title": "Centrifugal Force",
+      "release_title": "John Klemmer - Waterfalls",
+      "year": "1980",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 1434052,
+      "rating_avg": 4.16,
+      "rating_count": 19,
+      "cover_image": "https://i.discogs.com/eSv8Vn7eu8Re9cX654duB50h5wTsJ9rATp2Sr8kwVJE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzQw/NTItMTIxOTM5MTYy/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lenny Williams",
+      "title": "I Still Reach Out",
+      "release_title": "Lenny Williams - Spark Of Love",
+      "year": "1978",
+      "label": "ABC Records",
+      "country": "US",
+      "discogs_id": 4219987,
+      "rating_avg": 3.9,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/VIrwXBwcDfXZ-rQ5bQN84w7ybmyFAuomu7hgoa639As/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTk5/ODctMTM1ODg5MjUz/Ni00MzgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lenny Williams",
+      "title": "Half Past Love",
+      "release_title": "Lenny Williams - Spark Of Love",
+      "year": "1978",
+      "label": "ABC Records",
+      "country": "US",
+      "discogs_id": 4219987,
+      "rating_avg": 3.9,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/VIrwXBwcDfXZ-rQ5bQN84w7ybmyFAuomu7hgoa639As/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTk5/ODctMTM1ODg5MjUz/Ni00MzgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Klemmer",
+      "title": "Utopia: Man's Dream, Part 2",
+      "release_title": "John Klemmer - Waterfalls",
+      "year": "1980",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 1434052,
+      "rating_avg": 4.16,
+      "rating_count": 19,
+      "cover_image": "https://i.discogs.com/eSv8Vn7eu8Re9cX654duB50h5wTsJ9rATp2Sr8kwVJE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzQw/NTItMTIxOTM5MTYy/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "BK Groove",
+      "title": "Call",
+      "release_title": "Billy Kilson's B.K. Groove* - Pots & Pans",
+      "year": "2006",
+      "label": "Arintha Star",
+      "country": "US",
+      "discogs_id": 9697071,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/dZqVoheDpAUy9qMVdlxFzdiRG46hky7bI1Gd9lofCOg/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2OTcw/NzEtMTQ4NDkzOTE4/OS01NTQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bevin Turnbull",
+      "title": "Nightlife",
+      "release_title": "Bevin Turnbull - Now!",
+      "year": "1989",
+      "label": "Turn-Tay-Bull Enterprises",
+      "country": "US",
+      "discogs_id": 28869568,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/3mwEDBN-Nmk7JSCPGjIbDHFj_HC2HjzpKGkAAm3AOsg/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODY5/NTY4LTE2OTk3NTA5/MDAtMTc0Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bevin Turnbull",
+      "title": "Song For My Father",
+      "release_title": "Bevin Turnbull - Now!",
+      "year": "1989",
+      "label": "Turn-Tay-Bull Enterprises",
+      "country": "US",
+      "discogs_id": 28869568,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/3mwEDBN-Nmk7JSCPGjIbDHFj_HC2HjzpKGkAAm3AOsg/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4ODY5/NTY4LTE2OTk3NTA5/MDAtMTc0Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "BK Groove",
+      "title": "Nuevo \"Dingwalls\"",
+      "release_title": "Billy Kilson's B.K. Groove* - Pots & Pans",
+      "year": "2006",
+      "label": "Arintha Star",
+      "country": "US",
+      "discogs_id": 9697071,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/dZqVoheDpAUy9qMVdlxFzdiRG46hky7bI1Gd9lofCOg/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2OTcw/NzEtMTQ4NDkzOTE4/OS01NTQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jon Wite Group",
+      "title": "Autumn Leaves  (Long Version)",
+      "release_title": "Jon-Wite Group* - Autumn Leaves",
+      "year": "1975",
+      "label": "Cenpro Records",
+      "country": "US",
+      "discogs_id": 5613198,
+      "rating_avg": 4.2,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/1Vdy_4KRAWq3Ch896UPoRsWpmOFJCNqJDEemOOknfZE/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2MTMx/OTgtMTM5Nzk5OTUx/MC0yNTE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Trammps",
+      "title": "People Of The World, Rise",
+      "release_title": "The Trammps - The Trammps III",
+      "year": "1977",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 5995631,
+      "rating_avg": 4.14,
+      "rating_count": 35,
+      "cover_image": "https://i.discogs.com/KN4FZIs_s75eYr5sXqM9KVlWp4RXdwjmVSVxzvwU4zI/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5OTU2/MzEtMTQwODM4MTI2/Ny01OTgyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jimmy \"Bo\" Horne",
+      "title": "I Get Lifted",
+      "release_title": "Jimmy \"Bo\" Horne - Goin' Home For Love",
+      "year": "1979",
+      "label": "Sunshine Sound",
+      "country": "US",
+      "discogs_id": 6401478,
+      "rating_avg": 4.4,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/_n42ruBKnkTBxdgyH_rKXqmtB5V3lrV6YJQY5GfZtSU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDE0/NzgtMTQxODMzMDcy/Mi04ODgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Klemmer",
+      "title": "There's Some Light Ahead",
+      "release_title": "John Klemmer - Waterfalls",
+      "year": "1980",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 1434052,
+      "rating_avg": 4.16,
+      "rating_count": 19,
+      "cover_image": "https://i.discogs.com/eSv8Vn7eu8Re9cX654duB50h5wTsJ9rATp2Sr8kwVJE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzQw/NTItMTIxOTM5MTYy/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Grover Washington, Jr.",
+      "title": "Summer Song",
+      "release_title": "Grover Washington, Jr. - At His Best",
+      "year": "1985",
+      "label": "Motown",
+      "country": "US",
+      "discogs_id": 9295911,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/JWDZ1ATWUvZr3pI6rDww8MqhfhZellr24kw3I7vt__Q/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyOTU5/MTEtMTQ3OTY3NTM5/Ni02MzkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lenny Williams",
+      "title": "You Got Me Running",
+      "release_title": "Lenny Williams - Spark Of Love",
+      "year": "1978",
+      "label": "ABC Records",
+      "country": "US",
+      "discogs_id": 4219987,
+      "rating_avg": 3.9,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/VIrwXBwcDfXZ-rQ5bQN84w7ybmyFAuomu7hgoa639As/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyMTk5/ODctMTM1ODg5MjUz/Ni00MzgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dick Bauerle Group",
+      "title": "Esprit",
+      "release_title": "The Dick Bauerle Group* - ...Measure For Measure",
+      "year": "1989",
+      "label": "Atlantic Jazz",
+      "country": "US",
+      "discogs_id": 3501518,
+      "rating_avg": 4.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/if36NSJb2s8ZsMBm_bjITXbJb4cJtHU_yqNrzMacoZM/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDE1/MTgtMTY3NjEyNDE3/MC03MDkyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lonnie Liston Smith",
+      "title": "Give Peace A Chance (Make Love Not War)",
+      "release_title": "Lonnie Liston Smith - Give Peace A Chance (Make Love Not War)",
+      "year": "1980",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 5996812,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/4PI68H5YOQr2HpKSNwgKatKyxF9n8pMIflN_Hp1VQbQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5OTY4/MTItMTQwODM5MTE2/MS0zNzU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nate Calhoun",
+      "title": "Funktown",
+      "release_title": "Nate Calhoun - Funktown ",
+      "year": "1979",
+      "label": "Glades",
+      "country": "US",
+      "discogs_id": 1791818,
+      "rating_avg": 4.68,
+      "rating_count": 44,
+      "cover_image": "https://i.discogs.com/VzGzTNOCCcY12B2oxNw2KwB56JWladc6SQ78ArhCdqk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3OTE4/MTgtMTI0NTI0Njg5/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "World's Experience Orchestra",
+      "title": "To Do Nothing",
+      "release_title": "World's Experience Orchestra - As Time Flows On",
+      "year": "2017",
+      "label": "Now-Again Records",
+      "country": "US",
+      "discogs_id": 11057892,
+      "rating_avg": 4.53,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/uOnfxp143YYydE1nGqyQ8Ydco_L-8_WSq2BP7_d3GeY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDU3/ODkyLTE1ODkzOTc5/MDMtNzU3MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Grover Washington, Jr.",
+      "title": "Masterpiece",
+      "release_title": "Grover Washington, Jr. - At His Best",
+      "year": "1985",
+      "label": "Motown",
+      "country": "US",
+      "discogs_id": 9295911,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/JWDZ1ATWUvZr3pI6rDww8MqhfhZellr24kw3I7vt__Q/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyOTU5/MTEtMTQ3OTY3NTM5/Ni02MzkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dick Bauerle Group",
+      "title": "The Bottom Line",
+      "release_title": "The Dick Bauerle Group* - ...Measure For Measure",
+      "year": "1989",
+      "label": "Atlantic Jazz",
+      "country": "US",
+      "discogs_id": 3501518,
+      "rating_avg": 4.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/if36NSJb2s8ZsMBm_bjITXbJb4cJtHU_yqNrzMacoZM/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDE1/MTgtMTY3NjEyNDE3/MC03MDkyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Trammps",
+      "title": "Life Ain't Been Easy",
+      "release_title": "The Trammps - The Trammps III",
+      "year": "1977",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 5995631,
+      "rating_avg": 4.14,
+      "rating_count": 35,
+      "cover_image": "https://i.discogs.com/KN4FZIs_s75eYr5sXqM9KVlWp4RXdwjmVSVxzvwU4zI/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5OTU2/MzEtMTQwODM4MTI2/Ny01OTgyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "World's Experience Orchestra",
+      "title": "The Mind",
+      "release_title": "World's Experience Orchestra - As Time Flows On",
+      "year": "2017",
+      "label": "Now-Again Records",
+      "country": "US",
+      "discogs_id": 11057892,
+      "rating_avg": 4.53,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/uOnfxp143YYydE1nGqyQ8Ydco_L-8_WSq2BP7_d3GeY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDU3/ODkyLTE1ODkzOTc5/MDMtNzU3MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "B.D. Lenz",
+      "title": "Juxtaposition",
+      "release_title": "B.D. Lenz - Five & Live",
+      "year": "2010",
+      "label": "Bdlenz Music",
+      "country": "US",
+      "discogs_id": 7282533,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/51dqF_4vkYG2OueqwhWZfJxG-PZPKXjPXEDwdgX4Vy8/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyODI1/MzMtMTUxMzkwOTAw/NS0xMTE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "BK Groove",
+      "title": "Rabbit Kat",
+      "release_title": "Billy Kilson's B.K. Groove* - Pots & Pans",
+      "year": "2006",
+      "label": "Arintha Star",
+      "country": "US",
+      "discogs_id": 9697071,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/dZqVoheDpAUy9qMVdlxFzdiRG46hky7bI1Gd9lofCOg/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2OTcw/NzEtMTQ4NDkzOTE4/OS01NTQ4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "B.D. Lenz",
+      "title": "Fi'Fo'",
+      "release_title": "B.D. Lenz - Five & Live",
+      "year": "2010",
+      "label": "Bdlenz Music",
+      "country": "US",
+      "discogs_id": 7282533,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/51dqF_4vkYG2OueqwhWZfJxG-PZPKXjPXEDwdgX4Vy8/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyODI1/MzMtMTUxMzkwOTAw/NS0xMTE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Trammps",
+      "title": "I'm So Glad You Came Along",
+      "release_title": "The Trammps - The Trammps III",
+      "year": "1977",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 5995631,
+      "rating_avg": 4.14,
+      "rating_count": 35,
+      "cover_image": "https://i.discogs.com/KN4FZIs_s75eYr5sXqM9KVlWp4RXdwjmVSVxzvwU4zI/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5OTU2/MzEtMTQwODM4MTI2/Ny01OTgyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jimmy \"Bo\" Horne",
+      "title": "Without You",
+      "release_title": "Jimmy \"Bo\" Horne - Goin' Home For Love",
+      "year": "1979",
+      "label": "Sunshine Sound",
+      "country": "US",
+      "discogs_id": 6401478,
+      "rating_avg": 4.4,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/_n42ruBKnkTBxdgyH_rKXqmtB5V3lrV6YJQY5GfZtSU/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MDE0/NzgtMTQxODMzMDcy/Mi04ODgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "B.D. Lenz",
+      "title": "Brother, You Will Know",
+      "release_title": "B.D. Lenz - Five & Live",
+      "year": "2010",
+      "label": "Bdlenz Music",
+      "country": "US",
+      "discogs_id": 7282533,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/51dqF_4vkYG2OueqwhWZfJxG-PZPKXjPXEDwdgX4Vy8/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyODI1/MzMtMTUxMzkwOTAw/NS0xMTE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rinder & Lewis",
+      "title": "Willie And The Hand Jive",
+      "release_title": "Rinder & Lewis - Willie And The Hand Jive",
+      "year": "1979",
+      "label": "AVI Records",
+      "country": "US",
+      "discogs_id": 1440640,
+      "rating_avg": 4.61,
+      "rating_count": 28,
+      "cover_image": "https://i.discogs.com/F4ErB7waxw7bBFuhnYZuFMXrLS6SB0jUWWa1kQEYeSo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDA2/NDAtMTMxODYwODcz/NC5qcGVn.jpeg"
+    }
+  ]
+}
