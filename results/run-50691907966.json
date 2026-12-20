@@ -1,0 +1,398 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-0",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": ""
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1970,
+    "year_to": 2016,
+    "target": 10,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": false,
+    "coverage": {
+      "artists_asked": 40,
+      "artists_found": 37,
+      "fresh_lookups": 0,
+      "styles_considered": 108
+    }
+  },
+  "results": [
+    {
+      "artist": "Victor Wooten",
+      "title": "Norwegian Wood",
+      "release_title": "Victor Wooten - What Did He Say?",
+      "year": "2011",
+      "label": "Vix Records",
+      "country": "US",
+      "discogs_id": 17469991,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/DuMnOjXSVffG8VUu84k_qkaiWZ8iDcgy9rTmPZC7y_c/rs:fit/g:sm/q:90/h:546/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDY5/OTkxLTE2MTM2Mzcx/NjctNjI4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Larry Carlton",
+      "title": "Put It Where You Want It (Extended Version)",
+      "release_title": "Larry Carlton - Deep Into It",
+      "year": "2001",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 6848557,
+      "rating_avg": 4.11,
+      "rating_count": 27,
+      "cover_image": "https://i.discogs.com/PcWJf_772mSSsRzPMuLUObWfpHMR7LG0glO6bwRuloo/rs:fit/g:sm/q:90/h:492/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NDg1/NTctMTQyNzkwODkz/MC05Nzg1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Spyro Gyra",
+      "title": "Percolator",
+      "release_title": "Spyro Gyra - Percolator",
+      "year": "1980",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 14360928,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/YG0kgvF7Tyeo4VrjxDzdQ5onwemJQBR0i7Fphy_ceE0/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzYw/OTI4LTE1NzI5Njc2/MzgtMTkxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Victor Wooten",
+      "title": "A Chance",
+      "release_title": "Victor Wooten - What Did He Say?",
+      "year": "2011",
+      "label": "Vix Records",
+      "country": "US",
+      "discogs_id": 17469991,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/DuMnOjXSVffG8VUu84k_qkaiWZ8iDcgy9rTmPZC7y_c/rs:fit/g:sm/q:90/h:546/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDY5/OTkxLTE2MTM2Mzcx/NjctNjI4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Miles Davis & John Coltrane",
+      "title": "Introduction By Willis Conover",
+      "release_title": "Miles Davis & John Coltrane - The Complete Columbia Recordings 1955-1961",
+      "year": "2000",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 7906327,
+      "rating_avg": 4.62,
+      "rating_count": 34,
+      "cover_image": "https://i.discogs.com/DazezR4CFJw_zPMt3T2uLz67uUeNhD3458NJGPHdobk/rs:fit/g:sm/q:90/h:519/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5MDYz/MjctMTQ1MTM4ODE5/OC03NTYyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jeff Tyzik",
+      "title": "Prophecy",
+      "release_title": "Tyzik* - Prophecy",
+      "year": "1981",
+      "label": "Capitol Records",
+      "country": "US",
+      "discogs_id": 9502116,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/xCvgWH3Tzxi5qOvmFdYboJmJpvoPZOTRsQlQRZzYjd4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk1MDIx/MTYtMTQ4MTY4MjM3/Mi00NjQ2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jimmy McGriff",
+      "title": "Groove Alley",
+      "release_title": "Jimmy McGriff - Black Pearl / Groove Alley",
+      "year": "1971",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 11380511,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/TPJDg73VnVIyjyhHEMIpHZngGYC-HYK2o7S3gmzrx5c/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzgw/NTExLTE1MTUyNzY4/MTQtNjA5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Karen Mantler And Her Cat Arnold",
+      "title": "Au Lait",
+      "release_title": "Karen Mantler And Her Cat Arnold - Get The Flu",
+      "year": "1990",
+      "label": "PolyGram",
+      "country": "US",
+      "discogs_id": 27459756,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/bENac0rDOKRabevnQw-mlqr8EqGOXAWiQ-_-4LkbbxA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDU5/NzU2LTE2ODc0NDcx/OTYtMTEwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Larry Carlton",
+      "title": "On Solid Ground",
+      "release_title": "Larry Carlton - On Solid Ground",
+      "year": "1989",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 1101868,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/ORmVZs1rTThIoBxGIIWkNigAIM2F4WRXM3O0dcbXUnI/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDE4/NjgtMTE5MjEyODgy/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ben Webster",
+      "title": "Teach Me Tonight",
+      "release_title": "Ben Webster - Stormy Weather",
+      "year": "2012",
+      "label": "ORG Music",
+      "country": "US",
+      "discogs_id": 5011162,
+      "rating_avg": 4.6,
+      "rating_count": 35,
+      "cover_image": "https://i.discogs.com/mbB4O74TLiSsFHs8_nWNBWWwpGsa3z1r7OSuXUpatVg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTEx/NjItMTYyNTQ4Mzkw/NC02MzI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Phil Woods Quintet",
+      "title": "Last Night When We Were Young",
+      "release_title": "The Phil Woods Quintet - Song For Sisyphus",
+      "year": "1978",
+      "label": "Century Records",
+      "country": "US",
+      "discogs_id": 7054952,
+      "rating_avg": 4.43,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/jt29NGa5HCiWCiUtKbxF1zJo70CaL7Nh1dQ0yOd0tZw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTQ5/NTItMTcxMzU2NjYy/MC03MjIzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bruce Eskovitz",
+      "title": "Breakthrough",
+      "release_title": "Bruce Eskovitz - Bruce Eskovitz",
+      "year": "1990",
+      "label": "Cexton Records",
+      "country": "US",
+      "discogs_id": 14633939,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/xSP6OzB2bntTd-UbzkgXLGXehHP4brQsruaAwfTAvCQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NjMz/OTM5LTE1Nzg1OTQz/MTctNTAzMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dave Grusin & Don Grusin",
+      "title": "Good Ol' Boys",
+      "release_title": "Dave Grusin, Don Grusin - Sticks And Stones",
+      "year": "1988",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 8882717,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/4WUCtvYUpC01vBbOoQt6NWGyIZqZxW48U4WNVcn6F64/rs:fit/g:sm/q:90/h:600/w:371/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4ODI3/MTctMTQ3MDc0MTc4/My0zOTE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ben Webster",
+      "title": "Our Love Is Here To Stay",
+      "release_title": "Ben Webster - Stormy Weather",
+      "year": "2012",
+      "label": "ORG Music",
+      "country": "US",
+      "discogs_id": 5011162,
+      "rating_avg": 4.6,
+      "rating_count": 35,
+      "cover_image": "https://i.discogs.com/mbB4O74TLiSsFHs8_nWNBWWwpGsa3z1r7OSuXUpatVg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTEx/NjItMTYyNTQ4Mzkw/NC02MzI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bob Belden",
+      "title": "Kiss",
+      "release_title": "Bob Belden - When Doves Cry: The Music Of Prince",
+      "year": "1994",
+      "label": "Metro Blue",
+      "country": "US",
+      "discogs_id": 11884161,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/6e1723e9e10961e0d30cf8cc812abf9f3f3c1f43/images/spacer.gif"
+    },
+    {
+      "artist": "Karen Mantler And Her Cat Arnold",
+      "title": "Call A Doctor",
+      "release_title": "Karen Mantler And Her Cat Arnold - Get The Flu",
+      "year": "1990",
+      "label": "PolyGram",
+      "country": "US",
+      "discogs_id": 27459756,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/bENac0rDOKRabevnQw-mlqr8EqGOXAWiQ-_-4LkbbxA/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDU5/NzU2LTE2ODc0NDcx/OTYtMTEwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jimmy McGriff",
+      "title": "Black Pearl",
+      "release_title": "Jimmy McGriff - Black Pearl / Groove Alley",
+      "year": "1971",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 11380511,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/TPJDg73VnVIyjyhHEMIpHZngGYC-HYK2o7S3gmzrx5c/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMzgw/NTExLTE1MTUyNzY4/MTQtNjA5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ben Webster",
+      "title": "My Romance",
+      "release_title": "Ben Webster - Stormy Weather",
+      "year": "2012",
+      "label": "ORG Music",
+      "country": "US",
+      "discogs_id": 5011162,
+      "rating_avg": 4.6,
+      "rating_count": 35,
+      "cover_image": "https://i.discogs.com/mbB4O74TLiSsFHs8_nWNBWWwpGsa3z1r7OSuXUpatVg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwMTEx/NjItMTYyNTQ4Mzkw/NC02MzI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Richard \"Groove\" Holmes",
+      "title": "Caravan",
+      "release_title": "Groove Holmes* - I've Got Love For You ",
+      "year": "1976",
+      "label": "Flying Dutchman",
+      "country": "US",
+      "discogs_id": 16128559,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/pSqxGzujJPTJDs98nd5R_5TyP5NzM6gpx-Je6ebETP4/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTI4/NTU5LTE2MDU5OTM0/MDItODIwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dave Grusin & Don Grusin",
+      "title": "River Song",
+      "release_title": "Dave Grusin, Don Grusin - Sticks And Stones",
+      "year": "1988",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 8882717,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/4WUCtvYUpC01vBbOoQt6NWGyIZqZxW48U4WNVcn6F64/rs:fit/g:sm/q:90/h:600/w:371/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4ODI3/MTctMTQ3MDc0MTc4/My0zOTE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Harold Ousley",
+      "title": "Look To The Sky",
+      "release_title": "Harold Ousley - That's When We Thought Of Love",
+      "year": "1986",
+      "label": "J's Way Records",
+      "country": "US",
+      "discogs_id": 2902650,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/BD79-c5E3CIEa-iEDB2SPyCVkbX-9TyTmoILfynQhF0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDI2/NTAtMTMwNjQ2NDIw/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kenny Burrell",
+      "title": "Caravan",
+      "release_title": "Kenny Burrell - Blue Lights (Volume 1)",
+      "year": "1975",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 7512090,
+      "rating_avg": 4.65,
+      "rating_count": 23,
+      "cover_image": "https://i.discogs.com/rNF8X6E0s-4JBgjU7mDbDTAn_IBhiFVNL6Q-63JVevI/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MTIw/OTAtMTQ0MzAxMTMy/OC02MDY3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Phil Woods Quintet",
+      "title": "Shaw Nuff",
+      "release_title": "The Phil Woods Quintet - Song For Sisyphus",
+      "year": "1978",
+      "label": "Century Records",
+      "country": "US",
+      "discogs_id": 7054952,
+      "rating_avg": 4.43,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/jt29NGa5HCiWCiUtKbxF1zJo70CaL7Nh1dQ0yOd0tZw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcwNTQ5/NTItMTcxMzU2NjYy/MC03MjIzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Harold Ousley",
+      "title": "That's When We Thought Of Love",
+      "release_title": "Harold Ousley - That's When We Thought Of Love",
+      "year": "1986",
+      "label": "J's Way Records",
+      "country": "US",
+      "discogs_id": 2902650,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/BD79-c5E3CIEa-iEDB2SPyCVkbX-9TyTmoILfynQhF0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDI2/NTAtMTMwNjQ2NDIw/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Larry Carlton",
+      "title": "Morning Magic",
+      "release_title": "Larry Carlton - Deep Into It",
+      "year": "2001",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 6848557,
+      "rating_avg": 4.11,
+      "rating_count": 27,
+      "cover_image": "https://i.discogs.com/PcWJf_772mSSsRzPMuLUObWfpHMR7LG0glO6bwRuloo/rs:fit/g:sm/q:90/h:492/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NDg1/NTctMTQyNzkwODkz/MC05Nzg1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Passport & Les McCann & Philip Catherine & Johnny Griffin & Buddy Guy & Pete York",
+      "title": "Ready For Takeoff (Part 1)",
+      "release_title": "Passport (2) And Les McCann, Philip Catherine, Johnny Griffin, Buddy Guy, Pete York - Doldinger Jubilee '75",
+      "year": "1975",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 34176871,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/NKR7_Gx5Wq7bec5GrRNPA3DteiOlriU7SHDSJtfxybA/rs:fit/g:sm/q:90/h:600/w:449/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MTc2/ODcxLTE3NDkwNjkz/NzUtMTI3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Passport & Les McCann & Philip Catherine & Johnny Griffin & Buddy Guy & Pete York",
+      "title": "Albatros Song (Part 1)",
+      "release_title": "Passport (2) And Les McCann, Philip Catherine, Johnny Griffin, Buddy Guy, Pete York - Doldinger Jubilee '75",
+      "year": "1975",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 34176871,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/NKR7_Gx5Wq7bec5GrRNPA3DteiOlriU7SHDSJtfxybA/rs:fit/g:sm/q:90/h:600/w:449/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MTc2/ODcxLTE3NDkwNjkz/NzUtMTI3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sonny Rollins",
+      "title": "Newk`s Fadeaway",
+      "release_title": "Sonny Rollins - Vintage Sessions",
+      "year": "1981",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 2094205,
+      "rating_avg": 4.05,
+      "rating_count": 19,
+      "cover_image": "https://i.discogs.com/sPrQdTRiD-goDRfiKuczk5npjrUlMkvFpTsoAXn8gwk/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwOTQy/MDUtMTQ1MjQxNzI5/Ny02MjA2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Richard \"Groove\" Holmes",
+      "title": "I've Got Love For You",
+      "release_title": "Groove Holmes* - I've Got Love For You ",
+      "year": "1976",
+      "label": "Flying Dutchman",
+      "country": "US",
+      "discogs_id": 16128559,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/pSqxGzujJPTJDs98nd5R_5TyP5NzM6gpx-Je6ebETP4/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MTI4/NTU5LTE2MDU5OTM0/MDItODIwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Victor Wooten",
+      "title": "What Did He Say?-Live",
+      "release_title": "Victor Wooten - What Did He Say?",
+      "year": "2011",
+      "label": "Vix Records",
+      "country": "US",
+      "discogs_id": 17469991,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/DuMnOjXSVffG8VUu84k_qkaiWZ8iDcgy9rTmPZC7y_c/rs:fit/g:sm/q:90/h:546/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NDY5/OTkxLTE2MTM2Mzcx/NjctNjI4NS5qcGVn.jpeg"
+    }
+  ]
+}
