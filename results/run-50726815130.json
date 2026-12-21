@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "The Philarmonics",
+      "title": "For Elise - Short Version",
+      "release_title": "The Philarmonics - For Elise",
+      "year": "1977",
+      "label": "Capricorn Records",
+      "country": "US",
+      "discogs_id": 7822554,
+      "rating_avg": 1.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/Kt55LYk7ee4nCk1DgeeWmL7y_q0Q0KeKQmDY-kyRt1s/rs:fit/g:sm/q:90/h:600/w:573/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4MjI1/NTQtMTQ0OTU4NjMx/OS0xNDc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Billy Preston",
+      "title": "It Will Come In Time",
+      "release_title": "Billy Preston - It Will Come In Time",
+      "year": "1979",
+      "label": "Motown",
+      "country": "US",
+      "discogs_id": 8012637,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ohRb7m4zn03kJtM60TJJZAfcFzvxzRsct_iMjRqYriA/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwMTI2/MzctMTQ1MzQ3NTk4/Ny04Njg5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Patti Austin",
+      "title": "In My Life",
+      "release_title": "Patti Austin - Say You Love Me",
+      "year": "1976",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 13146664,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/TwLI4W9PENV7uk6d2EOISRwTquJmhyppTtBrj6W-DJc/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTQ2/NjY0LTE1NDg4NzMy/MTktNDc2MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Patti Austin",
+      "title": "Say You Love Me",
+      "release_title": "Patti Austin - Say You Love Me",
+      "year": "1976",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 13146664,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/TwLI4W9PENV7uk6d2EOISRwTquJmhyppTtBrj6W-DJc/rs:fit/g:sm/q:90/h:600/w:591/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTQ2/NjY0LTE1NDg4NzMy/MTktNDc2MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Joe Henderson",
+      "title": "Boto",
+      "release_title": "Joe Henderson - Double Rainbow - The Music Of Carlos Jobim",
+      "year": "1996",
+      "label": "Jazz Heritage",
+      "country": "US",
+      "discogs_id": 15112962,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/6e1723e9e10961e0d30cf8cc812abf9f3f3c1f43/images/spacer.gif"
+    },
+    {
+      "artist": "Morelenbaum² / Sakamoto",
+      "title": "Bim Bom",
+      "release_title": "Morelenbaum² / Sakamoto - A Day In New York",
+      "year": "2003",
+      "label": "Sony Classical",
+      "country": "US",
+      "discogs_id": 485850,
+      "rating_avg": 4.2,
+      "rating_count": 25,
+      "cover_image": "https://i.discogs.com/zpK1y2YXPelhbcEfifJhYK0ei7MebIJYo2m3MBRpQCQ/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTg1/MC0xMTIyNTI4NzEw/LmpwZw.jpeg"
+    },
+    {
+      "artist": "Norman Connors",
+      "title": "Love From The Sun",
+      "release_title": "Norman Connors - Love From The Sun",
+      "year": "1976",
+      "label": "Buddah Records",
+      "country": "US",
+      "discogs_id": 18136177,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/-JmtINsjZUrSq5lN9ySoNX9tzg5RBw4vGIbUX-Qj1pk/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTM2/MTc3LTE2MTc0NjI1/NTYtMzYxNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Joe Henderson",
+      "title": "Passarim",
+      "release_title": "Joe Henderson - Double Rainbow - The Music Of Carlos Jobim",
+      "year": "1996",
+      "label": "Jazz Heritage",
+      "country": "US",
+      "discogs_id": 15112962,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/6e1723e9e10961e0d30cf8cc812abf9f3f3c1f43/images/spacer.gif"
+    },
+    {
+      "artist": "Shirley Horn",
+      "title": "Once I Loved",
+      "release_title": "Various - The Girl From Ipanema: The Antonio Carlos Jobim Songbook",
+      "year": "1995",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 14906166,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/bRdGa9CovzY4t-34S90FmEvTEKUXAFFsztHFyqQYVU0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTA2/MTY2LTE3MTkyNzY3/OTQtMzIyNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Morelenbaum² / Sakamoto",
+      "title": "Chega De Saudade",
+      "release_title": "Morelenbaum² / Sakamoto - A Day In New York",
+      "year": "2003",
+      "label": "Sony Classical",
+      "country": "US",
+      "discogs_id": 485850,
+      "rating_avg": 4.2,
+      "rating_count": 25,
+      "cover_image": "https://i.discogs.com/zpK1y2YXPelhbcEfifJhYK0ei7MebIJYo2m3MBRpQCQ/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTg1/MC0xMTIyNTI4NzEw/LmpwZw.jpeg"
+    },
+    {
+      "artist": "Billy Preston",
+      "title": "All I Wanted Was You",
+      "release_title": "Billy Preston - It Will Come In Time",
+      "year": "1979",
+      "label": "Motown",
+      "country": "US",
+      "discogs_id": 8012637,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ohRb7m4zn03kJtM60TJJZAfcFzvxzRsct_iMjRqYriA/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwMTI2/MzctMTQ1MzQ3NTk4/Ny04Njg5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pearly Queen",
+      "title": "Understanding (Yo Lo Comprendo)",
+      "release_title": "Pearly Queen - Understanding (Yo Lo Comprendo) / Young And In Love",
+      "year": "1976",
+      "label": "Lita Records",
+      "country": "US",
+      "discogs_id": 4473977,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/V-QNsMIUcvBkWUTGE7iepAHVq3k7mAN2C8OW0SIneiw/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NzM5/NzctMTM4NjIzNjQ4/Ni04MzI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Morelenbaum² / Sakamoto",
+      "title": "Insensatez",
+      "release_title": "Morelenbaum² / Sakamoto - A Day In New York",
+      "year": "2003",
+      "label": "Sony Classical",
+      "country": "US",
+      "discogs_id": 485850,
+      "rating_avg": 4.2,
+      "rating_count": 25,
+      "cover_image": "https://i.discogs.com/zpK1y2YXPelhbcEfifJhYK0ei7MebIJYo2m3MBRpQCQ/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NTg1/MC0xMTIyNTI4NzEw/LmpwZw.jpeg"
+    },
+    {
+      "artist": "Houston Person",
+      "title": "Don't Go To Strangers",
+      "release_title": "Houston Person - To Etta With Love",
+      "year": "2004",
+      "label": "HighNote Records, Inc.",
+      "country": "US",
+      "discogs_id": 7524033,
+      "rating_avg": 4.6,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/KxF8Dp6TVoZKAJRgolljBXbTjcPYXQhspLwPnGvpORg/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MjQw/MzMtMTQ0MzI2ODA5/Ni05MDkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stanley Clark",
+      "title": "Misty Blue (Inst.)",
+      "release_title": "Stanley Clark (5) - Misty Blue",
+      "year": "1992",
+      "label": "Hep' Me Records",
+      "country": "US",
+      "discogs_id": 10701380,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/A6QzjmfdUIUP5_M6fau5yvevpj3OeSqiQgnFE-3cnTM/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzAx/MzgwLTE1MDI2Nzk5/MTEtNjQ4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Houston Person",
+      "title": "Gee Baby Ain't I Good To You",
+      "release_title": "Houston Person - To Etta With Love",
+      "year": "2004",
+      "label": "HighNote Records, Inc.",
+      "country": "US",
+      "discogs_id": 7524033,
+      "rating_avg": 4.6,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/KxF8Dp6TVoZKAJRgolljBXbTjcPYXQhspLwPnGvpORg/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MjQw/MzMtMTQ0MzI2ODA5/Ni05MDkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Norman Connors",
+      "title": "Kumakucha (The Sun Has Risen)",
+      "release_title": "Norman Connors - Love From The Sun",
+      "year": "1976",
+      "label": "Buddah Records",
+      "country": "US",
+      "discogs_id": 18136177,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/-JmtINsjZUrSq5lN9ySoNX9tzg5RBw4vGIbUX-Qj1pk/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTM2/MTc3LTE2MTc0NjI1/NTYtMzYxNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Vinicius Cantuária",
+      "title": "Rio",
+      "release_title": "Various - Bom Dia Rio Circa 1962",
+      "year": "2002",
+      "label": "Universal Music Special Markets",
+      "country": "US",
+      "discogs_id": 3782286,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/S9btyMue0_YNs8BP0OOGSc73J0RwxjQlB3hQqqd5HUs/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODIy/ODYtMTU5MTMzODMz/OC01NDU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Kenny Burrell Quartet",
+      "title": "Suzy",
+      "release_title": "The Kenny Burrell Quartet - The Tender Gender",
+      "year": "1975",
+      "label": "Cadet",
+      "country": "US",
+      "discogs_id": 2945163,
+      "rating_avg": 4.31,
+      "rating_count": 26,
+      "cover_image": "https://i.discogs.com/6NsbjIzanatOgYeS1ksm2rvKN05STEld-EzQU74pqvg/rs:fit/g:sm/q:90/h:291/w:280/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDUx/NjMtMTMwODUwNjI2/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eliane Elias",
+      "title": "Song Of The Jet",
+      "release_title": "Eliane Elias - Eliane Sings Jobim",
+      "year": "1998",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 11515571,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/Bo-rUJuMZmzGOY04CATlslXQu5zieQ-51trQScd1HlE/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTE1/NTcxLTE1MTc3MDcz/OTAtOTUzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Norman Connors",
+      "title": "Drums Around The World",
+      "release_title": "Norman Connors - Love From The Sun",
+      "year": "1976",
+      "label": "Buddah Records",
+      "country": "US",
+      "discogs_id": 18136177,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/-JmtINsjZUrSq5lN9ySoNX9tzg5RBw4vGIbUX-Qj1pk/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTM2/MTc3LTE2MTc0NjI1/NTYtMzYxNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Roger St. Kenerly & Stephanie Spruill",
+      "title": "Standing On The Edge Of A Love Affair",
+      "release_title": "Saint* & Stephanie* - Standing On The Edge Of A Love Affair",
+      "year": "1979",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 7683980,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/INLFR68alQjuhL7kp2twvlLuSH5qlfQzsQkEzRqZMvU/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2ODM5/ODAtMTUwMjMyNjcx/NC05MTk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Kenny Burrell Quartet",
+      "title": "I'm Confessin'",
+      "release_title": "The Kenny Burrell Quartet - The Tender Gender",
+      "year": "1975",
+      "label": "Cadet",
+      "country": "US",
+      "discogs_id": 2945163,
+      "rating_avg": 4.31,
+      "rating_count": 26,
+      "cover_image": "https://i.discogs.com/6NsbjIzanatOgYeS1ksm2rvKN05STEld-EzQU74pqvg/rs:fit/g:sm/q:90/h:291/w:280/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDUx/NjMtMTMwODUwNjI2/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rhoda Scott",
+      "title": "Beyond The Sea",
+      "release_title": "Rhoda Scott - Beyond The Sea",
+      "year": "2010",
+      "label": "Doodlin' Records",
+      "country": "US",
+      "discogs_id": 5540343,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/fxFM-QpU-o9Z7pkViCXwu7Fu7imaUPv7k31HPrBlJTY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NDAz/NDMtMTU2OTA4MDI2/NS0yNDc1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Kenny Burrell Quartet",
+      "title": "The Tender Gender",
+      "release_title": "The Kenny Burrell Quartet - The Tender Gender",
+      "year": "1975",
+      "label": "Cadet",
+      "country": "US",
+      "discogs_id": 2945163,
+      "rating_avg": 4.31,
+      "rating_count": 26,
+      "cover_image": "https://i.discogs.com/6NsbjIzanatOgYeS1ksm2rvKN05STEld-EzQU74pqvg/rs:fit/g:sm/q:90/h:291/w:280/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDUx/NjMtMTMwODUwNjI2/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Holt '45",
+      "title": "Hot Love",
+      "release_title": "Holt '45 - Ain't Got Time / Hot Love",
+      "year": "1980",
+      "label": "Virile Records",
+      "country": "US",
+      "discogs_id": 20060530,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/PmKdwT4cqKaWwloruBnj-kMvfqSYV20gF-wTuP-ATOg/rs:fit/g:sm/q:90/h:206/w:206/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDYw/NTMwLTE2MzAzOTg3/ODctOTUxMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ella Fitzgerald",
+      "title": "Desafinado (Slightly Out Of Tune)",
+      "release_title": "Various - Bom Dia Rio Circa 1962",
+      "year": "2002",
+      "label": "Universal Music Special Markets",
+      "country": "US",
+      "discogs_id": 3782286,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/S9btyMue0_YNs8BP0OOGSc73J0RwxjQlB3hQqqd5HUs/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODIy/ODYtMTU5MTMzODMz/OC01NDU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Aleem & Calebur",
+      "title": "Hooked On Your Love (Short Version)",
+      "release_title": "The Fantastic Aleems* Featuring Calebur - Hooked On Your Love",
+      "year": "1980",
+      "label": "NIA Records",
+      "country": "US",
+      "discogs_id": 2625182,
+      "rating_avg": 4.6,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/0y3Kl4fcj_F0TO3hAJT6aBNpJci0B2ukO65xL2462TU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjUx/ODItMTI5Mzg0OTQ5/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Kenny Burrell Quartet",
+      "title": "Hot Bossa",
+      "release_title": "The Kenny Burrell Quartet - The Tender Gender",
+      "year": "1975",
+      "label": "Cadet",
+      "country": "US",
+      "discogs_id": 2945163,
+      "rating_avg": 4.31,
+      "rating_count": 26,
+      "cover_image": "https://i.discogs.com/6NsbjIzanatOgYeS1ksm2rvKN05STEld-EzQU74pqvg/rs:fit/g:sm/q:90/h:291/w:280/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NDUx/NjMtMTMwODUwNjI2/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Joe Henderson",
+      "title": "Photograph",
+      "release_title": "Joe Henderson - Double Rainbow - The Music Of Carlos Jobim",
+      "year": "1996",
+      "label": "Jazz Heritage",
+      "country": "US",
+      "discogs_id": 15112962,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/6e1723e9e10961e0d30cf8cc812abf9f3f3c1f43/images/spacer.gif"
+    },
+    {
+      "artist": "Norman Connors",
+      "title": "Revelation",
+      "release_title": "Norman Connors - Love From The Sun",
+      "year": "1976",
+      "label": "Buddah Records",
+      "country": "US",
+      "discogs_id": 18136177,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/-JmtINsjZUrSq5lN9ySoNX9tzg5RBw4vGIbUX-Qj1pk/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTM2/MTc3LTE2MTc0NjI1/NTYtMzYxNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "João Gilberto",
+      "title": "Meditação (Meditation)",
+      "release_title": "Various - The Girl From Ipanema: The Antonio Carlos Jobim Songbook",
+      "year": "1995",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 14906166,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/bRdGa9CovzY4t-34S90FmEvTEKUXAFFsztHFyqQYVU0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTA2/MTY2LTE3MTkyNzY3/OTQtMzIyNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "João Gilberto & Stan Getz",
+      "title": "Chega De Saudade",
+      "release_title": "João Gilberto, Stan Getz - Getz/Gilberto '76",
+      "year": "2016",
+      "label": "Resonance Records",
+      "country": "US",
+      "discogs_id": 33934458,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/tkkZEfh9KwlJUFbZdUU2WgeBdV6V_Ty6H3eP-zAqAZc/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzOTM0/NDU4LTE3NDY4MDgx/MTUtNjM0MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eliane Elias",
+      "title": "Modinha",
+      "release_title": "Eliane Elias - Eliane Sings Jobim",
+      "year": "1998",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 11515571,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/Bo-rUJuMZmzGOY04CATlslXQu5zieQ-51trQScd1HlE/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTE1/NTcxLTE1MTc3MDcz/OTAtOTUzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stan Getz",
+      "title": "Samba De Uma Nota So (One Note Samba)",
+      "release_title": "Various - Bom Dia Rio Circa 1962",
+      "year": "2002",
+      "label": "Universal Music Special Markets",
+      "country": "US",
+      "discogs_id": 3782286,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/S9btyMue0_YNs8BP0OOGSc73J0RwxjQlB3hQqqd5HUs/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODIy/ODYtMTU5MTMzODMz/OC01NDU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eliane Elias",
+      "title": "For All Of My Life",
+      "release_title": "Eliane Elias - Eliane Sings Jobim",
+      "year": "1998",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 11515571,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/Bo-rUJuMZmzGOY04CATlslXQu5zieQ-51trQScd1HlE/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTE1/NTcxLTE1MTc3MDcz/OTAtOTUzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eliane Elias",
+      "title": "Desafinado",
+      "release_title": "Eliane Elias - Eliane Sings Jobim",
+      "year": "1998",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 11515571,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/Bo-rUJuMZmzGOY04CATlslXQu5zieQ-51trQScd1HlE/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTE1/NTcxLTE1MTc3MDcz/OTAtOTUzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Wes Montgomery",
+      "title": "Insensatez (How Insensitive)",
+      "release_title": "Various - The Girl From Ipanema: The Antonio Carlos Jobim Songbook",
+      "year": "1995",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 14906166,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/bRdGa9CovzY4t-34S90FmEvTEKUXAFFsztHFyqQYVU0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTA2/MTY2LTE3MTkyNzY3/OTQtMzIyNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Holt '45",
+      "title": "Ain't Got Time",
+      "release_title": "Holt '45 - Ain't Got Time / Hot Love",
+      "year": "1980",
+      "label": "Virile Records",
+      "country": "US",
+      "discogs_id": 20060530,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/PmKdwT4cqKaWwloruBnj-kMvfqSYV20gF-wTuP-ATOg/rs:fit/g:sm/q:90/h:206/w:206/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDYw/NTMwLTE2MzAzOTg3/ODctOTUxMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Aguas De Março (Waters Of March)",
+      "release_title": "Various - The Girl From Ipanema: The Antonio Carlos Jobim Songbook",
+      "year": "1995",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 14906166,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/bRdGa9CovzY4t-34S90FmEvTEKUXAFFsztHFyqQYVU0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTA2/MTY2LTE3MTkyNzY3/OTQtMzIyNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Aleem & Calebur",
+      "title": "Hooked On Your Love (Long Version)",
+      "release_title": "The Fantastic Aleems* Featuring Calebur - Hooked On Your Love",
+      "year": "1980",
+      "label": "NIA Records",
+      "country": "US",
+      "discogs_id": 2625182,
+      "rating_avg": 4.6,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/0y3Kl4fcj_F0TO3hAJT6aBNpJci0B2ukO65xL2462TU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MjUx/ODItMTI5Mzg0OTQ5/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Joe Henderson",
+      "title": "No More Blues (Chega De Saudade)",
+      "release_title": "Joe Henderson - Double Rainbow - The Music Of Carlos Jobim",
+      "year": "1996",
+      "label": "Jazz Heritage",
+      "country": "US",
+      "discogs_id": 15112962,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/6e1723e9e10961e0d30cf8cc812abf9f3f3c1f43/images/spacer.gif"
+    },
+    {
+      "artist": "Pearly Queen",
+      "title": "Young And In Love",
+      "release_title": "Pearly Queen - Understanding (Yo Lo Comprendo) / Young And In Love",
+      "year": "1976",
+      "label": "Lita Records",
+      "country": "US",
+      "discogs_id": 4473977,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/V-QNsMIUcvBkWUTGE7iepAHVq3k7mAN2C8OW0SIneiw/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NzM5/NzctMTM4NjIzNjQ4/Ni04MzI0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rhoda Scott",
+      "title": "Roll 'Em Pete",
+      "release_title": "Rhoda Scott - Beyond The Sea",
+      "year": "2010",
+      "label": "Doodlin' Records",
+      "country": "US",
+      "discogs_id": 5540343,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/fxFM-QpU-o9Z7pkViCXwu7Fu7imaUPv7k31HPrBlJTY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NDAz/NDMtMTU2OTA4MDI2/NS0yNDc1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Houston Person",
+      "title": "It's Magic",
+      "release_title": "Houston Person - To Etta With Love",
+      "year": "2004",
+      "label": "HighNote Records, Inc.",
+      "country": "US",
+      "discogs_id": 7524033,
+      "rating_avg": 4.6,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/KxF8Dp6TVoZKAJRgolljBXbTjcPYXQhspLwPnGvpORg/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc1MjQw/MzMtMTQ0MzI2ODA5/Ni05MDkxLmpwZWc.jpeg"
+    }
+  ]
+}
