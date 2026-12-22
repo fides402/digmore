@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Harold Ousley",
+      "title": "Time After Time",
+      "release_title": "Harold Ousley - That's When We Thought Of Love",
+      "year": "1986",
+      "label": "J's Way Records",
+      "country": "US",
+      "discogs_id": 2902650,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/BD79-c5E3CIEa-iEDB2SPyCVkbX-9TyTmoILfynQhF0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDI2/NTAtMTMwNjQ2NDIw/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "James Moody",
+      "title": "Don't Let Me Be Lonely",
+      "release_title": "James Moody - Sax & Flute Man",
+      "year": "1985",
+      "label": "Paula Records",
+      "country": "US",
+      "discogs_id": 14911044,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/KzgRz2ospqZOImJNmpNSNv_SXxbaobeuslcxBoDjr2E/rs:fit/g:sm/q:90/h:600/w:403/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTEx/MDQ0LTE1ODM5MzE2/NjMtODMyMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rachel Z",
+      "title": "When The Cats Away",
+      "release_title": "Rachel Z - Trust The Universe",
+      "year": "1993",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 23968211,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://st.discogs.com/46998bcdcb3880f4bfcc3859314fd7b4fea2862a/images/spacer.gif"
+    },
+    {
+      "artist": "Charles Earland",
+      "title": "The Mighty Burner",
+      "release_title": "Charles Earland - Black Talk!",
+      "year": "1995",
+      "label": "Original Jazz Classics",
+      "country": "US",
+      "discogs_id": 618659,
+      "rating_avg": 3.93,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/5yYHxREMONGiseyXFDROohLu7OOasBk296b61Xj3Zrs/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxODY1/OS0xNzIxMTk0MTgz/LTE0MjEuanBlZw.jpeg"
+    },
+    {
+      "artist": "Matthew Grippo",
+      "title": "H.O.P.",
+      "release_title": "Grippo* - Circuits",
+      "year": "2003",
+      "label": "Grippo Music",
+      "country": "US",
+      "discogs_id": 9179265,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/BnDJRwmx7bdnqefprwixaEF4MbA8ItnSEJDSnSzpjko/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNzky/NjUtMTQ3NjE2MjY0/My03NTIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Seawind",
+      "title": "We Got A Way",
+      "release_title": "Seawind - Seawind",
+      "year": "1976",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 23512970,
+      "rating_avg": 4.56,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/tTdMJty3_Zsxyp8a0Nh4S-HkeziocIKnY7Yktb9vNB4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTEy/OTcwLTE2NTQ3OTIz/MDItNTY1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Alan Pasqua",
+      "title": "The Riptide",
+      "release_title": "Alan Pasqua - Northern Lights",
+      "year": "2017",
+      "label": "Not On Label (Alan Pasqua Self-released)",
+      "country": "US",
+      "discogs_id": 12183415,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/gZhRzntryyUCMAl6yXboMYsRkq2jRDe_vh2Run8TTVw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTgz/NDE1LTE1Mjk5NjE5/OTktNzUyMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Maynard Ferguson",
+      "title": "Naima",
+      "release_title": "Maynard Ferguson - Main Theme From Star Trek - The Motion Picture",
+      "year": "1979",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 8598204,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/VqBtf-K5QM9mkvcNB3rzQVWOulDW53wRtGdk_DJaV-w/rs:fit/g:sm/q:90/h:584/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1OTgy/MDQtMTQ2NDgxMDI2/Ny03OTI2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Count Basie",
+      "title": "Red Hot Mama",
+      "release_title": "Count Basie - Back With Basie",
+      "year": "1986",
+      "label": "Roulette",
+      "country": "US",
+      "discogs_id": 1208002,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://st.discogs.com/46998bcdcb3880f4bfcc3859314fd7b4fea2862a/images/spacer.gif"
+    },
+    {
+      "artist": "Kellee Patterson",
+      "title": "Fever",
+      "release_title": "Kellee Patterson - Live At The Jazz Cafe, London 10/8/98",
+      "year": "1998",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 20261254,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/46998bcdcb3880f4bfcc3859314fd7b4fea2862a/images/spacer.gif"
+    },
+    {
+      "artist": "Seawind",
+      "title": "The Devil Is A Liar",
+      "release_title": "Seawind - Seawind",
+      "year": "1976",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 23512970,
+      "rating_avg": 4.56,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/tTdMJty3_Zsxyp8a0Nh4S-HkeziocIKnY7Yktb9vNB4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTEy/OTcwLTE2NTQ3OTIz/MDItNTY1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hubert Laws",
+      "title": "Strange Girl",
+      "release_title": "Hubert Laws - The Laws Of Jazz / Flute By-Laws",
+      "year": "1994",
+      "label": "Rhino Records",
+      "country": "US",
+      "discogs_id": 37039587,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/TeA-LReFBy51_ziikuAJjIlura4b7_WTU_3Wx63lt-g/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDM5/NTg3LTE3NzU5MzU3/MTItNjg0MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Seawind",
+      "title": "He Loves You",
+      "release_title": "Seawind - Seawind",
+      "year": "1976",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 23512970,
+      "rating_avg": 4.56,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/tTdMJty3_Zsxyp8a0Nh4S-HkeziocIKnY7Yktb9vNB4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzNTEy/OTcwLTE2NTQ3OTIz/MDItNTY1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kellee Patterson",
+      "title": "I'm Gonna Love You Baby Just A Little More",
+      "release_title": "Kellee Patterson - Live At The Jazz Cafe, London 10/8/98",
+      "year": "1998",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 20261254,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/46998bcdcb3880f4bfcc3859314fd7b4fea2862a/images/spacer.gif"
+    },
+    {
+      "artist": "Sound Directions",
+      "title": "A Divine Image",
+      "release_title": "Sound Directions - The Funky Side Of Life",
+      "year": "2005",
+      "label": "Stones Throw Records",
+      "country": "US",
+      "discogs_id": 531602,
+      "rating_avg": 4.14,
+      "rating_count": 42,
+      "cover_image": "https://i.discogs.com/vGAUH6hy7aUwQUvyAohjZTTP355gOdFCvCmmx2rhzZw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMTYw/Mi0xNDA1MjYzNjI5/LTU0NjkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Monty Alexander",
+      "title": "The Summer Knows (Summer Of '42)",
+      "release_title": "Monty Alexander - Love And Sunshine",
+      "year": "1975",
+      "label": "MPS Records",
+      "country": "US",
+      "discogs_id": 2301107,
+      "rating_avg": 3.95,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/_0BA4fPtWxZpE2H24XSg3KcBJd7M3zAaOzF9EpxpCgE/rs:fit/g:sm/q:90/h:450/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDEx/MDctMTU2NzQ3NzI0/MS04NTQ5LnBuZw.jpeg"
+    },
+    {
+      "artist": "John Lamkin",
+      "title": "722",
+      "release_title": "John Lamkin (2) - Hot",
+      "year": "1984",
+      "label": "G.M.I. Records",
+      "country": "US",
+      "discogs_id": 6688452,
+      "rating_avg": 4.65,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/mDkURWqVaSw37RLHADanazqWzn2mCoJUZMz0os0j19U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2ODg0/NTItMTcwMTI5MTMw/My05OTk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Crusaders",
+      "title": "Night Faces",
+      "release_title": "The Crusaders - Street Life",
+      "year": "1979",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 28396288,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/yAAH1Z3Ga1qc7uzG1nqa_Twe7hWhq_QHorC-2Unrk0E/rs:fit/g:sm/q:90/h:600/w:360/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzk2/Mjg4LTE2OTU2OTM0/ODctNTMzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "John Lamkin",
+      "title": "Flower Power",
+      "release_title": "John Lamkin (2) - Hot",
+      "year": "1984",
+      "label": "G.M.I. Records",
+      "country": "US",
+      "discogs_id": 6688452,
+      "rating_avg": 4.65,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/mDkURWqVaSw37RLHADanazqWzn2mCoJUZMz0os0j19U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2ODg0/NTItMTcwMTI5MTMw/My05OTk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Scofield",
+      "title": "Bedside Manner",
+      "release_title": "John Scofield - Quiet",
+      "year": "1996",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 11424071,
+      "rating_avg": 4.4,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/9Ieg8XmkbQmm-6XPF39aNQtkxa8sxWBT4SsgXxrlUSo/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDI0/MDcxLTE1MTYwODA1/MTYtMTYxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jaume Vilaseca Quartet",
+      "title": "Watcher Of The Skies",
+      "release_title": "Jaume Vilaseca Quartet - Jazznesis (The Music Of Genesis 1970-1974)",
+      "year": "2008",
+      "label": "Ioda",
+      "country": "US",
+      "discogs_id": 14469206,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/KoHniW9rj3mwEU0Fw-fkMkEVMNJBeOPuMGiEEA81-nk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDY5/MjA2LTE1NzUxNjA3/NTktMTM0Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Alan Pasqua",
+      "title": "Protocosmos",
+      "release_title": "Alan Pasqua - Northern Lights",
+      "year": "2017",
+      "label": "Not On Label (Alan Pasqua Self-released)",
+      "country": "US",
+      "discogs_id": 12183415,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/gZhRzntryyUCMAl6yXboMYsRkq2jRDe_vh2Run8TTVw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTgz/NDE1LTE1Mjk5NjE5/OTktNzUyMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "John Lamkin",
+      "title": "Aiya",
+      "release_title": "John Lamkin (2) - Hot",
+      "year": "1984",
+      "label": "G.M.I. Records",
+      "country": "US",
+      "discogs_id": 6688452,
+      "rating_avg": 4.65,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/mDkURWqVaSw37RLHADanazqWzn2mCoJUZMz0os0j19U/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY2ODg0/NTItMTcwMTI5MTMw/My05OTk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Alan Pasqua",
+      "title": "Both Sides Now",
+      "release_title": "Alan Pasqua - Northern Lights",
+      "year": "2017",
+      "label": "Not On Label (Alan Pasqua Self-released)",
+      "country": "US",
+      "discogs_id": 12183415,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/gZhRzntryyUCMAl6yXboMYsRkq2jRDe_vh2Run8TTVw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTgz/NDE1LTE1Mjk5NjE5/OTktNzUyMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jaume Vilaseca Quartet",
+      "title": "The Return Of The Giant Hogweed",
+      "release_title": "Jaume Vilaseca Quartet - Jazznesis (The Music Of Genesis 1970-1974)",
+      "year": "2008",
+      "label": "Ioda",
+      "country": "US",
+      "discogs_id": 14469206,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/KoHniW9rj3mwEU0Fw-fkMkEVMNJBeOPuMGiEEA81-nk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDY5/MjA2LTE1NzUxNjA3/NTktMTM0Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Harold Ousley",
+      "title": "Freedom's Child",
+      "release_title": "Harold Ousley - That's When We Thought Of Love",
+      "year": "1986",
+      "label": "J's Way Records",
+      "country": "US",
+      "discogs_id": 2902650,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/BD79-c5E3CIEa-iEDB2SPyCVkbX-9TyTmoILfynQhF0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MDI2/NTAtMTMwNjQ2NDIw/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Monty Alexander",
+      "title": "Feel Like Making Love",
+      "release_title": "Monty Alexander - Love And Sunshine",
+      "year": "1975",
+      "label": "MPS Records",
+      "country": "US",
+      "discogs_id": 2301107,
+      "rating_avg": 3.95,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/_0BA4fPtWxZpE2H24XSg3KcBJd7M3zAaOzF9EpxpCgE/rs:fit/g:sm/q:90/h:450/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDEx/MDctMTU2NzQ3NzI0/MS04NTQ5LnBuZw.jpeg"
+    },
+    {
+      "artist": "Rachel Z",
+      "title": "Monk's Other Woman",
+      "release_title": "Rachel Z - Trust The Universe",
+      "year": "1993",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 23968211,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://st.discogs.com/46998bcdcb3880f4bfcc3859314fd7b4fea2862a/images/spacer.gif"
+    },
+    {
+      "artist": "Hubert Laws",
+      "title": "No You’d Better Not",
+      "release_title": "Hubert Laws - The Laws Of Jazz / Flute By-Laws",
+      "year": "1994",
+      "label": "Rhino Records",
+      "country": "US",
+      "discogs_id": 37039587,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/TeA-LReFBy51_ziikuAJjIlura4b7_WTU_3Wx63lt-g/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDM5/NTg3LTE3NzU5MzU3/MTItNjg0MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "John Scofield",
+      "title": "Hold That Thought",
+      "release_title": "John Scofield - Quiet",
+      "year": "1996",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 11424071,
+      "rating_avg": 4.4,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/9Ieg8XmkbQmm-6XPF39aNQtkxa8sxWBT4SsgXxrlUSo/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDI0/MDcxLTE1MTYwODA1/MTYtMTYxMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hubert Laws",
+      "title": "Bimbe Blue",
+      "release_title": "Hubert Laws - The Laws Of Jazz / Flute By-Laws",
+      "year": "1994",
+      "label": "Rhino Records",
+      "country": "US",
+      "discogs_id": 37039587,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/TeA-LReFBy51_ziikuAJjIlura4b7_WTU_3Wx63lt-g/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDM5/NTg3LTE3NzU5MzU3/MTItNjg0MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Kellee Patterson",
+      "title": "Mr. Magic",
+      "release_title": "Kellee Patterson - Live At The Jazz Cafe, London 10/8/98",
+      "year": "1998",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 20261254,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/46998bcdcb3880f4bfcc3859314fd7b4fea2862a/images/spacer.gif"
+    },
+    {
+      "artist": "James Moody",
+      "title": "Country City Country",
+      "release_title": "James Moody - Sax & Flute Man",
+      "year": "1985",
+      "label": "Paula Records",
+      "country": "US",
+      "discogs_id": 14911044,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/KzgRz2ospqZOImJNmpNSNv_SXxbaobeuslcxBoDjr2E/rs:fit/g:sm/q:90/h:600/w:403/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTEx/MDQ0LTE1ODM5MzE2/NjMtODMyMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Count Basie",
+      "title": "Thanks For The Ride",
+      "release_title": "Count Basie - Back With Basie",
+      "year": "1986",
+      "label": "Roulette",
+      "country": "US",
+      "discogs_id": 1208002,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://st.discogs.com/46998bcdcb3880f4bfcc3859314fd7b4fea2862a/images/spacer.gif"
+    },
+    {
+      "artist": "The Crusaders",
+      "title": "Rodeo Drive (High Steppin')",
+      "release_title": "The Crusaders - Street Life",
+      "year": "1979",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 28396288,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/yAAH1Z3Ga1qc7uzG1nqa_Twe7hWhq_QHorC-2Unrk0E/rs:fit/g:sm/q:90/h:600/w:360/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4Mzk2/Mjg4LTE2OTU2OTM0/ODctNTMzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "CCM Jazz Orchestra & Steven Bernstein",
+      "title": "Dawn Raid On Fort Knox",
+      "release_title": "CCM Jazz Orchestra Featuring Steven Bernstein - Nobody Does It Better - The CCDM Jazz Orchestra As James Bond",
+      "year": "2017",
+      "label": "Summit Records",
+      "country": "US",
+      "discogs_id": 10435423,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/4XB7NAkcd7JWBmTD5jx_85IU4P6akuccz5q6vYexaJM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDM1/NDIzLTE0OTczODUx/MTMtODgxOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jaume Vilaseca Quartet",
+      "title": "I Know What I Like",
+      "release_title": "Jaume Vilaseca Quartet - Jazznesis (The Music Of Genesis 1970-1974)",
+      "year": "2008",
+      "label": "Ioda",
+      "country": "US",
+      "discogs_id": 14469206,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/KoHniW9rj3mwEU0Fw-fkMkEVMNJBeOPuMGiEEA81-nk/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDY5/MjA2LTE1NzUxNjA3/NTktMTM0Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "CCM Jazz Orchestra & Steven Bernstein",
+      "title": "You Only Live Twice",
+      "release_title": "CCM Jazz Orchestra Featuring Steven Bernstein - Nobody Does It Better - The CCDM Jazz Orchestra As James Bond",
+      "year": "2017",
+      "label": "Summit Records",
+      "country": "US",
+      "discogs_id": 10435423,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/4XB7NAkcd7JWBmTD5jx_85IU4P6akuccz5q6vYexaJM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDM1/NDIzLTE0OTczODUx/MTMtODgxOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Monty Alexander",
+      "title": "SKJ.",
+      "release_title": "Monty Alexander - Love And Sunshine",
+      "year": "1975",
+      "label": "MPS Records",
+      "country": "US",
+      "discogs_id": 2301107,
+      "rating_avg": 3.95,
+      "rating_count": 20,
+      "cover_image": "https://i.discogs.com/_0BA4fPtWxZpE2H24XSg3KcBJd7M3zAaOzF9EpxpCgE/rs:fit/g:sm/q:90/h:450/w:466/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDEx/MDctMTU2NzQ3NzI0/MS04NTQ5LnBuZw.jpeg"
+    },
+    {
+      "artist": "Count Basie",
+      "title": "I Got It Bad And That Ain't Good",
+      "release_title": "Count Basie - Back With Basie",
+      "year": "1986",
+      "label": "Roulette",
+      "country": "US",
+      "discogs_id": 1208002,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://st.discogs.com/46998bcdcb3880f4bfcc3859314fd7b4fea2862a/images/spacer.gif"
+    },
+    {
+      "artist": "Sound Directions",
+      "title": "Directions",
+      "release_title": "Sound Directions - The Funky Side Of Life",
+      "year": "2005",
+      "label": "Stones Throw Records",
+      "country": "US",
+      "discogs_id": 531602,
+      "rating_avg": 4.14,
+      "rating_count": 42,
+      "cover_image": "https://i.discogs.com/vGAUH6hy7aUwQUvyAohjZTTP355gOdFCvCmmx2rhzZw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzMTYw/Mi0xNDA1MjYzNjI5/LTU0NjkuanBlZw.jpeg"
+    },
+    {
+      "artist": "Matthew Grippo",
+      "title": "Rain",
+      "release_title": "Grippo* - Circuits",
+      "year": "2003",
+      "label": "Grippo Music",
+      "country": "US",
+      "discogs_id": 9179265,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/BnDJRwmx7bdnqefprwixaEF4MbA8ItnSEJDSnSzpjko/rs:fit/g:sm/q:90/h:531/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxNzky/NjUtMTQ3NjE2MjY0/My03NTIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rachel Z",
+      "title": "Inamorata",
+      "release_title": "Rachel Z - Trust The Universe",
+      "year": "1993",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 23968211,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://st.discogs.com/46998bcdcb3880f4bfcc3859314fd7b4fea2862a/images/spacer.gif"
+    },
+    {
+      "artist": "CCM Jazz Orchestra & Steven Bernstein",
+      "title": "This Never Happened To The Other Guy",
+      "release_title": "CCM Jazz Orchestra Featuring Steven Bernstein - Nobody Does It Better - The CCDM Jazz Orchestra As James Bond",
+      "year": "2017",
+      "label": "Summit Records",
+      "country": "US",
+      "discogs_id": 10435423,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/4XB7NAkcd7JWBmTD5jx_85IU4P6akuccz5q6vYexaJM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDM1/NDIzLTE0OTczODUx/MTMtODgxOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "James Moody",
+      "title": "Moody's Mood",
+      "release_title": "James Moody - Sax & Flute Man",
+      "year": "1985",
+      "label": "Paula Records",
+      "country": "US",
+      "discogs_id": 14911044,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/KzgRz2ospqZOImJNmpNSNv_SXxbaobeuslcxBoDjr2E/rs:fit/g:sm/q:90/h:600/w:403/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0OTEx/MDQ0LTE1ODM5MzE2/NjMtODMyMi5qcGVn.jpeg"
+    }
+  ]
+}
