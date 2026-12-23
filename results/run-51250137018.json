@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "LaBelle",
+      "title": "Get You Somebody New",
+      "release_title": "LaBelle - Get You Somebody New",
+      "year": "1976",
+      "label": "Epic",
+      "country": "US",
+      "discogs_id": 4252763,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/6UdkSAgI6Qattmx2gEmt654SMIFitK99dikkb1hmorw/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNTI3/NjMtMTQ5OTUyNDU2/OC03MDQzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Curlew",
+      "title": "Sports",
+      "release_title": "Curlew - Curlew",
+      "year": "1980",
+      "label": "Red Records",
+      "country": "US",
+      "discogs_id": 4810525,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/MplJvFzbiJDLZDTNUa9H_R6lP78uQv4Py4umB4FIbqs/rs:fit/g:sm/q:90/h:292/w:291/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MTA1/MjUtMTM3NjIzNjQ2/NC02NTg0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Curlew",
+      "title": "Rudders",
+      "release_title": "Curlew - Curlew",
+      "year": "1980",
+      "label": "Red Records",
+      "country": "US",
+      "discogs_id": 4810525,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/MplJvFzbiJDLZDTNUa9H_R6lP78uQv4Py4umB4FIbqs/rs:fit/g:sm/q:90/h:292/w:291/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MTA1/MjUtMTM3NjIzNjQ2/NC02NTg0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Herbie Mann",
+      "title": "Battle Hymn Of The Republic",
+      "release_title": "Herbie Mann - Memphis Underground",
+      "year": "1975",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 15686261,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/MWhfJN2F8336Zomk04MUT3pSqylo4pMQpBCyan8DHcs/rs:fit/g:sm/q:90/h:600/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Njg2/MjYxLTE1OTU4OTU5/NDctNDQ1Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Nat Yarbrough",
+      "title": "Ah-Leuh-Cha / Scrapple From The Apple",
+      "release_title": "Nat Yarbrough - Triple Play",
+      "year": "2005",
+      "label": "Capri Records Ltd.",
+      "country": "US",
+      "discogs_id": 23123582,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/XRRalvdRDCm53VEIWcz1eoXh0bVUWXZB7nu_rLsBm44/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTIz/NTgyLTE2NTE3NzQ1/NzEtMjMzNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dexter Gordon",
+      "title": "Isn't She Lovely",
+      "release_title": "Dexter Gordon - Isn't She Lovely / Fenja",
+      "year": "1977",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 10748633,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/SUK1bH7aQ7gmgNQV-VVPMU-f50-iLFuyON-qrzkajMI/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzQ4/NjMzLTE1MDM1OTc2/NTMtMzc4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rosa Passos",
+      "title": "Eu Sei Que Vou Te Amar",
+      "release_title": "Rosa Passos - Romance",
+      "year": "2008",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 11523784,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/P8ulSb4BA5iCBVdID-jcudmHaeKBA-UzcZmxqwXcSJw/rs:fit/g:sm/q:90/h:600/w:566/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTIz/Nzg0LTE1MTc4NTQ2/MDAtOTExNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eric Gale",
+      "title": "De Rabbit",
+      "release_title": "Eric Gale - Ginseng Woman",
+      "year": "1977",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 8883591,
+      "rating_avg": 4.08,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/pAw1owX3Cl5zTg2MrCB9XVN-YTHPDtCsh8eyy9wfopw/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4ODM1/OTEtMTQ3MDc1Njg0/My02MTIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Herbie Mann",
+      "title": "New Orleans",
+      "release_title": "Herbie Mann - Memphis Underground",
+      "year": "1975",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 15686261,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/MWhfJN2F8336Zomk04MUT3pSqylo4pMQpBCyan8DHcs/rs:fit/g:sm/q:90/h:600/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Njg2/MjYxLTE1OTU4OTU5/NDctNDQ1Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bill Ware & The Club Bird All-Stars",
+      "title": "Jacki",
+      "release_title": "Bill Ware And The Club Bird All-Stars - Long And Skinny",
+      "year": "1993",
+      "label": "Knitting Factory Works",
+      "country": "US",
+      "discogs_id": 3945696,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/FNMoPBWDz8HfhOuSyiIoZi8PQ8zNCgBv-h9xKO_mdio/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDU2/OTYtMTY4MTg4MDE0/My00NjQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Donna Summer",
+      "title": "Once Upon A Time",
+      "release_title": "Donna Summer - Mac Arthur Park / Once Upon A Time",
+      "year": "1978",
+      "label": "Casablanca",
+      "country": "US",
+      "discogs_id": 13540868,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/Nt3XpAX55yAd-AZ0UA2WGOH0PMMtOkxzzj6Vd9QV0JQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTQw/ODY4LTE1NzcxMjkw/ODgtMzg5Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rosa Passos",
+      "title": "Neste Mesmo Lugar",
+      "release_title": "Rosa Passos - Romance",
+      "year": "2008",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 11523784,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/P8ulSb4BA5iCBVdID-jcudmHaeKBA-UzcZmxqwXcSJw/rs:fit/g:sm/q:90/h:600/w:566/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTIz/Nzg0LTE1MTc4NTQ2/MDAtOTExNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Herbie Mann",
+      "title": "Memphis Underground",
+      "release_title": "Herbie Mann - Memphis Underground",
+      "year": "1975",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 15686261,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/MWhfJN2F8336Zomk04MUT3pSqylo4pMQpBCyan8DHcs/rs:fit/g:sm/q:90/h:600/w:585/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Njg2/MjYxLTE1OTU4OTU5/NDctNDQ1Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Richard Tee",
+      "title": "Louisiana Sunday Afternoon",
+      "release_title": "Richard Tee - Inside You",
+      "year": "1989",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 14309307,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/AgUceUMF8aWhOK6Y1ik9UMYS3sOKmQ5yKeykDeTTDpk/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzA5/MzA3LTE1NzE5NDMy/OTUtMTkxMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Super Sweet Talks",
+      "title": "Shadow Dancing",
+      "release_title": "Sweet Talks* - Sweet Talks",
+      "year": "1979",
+      "label": "Mercury",
+      "country": "US",
+      "discogs_id": 787867,
+      "rating_avg": 4.61,
+      "rating_count": 62,
+      "cover_image": "https://i.discogs.com/KpOuAIAg5RmtQlbpQC_WEmRn0MYm3XZp5XcmrsygEKU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4Nzg2/Ny0xNDI5OTQ2MzY0/LTc0MDMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Jon Gold",
+      "title": "Ora Bolas",
+      "release_title": "Jon Gold - Bossa of Possibility",
+      "year": "2012",
+      "label": "Blujazz",
+      "country": "US",
+      "discogs_id": 24557864,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/AlOJEZ6NSh3Dp6dLJePSJgCOOEWYeaAnHO5LdR8i-rI/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTU3/ODY0LTE2NjM1MzU4/MzItMzM1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rosa Passos",
+      "title": "Triste",
+      "release_title": "Rosa Passos - Amorosa",
+      "year": "2004",
+      "label": "Sony Classical",
+      "country": "US",
+      "discogs_id": 33304740,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/7wAeCzdCDMERJJ1IZw5rdYDFSZFzrKQhLOinwuXkQzY/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzA0/NzQwLTE3NDEyMzg4/MzktNDU5Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jon Gold",
+      "title": "Buster",
+      "release_title": "Jon Gold - Bossa of Possibility",
+      "year": "2012",
+      "label": "Blujazz",
+      "country": "US",
+      "discogs_id": 24557864,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/AlOJEZ6NSh3Dp6dLJePSJgCOOEWYeaAnHO5LdR8i-rI/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTU3/ODY0LTE2NjM1MzU4/MzItMzM1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Curlew",
+      "title": "But Get It",
+      "release_title": "Curlew - Curlew",
+      "year": "1980",
+      "label": "Red Records",
+      "country": "US",
+      "discogs_id": 4810525,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/MplJvFzbiJDLZDTNUa9H_R6lP78uQv4Py4umB4FIbqs/rs:fit/g:sm/q:90/h:292/w:291/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MTA1/MjUtMTM3NjIzNjQ2/NC02NTg0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rosa Passos",
+      "title": "Que Reste-t-il De Nos Amours",
+      "release_title": "Rosa Passos - Amorosa",
+      "year": "2004",
+      "label": "Sony Classical",
+      "country": "US",
+      "discogs_id": 33304740,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/7wAeCzdCDMERJJ1IZw5rdYDFSZFzrKQhLOinwuXkQzY/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzA0/NzQwLTE3NDEyMzg4/MzktNDU5Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Touch Of Class",
+      "title": "I'm In Heaven (Disco Version)",
+      "release_title": "Touch Of Class - I'm In Heaven (Disco Version)",
+      "year": "1975",
+      "label": "Midland International",
+      "country": "US",
+      "discogs_id": 1231067,
+      "rating_avg": 4.38,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/1Uvu2BhL-dI-js1Gef_8LOHerXIIkTNeBqKKwA2bOPY/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzEw/NjctMTIyMzIyNzQ0/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Super Sweet Talks",
+      "title": "Keep The Same Old Feeling",
+      "release_title": "Sweet Talks* - Sweet Talks",
+      "year": "1979",
+      "label": "Mercury",
+      "country": "US",
+      "discogs_id": 787867,
+      "rating_avg": 4.61,
+      "rating_count": 62,
+      "cover_image": "https://i.discogs.com/KpOuAIAg5RmtQlbpQC_WEmRn0MYm3XZp5XcmrsygEKU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4Nzg2/Ny0xNDI5OTQ2MzY0/LTc0MDMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Bill Ware & The Club Bird All-Stars",
+      "title": "To Love With This Girl",
+      "release_title": "Bill Ware And The Club Bird All-Stars - Long And Skinny",
+      "year": "1993",
+      "label": "Knitting Factory Works",
+      "country": "US",
+      "discogs_id": 3945696,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/FNMoPBWDz8HfhOuSyiIoZi8PQ8zNCgBv-h9xKO_mdio/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDU2/OTYtMTY4MTg4MDE0/My00NjQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "LaBelle",
+      "title": "Who's Watching The Watcher",
+      "release_title": "LaBelle - Get You Somebody New",
+      "year": "1976",
+      "label": "Epic",
+      "country": "US",
+      "discogs_id": 4252763,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/6UdkSAgI6Qattmx2gEmt654SMIFitK99dikkb1hmorw/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNTI3/NjMtMTQ5OTUyNDU2/OC03MDQzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Nuvens Douradas (Instrumental)",
+      "release_title": "Antonio Carlos Jobim - Personalidade",
+      "year": "1987",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 11112188,
+      "rating_avg": 4.71,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/u4D5fSRDGUF2TR79VN4VYSmafRV0dguSs7HtooUBhG4/rs:fit/g:sm/q:90/h:300/w:301/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTEy/MTg4LTE1NjU3NDQ4/MTEtOTE0My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Só Tinha Que Ser Com Vocé",
+      "release_title": "Antonio Carlos Jobim - Personalidade",
+      "year": "1987",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 11112188,
+      "rating_avg": 4.71,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/u4D5fSRDGUF2TR79VN4VYSmafRV0dguSs7HtooUBhG4/rs:fit/g:sm/q:90/h:300/w:301/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTEy/MTg4LTE1NjU3NDQ4/MTEtOTE0My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Donna Summer",
+      "title": "Mac Arthur Park",
+      "release_title": "Donna Summer - Mac Arthur Park / Once Upon A Time",
+      "year": "1978",
+      "label": "Casablanca",
+      "country": "US",
+      "discogs_id": 13540868,
+      "rating_avg": 3.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/Nt3XpAX55yAd-AZ0UA2WGOH0PMMtOkxzzj6Vd9QV0JQ/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTQw/ODY4LTE1NzcxMjkw/ODgtMzg5Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eric Gale",
+      "title": "Ginseng Woman",
+      "release_title": "Eric Gale - Ginseng Woman",
+      "year": "1977",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 8883591,
+      "rating_avg": 4.08,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/pAw1owX3Cl5zTg2MrCB9XVN-YTHPDtCsh8eyy9wfopw/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4ODM1/OTEtMTQ3MDc1Njg0/My02MTIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nat Yarbrough",
+      "title": "Little Niles",
+      "release_title": "Nat Yarbrough - Triple Play",
+      "year": "2005",
+      "label": "Capri Records Ltd.",
+      "country": "US",
+      "discogs_id": 23123582,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/XRRalvdRDCm53VEIWcz1eoXh0bVUWXZB7nu_rLsBm44/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTIz/NTgyLTE2NTE3NzQ1/NzEtMjMzNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rock Gazers & Gordon Grody",
+      "title": "I Believe In Love",
+      "release_title": "The Rock Gazers* Featuring Gordon Grody - I Believe In Love",
+      "year": "1976",
+      "label": "Sixth Avenue",
+      "country": "US",
+      "discogs_id": 2009760,
+      "rating_avg": 4.18,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/pWse01Tq-6mF8twb9gRGwi6yZf59AYCn21vZhqE3FxU/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDk3/NjAtMTI5MDQ4MDA0/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bill Ware & The Club Bird All-Stars",
+      "title": "Color Me Friendly",
+      "release_title": "Bill Ware And The Club Bird All-Stars - Long And Skinny",
+      "year": "1993",
+      "label": "Knitting Factory Works",
+      "country": "US",
+      "discogs_id": 3945696,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/FNMoPBWDz8HfhOuSyiIoZi8PQ8zNCgBv-h9xKO_mdio/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDU2/OTYtMTY4MTg4MDE0/My00NjQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Laurindo Almeida & Charlie Byrd",
+      "title": "Stone Flower",
+      "release_title": "Laurindo Almeida - Charlie Byrd - Brazilian Soul",
+      "year": "1981",
+      "label": "Concord Picante",
+      "country": "US",
+      "discogs_id": 22885079,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/C5g9k8Vpd31CDXL3h0OmeyyrjpPj3hrxbMWM4xQPMEo/rs:fit/g:sm/q:90/h:600/w:383/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODg1/MDc5LTE2NTAxNjIy/MjktODY5Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Richard Tee",
+      "title": "Changes",
+      "release_title": "Richard Tee - Inside You",
+      "year": "1989",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 14309307,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/AgUceUMF8aWhOK6Y1ik9UMYS3sOKmQ5yKeykDeTTDpk/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzA5/MzA3LTE1NzE5NDMy/OTUtMTkxMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jon Gold",
+      "title": "Bugalu 2-6-3",
+      "release_title": "Jon Gold - Bossa of Possibility",
+      "year": "2012",
+      "label": "Blujazz",
+      "country": "US",
+      "discogs_id": 24557864,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/AlOJEZ6NSh3Dp6dLJePSJgCOOEWYeaAnHO5LdR8i-rI/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTU3/ODY0LTE2NjM1MzU4/MzItMzM1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Nat Yarbrough",
+      "title": "Jitterbug Waltz",
+      "release_title": "Nat Yarbrough - Triple Play",
+      "year": "2005",
+      "label": "Capri Records Ltd.",
+      "country": "US",
+      "discogs_id": 23123582,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/XRRalvdRDCm53VEIWcz1eoXh0bVUWXZB7nu_rLsBm44/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTIz/NTgyLTE2NTE3NzQ1/NzEtMjMzNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Richard Tee",
+      "title": "Inside You",
+      "release_title": "Richard Tee - Inside You",
+      "year": "1989",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 14309307,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/AgUceUMF8aWhOK6Y1ik9UMYS3sOKmQ5yKeykDeTTDpk/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MzA5/MzA3LTE1NzE5NDMy/OTUtMTkxMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eric Gale",
+      "title": "Sara Smile",
+      "release_title": "Eric Gale - Ginseng Woman",
+      "year": "1977",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 8883591,
+      "rating_avg": 4.08,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/pAw1owX3Cl5zTg2MrCB9XVN-YTHPDtCsh8eyy9wfopw/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg4ODM1/OTEtMTQ3MDc1Njg0/My02MTIyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dexter Gordon",
+      "title": "Fenja",
+      "release_title": "Dexter Gordon - Isn't She Lovely / Fenja",
+      "year": "1977",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 10748633,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/SUK1bH7aQ7gmgNQV-VVPMU-f50-iLFuyON-qrzkajMI/rs:fit/g:sm/q:90/h:225/w:225/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNzQ4/NjMzLTE1MDM1OTc2/NTMtMzc4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Super Sweet Talks",
+      "title": "Do The Beat",
+      "release_title": "Sweet Talks* - Sweet Talks",
+      "year": "1979",
+      "label": "Mercury",
+      "country": "US",
+      "discogs_id": 787867,
+      "rating_avg": 4.61,
+      "rating_count": 62,
+      "cover_image": "https://i.discogs.com/KpOuAIAg5RmtQlbpQC_WEmRn0MYm3XZp5XcmrsygEKU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4Nzg2/Ny0xNDI5OTQ2MzY0/LTc0MDMuanBlZw.jpeg"
+    },
+    {
+      "artist": "Nat Yarbrough",
+      "title": "Two Bass Hit",
+      "release_title": "Nat Yarbrough - Triple Play",
+      "year": "2005",
+      "label": "Capri Records Ltd.",
+      "country": "US",
+      "discogs_id": 23123582,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/XRRalvdRDCm53VEIWcz1eoXh0bVUWXZB7nu_rLsBm44/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTIz/NTgyLTE2NTE3NzQ1/NzEtMjMzNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Ana Luiza",
+      "release_title": "Antonio Carlos Jobim - Personalidade",
+      "year": "1987",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 11112188,
+      "rating_avg": 4.71,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/u4D5fSRDGUF2TR79VN4VYSmafRV0dguSs7HtooUBhG4/rs:fit/g:sm/q:90/h:300/w:301/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTEy/MTg4LTE1NjU3NDQ4/MTEtOTE0My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Laurindo Almeida & Charlie Byrd",
+      "title": "Naquele Tempo",
+      "release_title": "Laurindo Almeida - Charlie Byrd - Brazilian Soul",
+      "year": "1981",
+      "label": "Concord Picante",
+      "country": "US",
+      "discogs_id": 22885079,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/C5g9k8Vpd31CDXL3h0OmeyyrjpPj3hrxbMWM4xQPMEo/rs:fit/g:sm/q:90/h:600/w:383/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyODg1/MDc5LTE2NTAxNjIy/MjktODY5Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Curlew",
+      "title": "Binoculars",
+      "release_title": "Curlew - Curlew",
+      "year": "1980",
+      "label": "Red Records",
+      "country": "US",
+      "discogs_id": 4810525,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/MplJvFzbiJDLZDTNUa9H_R6lP78uQv4Py4umB4FIbqs/rs:fit/g:sm/q:90/h:292/w:291/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MTA1/MjUtMTM3NjIzNjQ2/NC02NTg0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bill Ware & The Club Bird All-Stars",
+      "title": "Buried With Irvin",
+      "release_title": "Bill Ware And The Club Bird All-Stars - Long And Skinny",
+      "year": "1993",
+      "label": "Knitting Factory Works",
+      "country": "US",
+      "discogs_id": 3945696,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/FNMoPBWDz8HfhOuSyiIoZi8PQ8zNCgBv-h9xKO_mdio/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDU2/OTYtMTY4MTg4MDE0/My00NjQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rosa Passos",
+      "title": "Retrado Em Branco E Preto",
+      "release_title": "Rosa Passos - Amorosa",
+      "year": "2004",
+      "label": "Sony Classical",
+      "country": "US",
+      "discogs_id": 33304740,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/7wAeCzdCDMERJJ1IZw5rdYDFSZFzrKQhLOinwuXkQzY/rs:fit/g:sm/q:90/h:525/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMzA0/NzQwLTE3NDEyMzg4/MzktNDU5Mi5qcGVn.jpeg"
+    }
+  ]
+}
