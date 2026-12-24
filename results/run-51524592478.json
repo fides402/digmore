@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Simeon Harris",
+      "title": "Alienation",
+      "release_title": "Simeon Harris - The Assessment",
+      "year": "2005",
+      "label": "Alternity Records",
+      "country": "US",
+      "discogs_id": 12496815,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/A4X_XgO_TwejvfQ7YO8ecL1-Ivn6YO6wgObB0UHg2Do/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDk2/ODE1LTE1MzY0Mzg1/NDYtNDEzOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Wild Life",
+      "release_title": "Donald Byrd - Caricatures",
+      "year": "2003",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 13248098,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/8H2StmEqpSyNFUWs7HurPFn0OIQJMa7hpQi9QGUimoA/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjQ4/MDk4LTE1NTA2ODU0/NzktMTUyMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Blowhole",
+      "title": "Buddubmahn",
+      "release_title": "Blowhole - El Demo",
+      "year": "1990",
+      "label": "Big Body Parts",
+      "country": "US",
+      "discogs_id": 1631586,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/J1wlFLJOLMOP1_kbWueSSYHeZ52LWjcBFegy6wo5T2I/rs:fit/g:sm/q:90/h:600/w:449/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzE1/ODYtMTQ0MjU0Nzcw/My0yMjgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Freddie Hubbard",
+      "title": "Hubbard's Cupboard",
+      "release_title": "Freddie Hubbard - Ride Like The Wind",
+      "year": "1982",
+      "label": "Elektra Musician",
+      "country": "US",
+      "discogs_id": 12434537,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/MLO_EFBQx7BGZdafX4Y7f0aQZ4qweA4PcLNXZmX4PXw/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDM0/NTM3LTE1MzUyMTk5/NTItMjE1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "James Morrison & Jeff Hamilton & Ray Brown & Herb Ellis",
+      "title": "A Brush With Bunj",
+      "release_title": "James Morrison, Jeff Hamilton, Ray Brown, Herb Ellis - Snappy Doo",
+      "year": "1991",
+      "label": "Atlantic Jazz",
+      "country": "US",
+      "discogs_id": 6434267,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/7X8QZicVD2GPrU4j-5ZmZp4b0-YUDClhT_GfKuTNWwg/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MzQy/NjctMTQxOTI2OTYx/MS03MDYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Blowhole",
+      "title": "Intro/Buzz To Bang",
+      "release_title": "Blowhole - El Demo",
+      "year": "1990",
+      "label": "Big Body Parts",
+      "country": "US",
+      "discogs_id": 1631586,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/J1wlFLJOLMOP1_kbWueSSYHeZ52LWjcBFegy6wo5T2I/rs:fit/g:sm/q:90/h:600/w:449/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MzE1/ODYtMTQ0MjU0Nzcw/My0yMjgzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Brecker Brothers",
+      "title": "Grease Piece",
+      "release_title": "The Brecker Brothers Band* - Back To Back",
+      "year": "1976",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 18030067,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/0eed12dc65d47e7104cbb0059bf185fdd085d2e6/images/spacer.gif"
+    },
+    {
+      "artist": "Eliane Elias",
+      "title": "Passarim",
+      "release_title": "Eliane Elias - Eliane Elias Plays Jobim",
+      "year": "1992",
+      "label": "Jazz Heritage",
+      "country": "US",
+      "discogs_id": 19634887,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/zPuCThOLdOh-TRZZ7fUa7Pf3d9V_Cdjtw6A87eSztHE/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjM0/ODg3LTE2MjczOTcw/MjItNDc1OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Chris Weisman",
+      "title": "Mother Of Ill",
+      "release_title": "Chris Weisman - Maya Properties (Volume Two)",
+      "year": "2014",
+      "label": "Feeding Tube Records",
+      "country": "US",
+      "discogs_id": 5891522,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/G5IHAfbN9reEaVQPyKtthgWs05qmzXrvn0TWtOb-xrU/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4OTE1/MjItMTQxODUxMDY0/My01NzI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Simeon Harris",
+      "title": "The Assessment",
+      "release_title": "Simeon Harris - The Assessment",
+      "year": "2005",
+      "label": "Alternity Records",
+      "country": "US",
+      "discogs_id": 12496815,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/A4X_XgO_TwejvfQ7YO8ecL1-Ivn6YO6wgObB0UHg2Do/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDk2/ODE1LTE1MzY0Mzg1/NDYtNDEzOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ray Brown Trio",
+      "title": "I Thought About You",
+      "release_title": "Ray Brown Trio - Black Orpheus",
+      "year": "1994",
+      "label": "Evidence",
+      "country": "US",
+      "discogs_id": 8907888,
+      "rating_avg": 4.75,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/YiRalNlRyjC4AOVw2_C03QBwiBhF2f5ovKTI2v61Q0s/rs:fit/g:sm/q:90/h:300/w:301/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MDc4/ODgtMTQ3MTIzNjk3/MS01NTg5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rosa Passos",
+      "title": "O Que é Que A Baiana Tem?",
+      "release_title": "Rosa Passos - Me And My Heart",
+      "year": "2002",
+      "label": "Velas",
+      "country": "US",
+      "discogs_id": 15117856,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/2WqrmTGgv0yePsK6o8C3kh6CiNxPB84Q3Ln3PfIsHz8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTE3/ODU2LTE1ODY4OTcw/MTAtNzkwMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rudder",
+      "title": "3H Club",
+      "release_title": "Rudder (2) - Matorning",
+      "year": "2009",
+      "label": "Nineteen-Eight Records",
+      "country": "US",
+      "discogs_id": 13201443,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/qy3HXauJawBv7adKOCrpHwIas82M5dumnlxHNhD7Gr4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjAx/NDQzLTE1NDk4MzE2/ODAtNjEwNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Rosa Passos",
+      "title": "Só Danço Samba",
+      "release_title": "Rosa Passos - Me And My Heart",
+      "year": "2002",
+      "label": "Velas",
+      "country": "US",
+      "discogs_id": 15117856,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/2WqrmTGgv0yePsK6o8C3kh6CiNxPB84Q3Ln3PfIsHz8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MTE3/ODU2LTE1ODY4OTcw/MTAtNzkwMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Simeon Harris",
+      "title": "Cosmic Top Secret",
+      "release_title": "Simeon Harris - The Assessment",
+      "year": "2005",
+      "label": "Alternity Records",
+      "country": "US",
+      "discogs_id": 12496815,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/A4X_XgO_TwejvfQ7YO8ecL1-Ivn6YO6wgObB0UHg2Do/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDk2/ODE1LTE1MzY0Mzg1/NDYtNDEzOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Hoops McCann Band",
+      "title": "Black Cow",
+      "release_title": "The Hoops McCann Band - Plays The Music Of Steely Dan",
+      "year": "1988",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 5417446,
+      "rating_avg": 4.22,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/cmIfy5TT1Yr4Phl0SyQDUNUGpx6xykLBCvzm-TwhyoA/rs:fit/g:sm/q:90/h:500/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MTc0/NDYtMTM5MjgzMzYz/OC01MjM5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Caricatures",
+      "release_title": "Donald Byrd - Caricatures",
+      "year": "2003",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 13248098,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/8H2StmEqpSyNFUWs7HurPFn0OIQJMa7hpQi9QGUimoA/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjQ4/MDk4LTE1NTA2ODU0/NzktMTUyMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gene Bertoncini",
+      "title": "Dindi",
+      "release_title": "Gene Bertoncini - Someone To Light Up My Life",
+      "year": "1996",
+      "label": "Chiaroscuro Records",
+      "country": "US",
+      "discogs_id": 37258920,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/6Z1o5sWYhBILPfdCCNjFHFwtcrekc-5Ui8v2A6my_4s/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjU4/OTIwLTE3NzgyNDk0/MzQtMzExOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Brecker Brothers",
+      "title": "Keep It Steady (Brecker Bump)",
+      "release_title": "The Brecker Brothers Band* - Back To Back",
+      "year": "1976",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 18030067,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/0eed12dc65d47e7104cbb0059bf185fdd085d2e6/images/spacer.gif"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Dancing In The Street",
+      "release_title": "Donald Byrd - Caricatures",
+      "year": "2003",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 13248098,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/8H2StmEqpSyNFUWs7HurPFn0OIQJMa7hpQi9QGUimoA/rs:fit/g:sm/q:90/h:527/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjQ4/MDk4LTE1NTA2ODU0/NzktMTUyMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Freddie Hubbard",
+      "title": "Birdland",
+      "release_title": "Freddie Hubbard - Ride Like The Wind",
+      "year": "1982",
+      "label": "Elektra Musician",
+      "country": "US",
+      "discogs_id": 12434537,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/MLO_EFBQx7BGZdafX4Y7f0aQZ4qweA4PcLNXZmX4PXw/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDM0/NTM3LTE1MzUyMTk5/NTItMjE1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Chris Weisman",
+      "title": "People Today",
+      "release_title": "Chris Weisman - Maya Properties (Volume Two)",
+      "year": "2014",
+      "label": "Feeding Tube Records",
+      "country": "US",
+      "discogs_id": 5891522,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/G5IHAfbN9reEaVQPyKtthgWs05qmzXrvn0TWtOb-xrU/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4OTE1/MjItMTQxODUxMDY0/My01NzI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jb And Rebellion",
+      "title": "Soul Searchin'",
+      "release_title": "Jb And Rebellion - Jb And Rebellion",
+      "year": "2003",
+      "label": "Joel Bowers Records",
+      "country": "US",
+      "discogs_id": 7951300,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/r6J2pg3LTc6QZ-yHl2MPzfY0d-QNcRfex_AqaRwkz_k/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTEz/MDAtMTUxMDY2NDUy/Ni03Mjk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ronnie Laws & Pressure",
+      "title": "Momma - (Stereo)",
+      "release_title": "Ronnie Laws & Pressure (19) - Momma",
+      "year": "1975",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 7268009,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/wnxJfh4N3kQY1Gt5q-p2JOtOFC8CoizFx1DsnvgSYFg/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNjgw/MDktMTU0NzU5MjA2/Ny05NDgwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "James Morrison & Jeff Hamilton & Ray Brown & Herb Ellis",
+      "title": "Zander",
+      "release_title": "James Morrison, Jeff Hamilton, Ray Brown, Herb Ellis - Snappy Doo",
+      "year": "1991",
+      "label": "Atlantic Jazz",
+      "country": "US",
+      "discogs_id": 6434267,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/7X8QZicVD2GPrU4j-5ZmZp4b0-YUDClhT_GfKuTNWwg/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MzQy/NjctMTQxOTI2OTYx/MS03MDYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eliane Elias",
+      "title": "Don't Ever Go Away",
+      "release_title": "Eliane Elias - Eliane Elias Plays Jobim",
+      "year": "1992",
+      "label": "Jazz Heritage",
+      "country": "US",
+      "discogs_id": 19634887,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/zPuCThOLdOh-TRZZ7fUa7Pf3d9V_Cdjtw6A87eSztHE/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjM0/ODg3LTE2MjczOTcw/MjItNDc1OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Freddie Hubbard",
+      "title": "Ride Like The Wind",
+      "release_title": "Freddie Hubbard - Ride Like The Wind",
+      "year": "1982",
+      "label": "Elektra Musician",
+      "country": "US",
+      "discogs_id": 12434537,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/MLO_EFBQx7BGZdafX4Y7f0aQZ4qweA4PcLNXZmX4PXw/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNDM0/NTM3LTE1MzUyMTk5/NTItMjE1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carlos Barbosa-Lima",
+      "title": "Sambolero",
+      "release_title": "Carlos Barbosa-Lima - Plays The Music Of Luiz Bonfá And Cole Porter",
+      "year": "1990",
+      "label": "Concord Concerto",
+      "country": "US",
+      "discogs_id": 16632648,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/fL9NyR-QbKcV0PmQTkwx-Vl00zW1mXL-Tvi907oG_vg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjMy/NjQ4LTE2NjAzNTI4/NzctMTMzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Hoops McCann Band",
+      "title": "Deacon Blues",
+      "release_title": "The Hoops McCann Band - Plays The Music Of Steely Dan",
+      "year": "1988",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 5417446,
+      "rating_avg": 4.22,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/cmIfy5TT1Yr4Phl0SyQDUNUGpx6xykLBCvzm-TwhyoA/rs:fit/g:sm/q:90/h:500/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MTc0/NDYtMTM5MjgzMzYz/OC01MjM5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gene Bertoncini",
+      "title": "Triste",
+      "release_title": "Gene Bertoncini - Someone To Light Up My Life",
+      "year": "1996",
+      "label": "Chiaroscuro Records",
+      "country": "US",
+      "discogs_id": 37258920,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/6Z1o5sWYhBILPfdCCNjFHFwtcrekc-5Ui8v2A6my_4s/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjU4/OTIwLTE3NzgyNDk0/MzQtMzExOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Chris Weisman",
+      "title": "You Were A Clue",
+      "release_title": "Chris Weisman - Maya Properties (Volume Two)",
+      "year": "2014",
+      "label": "Feeding Tube Records",
+      "country": "US",
+      "discogs_id": 5891522,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/G5IHAfbN9reEaVQPyKtthgWs05qmzXrvn0TWtOb-xrU/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4OTE1/MjItMTQxODUxMDY0/My01NzI4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ray Brown Trio",
+      "title": "Ain't Misbehavin'",
+      "release_title": "Ray Brown Trio - Black Orpheus",
+      "year": "1994",
+      "label": "Evidence",
+      "country": "US",
+      "discogs_id": 8907888,
+      "rating_avg": 4.75,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/YiRalNlRyjC4AOVw2_C03QBwiBhF2f5ovKTI2v61Q0s/rs:fit/g:sm/q:90/h:300/w:301/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MDc4/ODgtMTQ3MTIzNjk3/MS01NTg5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Night Whistler",
+      "release_title": "Donald Byrd - Places And Spaces",
+      "year": "1975",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 13923191,
+      "rating_avg": 4.63,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/R4H3t9zDPqH4cw5Y89JaiQGf2q3N8RxjBRzVw799mO0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTIz/MTkxLTE2MDM4MTU1/NjAtMzU5NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eliane Elias",
+      "title": "Dindi",
+      "release_title": "Eliane Elias - Eliane Elias Plays Jobim",
+      "year": "1992",
+      "label": "Jazz Heritage",
+      "country": "US",
+      "discogs_id": 19634887,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/zPuCThOLdOh-TRZZ7fUa7Pf3d9V_Cdjtw6A87eSztHE/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5NjM0/ODg3LTE2MjczOTcw/MjItNDc1OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gene Bertoncini",
+      "title": "Once I Loved (O Amor Em Paz)",
+      "release_title": "Gene Bertoncini - Someone To Light Up My Life",
+      "year": "1996",
+      "label": "Chiaroscuro Records",
+      "country": "US",
+      "discogs_id": 37258920,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/6Z1o5sWYhBILPfdCCNjFHFwtcrekc-5Ui8v2A6my_4s/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MjU4/OTIwLTE3NzgyNDk0/MzQtMzExOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Brecker Brothers",
+      "title": "Slick Stuff",
+      "release_title": "The Brecker Brothers Band* - Back To Back",
+      "year": "1976",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 18030067,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/0eed12dc65d47e7104cbb0059bf185fdd085d2e6/images/spacer.gif"
+    },
+    {
+      "artist": "The Brecker Brothers",
+      "title": "Lovely Lady",
+      "release_title": "The Brecker Brothers Band* - Back To Back",
+      "year": "1976",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 18030067,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/0eed12dc65d47e7104cbb0059bf185fdd085d2e6/images/spacer.gif"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Just My Imagination (Running Away With Me)",
+      "release_title": "Donald Byrd - Places And Spaces",
+      "year": "1975",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 13923191,
+      "rating_avg": 4.63,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/R4H3t9zDPqH4cw5Y89JaiQGf2q3N8RxjBRzVw799mO0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTIz/MTkxLTE2MDM4MTU1/NjAtMzU5NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carlos Barbosa-Lima",
+      "title": "Na Sombra Da Mangueira (In The Shade Of The Mango Tree)",
+      "release_title": "Carlos Barbosa-Lima - Plays The Music Of Luiz Bonfá And Cole Porter",
+      "year": "1990",
+      "label": "Concord Concerto",
+      "country": "US",
+      "discogs_id": 16632648,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/fL9NyR-QbKcV0PmQTkwx-Vl00zW1mXL-Tvi907oG_vg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjMy/NjQ4LTE2NjAzNTI4/NzctMTMzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Hoops McCann Band",
+      "title": "Throw Back The Little Ones",
+      "release_title": "The Hoops McCann Band - Plays The Music Of Steely Dan",
+      "year": "1988",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 5417446,
+      "rating_avg": 4.22,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/cmIfy5TT1Yr4Phl0SyQDUNUGpx6xykLBCvzm-TwhyoA/rs:fit/g:sm/q:90/h:500/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MTc0/NDYtMTM5MjgzMzYz/OC01MjM5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "James Morrison & Jeff Hamilton & Ray Brown & Herb Ellis",
+      "title": "But Beautiful",
+      "release_title": "James Morrison, Jeff Hamilton, Ray Brown, Herb Ellis - Snappy Doo",
+      "year": "1991",
+      "label": "Atlantic Jazz",
+      "country": "US",
+      "discogs_id": 6434267,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/7X8QZicVD2GPrU4j-5ZmZp4b0-YUDClhT_GfKuTNWwg/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0MzQy/NjctMTQxOTI2OTYx/MS03MDYxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jb And Rebellion",
+      "title": "Black Talk",
+      "release_title": "Jb And Rebellion - Jb And Rebellion",
+      "year": "2003",
+      "label": "Joel Bowers Records",
+      "country": "US",
+      "discogs_id": 7951300,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/r6J2pg3LTc6QZ-yHl2MPzfY0d-QNcRfex_AqaRwkz_k/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5NTEz/MDAtMTUxMDY2NDUy/Ni03Mjk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Rudder",
+      "title": "Innit",
+      "release_title": "Rudder (2) - Matorning",
+      "year": "2009",
+      "label": "Nineteen-Eight Records",
+      "country": "US",
+      "discogs_id": 13201443,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/qy3HXauJawBv7adKOCrpHwIas82M5dumnlxHNhD7Gr4/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjAx/NDQzLTE1NDk4MzE2/ODAtNjEwNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carlos Barbosa-Lima",
+      "title": "Night And Day",
+      "release_title": "Carlos Barbosa-Lima - Plays The Music Of Luiz Bonfá And Cole Porter",
+      "year": "1990",
+      "label": "Concord Concerto",
+      "country": "US",
+      "discogs_id": 16632648,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/fL9NyR-QbKcV0PmQTkwx-Vl00zW1mXL-Tvi907oG_vg/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NjMy/NjQ4LTE2NjAzNTI4/NzctMTMzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Hoops McCann Band",
+      "title": "Babylon Sisters",
+      "release_title": "The Hoops McCann Band - Plays The Music Of Steely Dan",
+      "year": "1988",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 5417446,
+      "rating_avg": 4.22,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/cmIfy5TT1Yr4Phl0SyQDUNUGpx6xykLBCvzm-TwhyoA/rs:fit/g:sm/q:90/h:500/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MTc0/NDYtMTM5MjgzMzYz/OC01MjM5LmpwZWc.jpeg"
+    }
+  ]
+}
