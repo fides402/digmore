@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "The Time",
+      "title": "Get It Up",
+      "release_title": "The Time - Get It Up",
+      "year": "1981",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 1936575,
+      "rating_avg": 4.09,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/tkeFvwbzwN7hUDP34OG4K5HeRUJwTJISKCbxy5bZppk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzY1/NzUtMTI5NTMyMzIw/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Leny Andrade & César Camargo Mariano",
+      "title": "Redentor",
+      "release_title": "Leny Andrade & César Camargo Mariano - Momentos Da Bossa",
+      "year": "2008",
+      "label": "nuGroove Records",
+      "country": "US",
+      "discogs_id": 34441690,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/waKobTLQ_iGnQSAwPI1zSuvDDCps6w-xO70nmrfddqg/rs:fit/g:sm/q:90/h:524/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NDQx/NjkwLTE3NTE1NzEy/MjItNTg4OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ethel Smith",
+      "title": "By The Waters Of The Minnetonka",
+      "release_title": "Ethel Smith - Latin Fire! / Organ Extravaganza",
+      "year": "1987",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 12251821,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Kzrl3JcXTGCUdCAhYA4x0dlqUgjT5lGttup_7uDj-Zk/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjUx/ODIxLTE1MzE0NjI5/ODUtMjYzMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eddie Harris",
+      "title": "Born To Be Blue",
+      "release_title": "Eddie Harris - The In Sound",
+      "year": "1993",
+      "label": "Rhino Records",
+      "country": "US",
+      "discogs_id": 4585743,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/vGQORoZpmhxeC6akua6TQdwFJgypkEB-813ppXbGPfE/rs:fit/g:sm/q:90/h:532/w:526/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODU3/NDMtMTU5MDYxMzcz/Ny0xMzU3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eddie Harris",
+      "title": "Love Theme From \"The Sandpiper\" (The Shadow Of Your Smile)",
+      "release_title": "Eddie Harris - The In Sound",
+      "year": "1993",
+      "label": "Rhino Records",
+      "country": "US",
+      "discogs_id": 4585743,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/vGQORoZpmhxeC6akua6TQdwFJgypkEB-813ppXbGPfE/rs:fit/g:sm/q:90/h:532/w:526/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODU3/NDMtMTU5MDYxMzcz/Ny0xMzU3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stan Getz",
+      "title": "Desafinado",
+      "release_title": "Various - Escape To Rio: Romantic Bossa Nova",
+      "year": "2013",
+      "label": "Platinum Legends",
+      "country": "US",
+      "discogs_id": 12230466,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/wYuJHktr5pBdlbt09Kq0fwG0QbizIu8Ac6n-dXwSjio/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjMw/NDY2LTE2MDMzOTU0/MTItMTk4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jesse McBride & The Next Generation",
+      "title": "Comprehension",
+      "release_title": "Jesse McBride (2) Presents The Next Generation (4) - Jesse McBride Presents The Next Generation",
+      "year": "2007",
+      "label": "A.F.O. Records",
+      "country": "US",
+      "discogs_id": 8577096,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/skEQr8zCckDx7IXrXhjJdC_WOGsYcd_VBsAZqolYMpo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1Nzcw/OTYtMTczMDMzODQ3/Ni01OTcyLnBuZw.jpeg"
+    },
+    {
+      "artist": "War",
+      "title": "The Cisco Kid",
+      "release_title": "War - Live",
+      "year": "1992",
+      "label": "Avenue Records",
+      "country": "US",
+      "discogs_id": 1900743,
+      "rating_avg": 4.13,
+      "rating_count": 31,
+      "cover_image": "https://i.discogs.com/4l3c57_VkP69kkBl5EarnLk9KLvaXMG66PUeCY0Ka_8/rs:fit/g:sm/q:90/h:461/w:548/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDA3/NDMtMTM4OTY1MjU0/MC02MDU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Surfboard",
+      "release_title": "Antonio Carlos Jobim - A Certain Mr. Jobim",
+      "year": "1986",
+      "label": "Discovery Records",
+      "country": "US",
+      "discogs_id": 32442213,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/ZSZNtpGZe3ZiH-VXI8RhvjV6LhM_RM9RNau0fSbCMdw/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDQy/MjEzLTE3MzMwMDU1/NTUtNDc2Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jesse McBride & The Next Generation",
+      "title": "Somp'um Sorta Funky",
+      "release_title": "Jesse McBride (2) Presents The Next Generation (4) - Jesse McBride Presents The Next Generation",
+      "year": "2007",
+      "label": "A.F.O. Records",
+      "country": "US",
+      "discogs_id": 8577096,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/skEQr8zCckDx7IXrXhjJdC_WOGsYcd_VBsAZqolYMpo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1Nzcw/OTYtMTczMDMzODQ3/Ni01OTcyLnBuZw.jpeg"
+    },
+    {
+      "artist": "Shirley Scott",
+      "title": "Night Time Is The Right Time",
+      "release_title": "Shirley Scott - Queen Of The Organ: Shirley Scott Memorial Album",
+      "year": "2003",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 35065439,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/hu_SwY3nmIlBU8t9gn02ozUO77WCY1SlqWmeY0oIpWw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDY1/NDM5LTE3NTgzOTQw/MDItNzU1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mary Jane Girls",
+      "title": "In My House (Instrumental)",
+      "release_title": "Mary Jane Girls - In My House",
+      "year": "1985",
+      "label": "Gordy",
+      "country": "US",
+      "discogs_id": 579080,
+      "rating_avg": 4.11,
+      "rating_count": 35,
+      "cover_image": "https://i.discogs.com/q5igCyDcynYX5ZtWt0uCfndqrSQsSTz4Uu6lnoE8amk/rs:fit/g:sm/q:90/h:527/w:539/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTA4/MC0xMzYxNjU5MjM1/LTU0NDQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Chico Pinheiro & Anthony Wilson",
+      "title": "Café Com Pão",
+      "release_title": "Chico Pinheiro &  Anthony Wilson - Nova",
+      "year": "2008",
+      "label": "Goat Hill Recordings",
+      "country": "US",
+      "discogs_id": 11562972,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/lc086A6EFxgxLuGi4Pf_QUKGMFoQGukVJ-bx1QoeRWc/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTYy/OTcyLTE1MTg1NDky/ODYtNDg1MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Nina Simone",
+      "title": "Black Is The Colour Of My True Love's Hair",
+      "release_title": "Nina Simone - Nina Simone",
+      "year": "1989",
+      "label": "Mercury",
+      "country": "US",
+      "discogs_id": 24785966,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/VyrlKUmcBOIn-PBTJQp2GozF7PKnGjXzgpabtv_lZ14/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Nzg1/OTY2LTE2NjU0NjAw/NjgtOTY4NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "War",
+      "title": "Introductions By E. Rodney Jones Of Radio Station WVON, Chicago, Ill.",
+      "release_title": "War - Live",
+      "year": "1992",
+      "label": "Avenue Records",
+      "country": "US",
+      "discogs_id": 1900743,
+      "rating_avg": 4.13,
+      "rating_count": 31,
+      "cover_image": "https://i.discogs.com/4l3c57_VkP69kkBl5EarnLk9KLvaXMG66PUeCY0Ka_8/rs:fit/g:sm/q:90/h:461/w:548/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDA3/NDMtMTM4OTY1MjU0/MC02MDU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sérgio Mendes & Brasil '65",
+      "title": "Reza",
+      "release_title": "Sérgio Mendes & Brasil '65 - Best Of Sergio Mendes And Brasil '65",
+      "year": "1993",
+      "label": "Curb Records",
+      "country": "US",
+      "discogs_id": 6985811,
+      "rating_avg": 4.29,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/XhmNcQslVWNd6XGvntvDuFrIqZzJPDjx93o3T3hK-MY/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5ODU4/MTEtMTQ5Nzg1Nzkx/MC05MDc5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nina Simone",
+      "title": "Sinnerman",
+      "release_title": "Nina Simone - Nina Simone",
+      "year": "1989",
+      "label": "Mercury",
+      "country": "US",
+      "discogs_id": 24785966,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/VyrlKUmcBOIn-PBTJQp2GozF7PKnGjXzgpabtv_lZ14/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Nzg1/OTY2LTE2NjU0NjAw/NjgtOTY4NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Houston Person",
+      "title": "Ain't Misbehavin'",
+      "release_title": "Houston Person - Wild Flower",
+      "year": "1978",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 34015464,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/RlrlM9HUZws5ZJNo9fzcKb7f2H-xC4IW4Q8NHpoFmtQ/rs:fit/g:sm/q:90/h:600/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDE1/NDY0LTE3NDc1ODQ2/NzQtNjQ1MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ethel Smith",
+      "title": "Mademoiselle De Paree",
+      "release_title": "Ethel Smith - Latin Fire! / Organ Extravaganza",
+      "year": "1987",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 12251821,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Kzrl3JcXTGCUdCAhYA4x0dlqUgjT5lGttup_7uDj-Zk/rs:fit/g:sm/q:90/h:580/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjUx/ODIxLTE1MzE0NjI5/ODUtMjYzMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mary Jane Girls",
+      "title": "In My House",
+      "release_title": "Mary Jane Girls - In My House",
+      "year": "1985",
+      "label": "Gordy",
+      "country": "US",
+      "discogs_id": 579080,
+      "rating_avg": 4.11,
+      "rating_count": 35,
+      "cover_image": "https://i.discogs.com/q5igCyDcynYX5ZtWt0uCfndqrSQsSTz4Uu6lnoE8amk/rs:fit/g:sm/q:90/h:527/w:539/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3OTA4/MC0xMzYxNjU5MjM1/LTU0NDQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Roberto Menescal E Seu Conjunto",
+      "title": "Surfboard",
+      "release_title": "Various - Escape To Rio: Romantic Bossa Nova",
+      "year": "2013",
+      "label": "Platinum Legends",
+      "country": "US",
+      "discogs_id": 12230466,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/wYuJHktr5pBdlbt09Kq0fwG0QbizIu8Ac6n-dXwSjio/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjMw/NDY2LTE2MDMzOTU0/MTItMTk4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Chico Pinheiro & Anthony Wilson",
+      "title": "Interlude",
+      "release_title": "Chico Pinheiro &  Anthony Wilson - Nova",
+      "year": "2008",
+      "label": "Goat Hill Recordings",
+      "country": "US",
+      "discogs_id": 11562972,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/lc086A6EFxgxLuGi4Pf_QUKGMFoQGukVJ-bx1QoeRWc/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTYy/OTcyLTE1MTg1NDky/ODYtNDg1MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sérgio Mendes & Brasil '65",
+      "title": "Berimbau",
+      "release_title": "Sérgio Mendes & Brasil '65 - Best Of Sergio Mendes And Brasil '65",
+      "year": "1993",
+      "label": "Curb Records",
+      "country": "US",
+      "discogs_id": 6985811,
+      "rating_avg": 4.29,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/XhmNcQslVWNd6XGvntvDuFrIqZzJPDjx93o3T3hK-MY/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5ODU4/MTEtMTQ5Nzg1Nzkx/MC05MDc5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Leny Andrade & César Camargo Mariano",
+      "title": "Você Vai Ver",
+      "release_title": "Leny Andrade & César Camargo Mariano - Momentos Da Bossa",
+      "year": "2008",
+      "label": "nuGroove Records",
+      "country": "US",
+      "discogs_id": 34441690,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/waKobTLQ_iGnQSAwPI1zSuvDDCps6w-xO70nmrfddqg/rs:fit/g:sm/q:90/h:524/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NDQx/NjkwLTE3NTE1NzEy/MjItNTg4OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "I Was Just One More For You (Esperança Perdida)",
+      "release_title": "Antonio Carlos Jobim - A Certain Mr. Jobim",
+      "year": "1986",
+      "label": "Discovery Records",
+      "country": "US",
+      "discogs_id": 32442213,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/ZSZNtpGZe3ZiH-VXI8RhvjV6LhM_RM9RNau0fSbCMdw/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDQy/MjEzLTE3MzMwMDU1/NTUtNDc2Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "War",
+      "title": "Lonely Feelin'",
+      "release_title": "War - Live",
+      "year": "1992",
+      "label": "Avenue Records",
+      "country": "US",
+      "discogs_id": 1900743,
+      "rating_avg": 4.13,
+      "rating_count": 31,
+      "cover_image": "https://i.discogs.com/4l3c57_VkP69kkBl5EarnLk9KLvaXMG66PUeCY0Ka_8/rs:fit/g:sm/q:90/h:461/w:548/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MDA3/NDMtMTM4OTY1MjU0/MC02MDU5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Houston Person",
+      "title": "Wildflower",
+      "release_title": "Houston Person - Wild Flower",
+      "year": "1978",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 34015464,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/RlrlM9HUZws5ZJNo9fzcKb7f2H-xC4IW4Q8NHpoFmtQ/rs:fit/g:sm/q:90/h:600/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDE1/NDY0LTE3NDc1ODQ2/NzQtNjQ1MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ramsey Lewis",
+      "title": "Since You've Been Goon",
+      "release_title": "Ramsey Lewis - Wade In The Water",
+      "year": "1987",
+      "label": "Garland",
+      "country": "US",
+      "discogs_id": 3372799,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/_X_DuffA44JM9U14OkSIXFjqnrN4rxUdwpyyan-Ic7k/rs:fit/g:sm/q:90/h:554/w:556/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNzI3/OTktMTMyNzgyNDU5/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Houston Person",
+      "title": "Dameron",
+      "release_title": "Houston Person - Wild Flower",
+      "year": "1978",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 34015464,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/RlrlM9HUZws5ZJNo9fzcKb7f2H-xC4IW4Q8NHpoFmtQ/rs:fit/g:sm/q:90/h:600/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDE1/NDY0LTE3NDc1ODQ2/NzQtNjQ1MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stan Getz",
+      "title": "Outra Vez",
+      "release_title": "Various - Escape To Rio: Romantic Bossa Nova",
+      "year": "2013",
+      "label": "Platinum Legends",
+      "country": "US",
+      "discogs_id": 12230466,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/wYuJHktr5pBdlbt09Kq0fwG0QbizIu8Ac6n-dXwSjio/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjMw/NDY2LTE2MDMzOTU0/MTItMTk4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jesse McBride & The Next Generation",
+      "title": "Relaxin",
+      "release_title": "Jesse McBride (2) Presents The Next Generation (4) - Jesse McBride Presents The Next Generation",
+      "year": "2007",
+      "label": "A.F.O. Records",
+      "country": "US",
+      "discogs_id": 8577096,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/skEQr8zCckDx7IXrXhjJdC_WOGsYcd_VBsAZqolYMpo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg1Nzcw/OTYtMTczMDMzODQ3/Ni01OTcyLnBuZw.jpeg"
+    },
+    {
+      "artist": "Houston Person",
+      "title": "Preachin' And Teachin'",
+      "release_title": "Houston Person - Wild Flower",
+      "year": "1978",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 34015464,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/RlrlM9HUZws5ZJNo9fzcKb7f2H-xC4IW4Q8NHpoFmtQ/rs:fit/g:sm/q:90/h:600/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0MDE1/NDY0LTE3NDc1ODQ2/NzQtNjQ1MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sérgio Mendes & Brasil '65",
+      "title": "She's A Carioca",
+      "release_title": "Sérgio Mendes & Brasil '65 - Best Of Sergio Mendes And Brasil '65",
+      "year": "1993",
+      "label": "Curb Records",
+      "country": "US",
+      "discogs_id": 6985811,
+      "rating_avg": 4.29,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/XhmNcQslVWNd6XGvntvDuFrIqZzJPDjx93o3T3hK-MY/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5ODU4/MTEtMTQ5Nzg1Nzkx/MC05MDc5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Shirley Scott",
+      "title": "Sonnymoon For Two",
+      "release_title": "Shirley Scott - Queen Of The Organ: Shirley Scott Memorial Album",
+      "year": "2003",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 35065439,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/hu_SwY3nmIlBU8t9gn02ozUO77WCY1SlqWmeY0oIpWw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDY1/NDM5LTE3NTgzOTQw/MDItNzU1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Nina Simone",
+      "title": "Brown Eyed Handsome Man",
+      "release_title": "Nina Simone - Nina Simone",
+      "year": "1989",
+      "label": "Mercury",
+      "country": "US",
+      "discogs_id": 24785966,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/VyrlKUmcBOIn-PBTJQp2GozF7PKnGjXzgpabtv_lZ14/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Nzg1/OTY2LTE2NjU0NjAw/NjgtOTY4NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Time",
+      "title": "After High School",
+      "release_title": "The Time - Get It Up",
+      "year": "1981",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 1936575,
+      "rating_avg": 4.09,
+      "rating_count": 22,
+      "cover_image": "https://i.discogs.com/tkeFvwbzwN7hUDP34OG4K5HeRUJwTJISKCbxy5bZppk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MzY1/NzUtMTI5NTMyMzIw/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Shirley Scott",
+      "title": "Fourmost",
+      "release_title": "Shirley Scott - Queen Of The Organ: Shirley Scott Memorial Album",
+      "year": "2003",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 35065439,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/hu_SwY3nmIlBU8t9gn02ozUO77WCY1SlqWmeY0oIpWw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDY1/NDM5LTE3NTgzOTQw/MDItNzU1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Se Todos Fossem Iguais A Você",
+      "release_title": "Antonio Carlos Jobim - A Certain Mr. Jobim",
+      "year": "1986",
+      "label": "Discovery Records",
+      "country": "US",
+      "discogs_id": 32442213,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/ZSZNtpGZe3ZiH-VXI8RhvjV6LhM_RM9RNau0fSbCMdw/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDQy/MjEzLTE3MzMwMDU1/NTUtNDc2Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Skull Snaps & The Audible Doctor",
+      "title": "I'm Your Pimp (Original Mix)",
+      "release_title": "Skull Snaps Meets The Audible Doctor - Snapped / I'm Your Pimp",
+      "year": "2005",
+      "label": "Ten12 Records",
+      "country": "US",
+      "discogs_id": 670034,
+      "rating_avg": 4.78,
+      "rating_count": 23,
+      "cover_image": "https://i.discogs.com/uTULF784ol-yDjmYdxX_gM13VOX3L-aP8qnTibRw7M8/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MDAz/NC0xMzM1NzcxODgw/LmdpZg.jpeg"
+    },
+    {
+      "artist": "Chico Pinheiro & Anthony Wilson",
+      "title": "Nova",
+      "release_title": "Chico Pinheiro &  Anthony Wilson - Nova",
+      "year": "2008",
+      "label": "Goat Hill Recordings",
+      "country": "US",
+      "discogs_id": 11562972,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/lc086A6EFxgxLuGi4Pf_QUKGMFoQGukVJ-bx1QoeRWc/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTYy/OTcyLTE1MTg1NDky/ODYtNDg1MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Chico Pinheiro & Anthony Wilson",
+      "title": "Two Fives",
+      "release_title": "Chico Pinheiro &  Anthony Wilson - Nova",
+      "year": "2008",
+      "label": "Goat Hill Recordings",
+      "country": "US",
+      "discogs_id": 11562972,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/lc086A6EFxgxLuGi4Pf_QUKGMFoQGukVJ-bx1QoeRWc/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNTYy/OTcyLTE1MTg1NDky/ODYtNDg1MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eddie Harris",
+      "title": "Freedom Jazz Dance",
+      "release_title": "Eddie Harris - The In Sound",
+      "year": "1993",
+      "label": "Rhino Records",
+      "country": "US",
+      "discogs_id": 4585743,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/vGQORoZpmhxeC6akua6TQdwFJgypkEB-813ppXbGPfE/rs:fit/g:sm/q:90/h:532/w:526/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1ODU3/NDMtMTU5MDYxMzcz/Ny0xMzU3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Janelle Monáe",
+      "title": "Q.U.E.E.N.",
+      "release_title": "Janelle Monáe - Q.U.E.E.N.",
+      "year": "2013",
+      "label": "Bad Boy Entertainment",
+      "country": "US",
+      "discogs_id": 4896655,
+      "rating_avg": 4.62,
+      "rating_count": 21,
+      "cover_image": "https://i.discogs.com/0dmDfzrStVpSf7bMZC3tStapau7VD34eYhiHFoEyhmM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4OTY2/NTUtMTM4NzczNTYw/My0yNTIxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Leny Andrade & César Camargo Mariano",
+      "title": "A Ilha",
+      "release_title": "Leny Andrade & César Camargo Mariano - Momentos Da Bossa",
+      "year": "2008",
+      "label": "nuGroove Records",
+      "country": "US",
+      "discogs_id": 34441690,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/waKobTLQ_iGnQSAwPI1zSuvDDCps6w-xO70nmrfddqg/rs:fit/g:sm/q:90/h:524/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NDQx/NjkwLTE3NTE1NzEy/MjItNTg4OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Skull Snaps & The Audible Doctor",
+      "title": "Snapped (Audible Doctor Master Edit)",
+      "release_title": "Skull Snaps Meets The Audible Doctor - Snapped / I'm Your Pimp",
+      "year": "2005",
+      "label": "Ten12 Records",
+      "country": "US",
+      "discogs_id": 670034,
+      "rating_avg": 4.78,
+      "rating_count": 23,
+      "cover_image": "https://i.discogs.com/uTULF784ol-yDjmYdxX_gM13VOX3L-aP8qnTibRw7M8/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3MDAz/NC0xMzM1NzcxODgw/LmdpZg.jpeg"
+    }
+  ]
+}
