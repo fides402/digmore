@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Jonathan Butler",
+      "title": "What Would You Do For Love (Radio Edit)",
+      "release_title": "Jonathan Butler - What Would You Do For Love",
+      "year": "1999",
+      "label": "N-Coded Music",
+      "country": "US",
+      "discogs_id": 7374888,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/pAnPnnqs4x9q3LEbRHT8lEJNLLONlc47YCwWEXoLBfA/rs:fit/g:sm/q:90/h:518/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNzQ4/ODgtMTQ0MDExMzI5/Ny02MTI5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Jimmy Castor Bunch & The Everything Man",
+      "title": "E-Man Groovin'",
+      "release_title": "The Jimmy Castor Bunch Featuring The Everything Man - E-Man Groovin'",
+      "year": "1976",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 6849319,
+      "rating_avg": 4.0,
+      "rating_count": 19,
+      "cover_image": "https://i.discogs.com/HO6cP93WDCFfNJA5sVk_OnOVqSGTdLV6FsGLLOk4z7Y/rs:fit/g:sm/q:90/h:480/w:484/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NDkz/MTktMTQyNzk2ODU4/MS03NTA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Fred Jackson",
+      "title": "Mr. B.J.",
+      "release_title": "Fred Jackson - Hootin' 'N Tootin'",
+      "year": "2009",
+      "label": "Analogue Productions",
+      "country": "US",
+      "discogs_id": 4412307,
+      "rating_avg": 4.86,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/avPzvCdqDe5KdrM26-R3eqGUD7QWNN_u7-aCjMhttgc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTIz/MDctMTM2NDE5OTMz/MS03MDE5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lannie McMillan",
+      "title": "Love Is Music",
+      "release_title": "Lannie McMillan - Breakin' Through",
+      "year": "1980",
+      "label": "Momisey Records",
+      "country": "US",
+      "discogs_id": 35964340,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/crVUhWy860g9PKNGortmyci0DpRBfSUO7GW1VHE1Qpg/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1OTY0/MzQwLTE3NjYxMzQ0/NjMtNTY3My5qcGVn.jpeg"
+    },
+    {
+      "artist": "The George Gruntz Concert Jazz Band",
+      "title": "Giuseppi",
+      "release_title": "The George Gruntz Concert Jazz Band - Blues 'N Dues Et Cetera",
+      "year": "1991",
+      "label": "Enja Records",
+      "country": "US",
+      "discogs_id": 17022285,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/3OOdp2O49KwSQASzmf_u3DsAxd1zdqRBwmxAPscjvUo/rs:fit/g:sm/q:90/h:493/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDIy/Mjg1LTE2NDQ5ODU3/NTgtNzU4OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stefon Harris",
+      "title": "Drum Storm",
+      "release_title": "Stefon Harris - A Cloud Of Red Dust",
+      "year": "1998",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 4773720,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/QhskuKqA8YI9V8kPbim7rwzOnceUKtqbYMe519BIOrc/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NzM3/MjAtMTU0NDM1NjU0/MC0xMDM4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ahmad Jamal Trio",
+      "title": "You're My Everything",
+      "release_title": "Ahmad Jamal Trio - The Awakening",
+      "year": "1986",
+      "label": "MCA Impulse!",
+      "country": "US",
+      "discogs_id": 3019515,
+      "rating_avg": 4.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/OQNsPm3gyxQmV4X45r0Iny-WMYPh26wEp2gw3r_gvpI/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTk1/MTUtMTQyMzA2OTc0/OS05NTE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Fred Jackson",
+      "title": "Minor Exposure",
+      "release_title": "Fred Jackson - Hootin' 'N Tootin'",
+      "year": "2009",
+      "label": "Analogue Productions",
+      "country": "US",
+      "discogs_id": 4412307,
+      "rating_avg": 4.86,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/avPzvCdqDe5KdrM26-R3eqGUD7QWNN_u7-aCjMhttgc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTIz/MDctMTM2NDE5OTMz/MS03MDE5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Modern Man & Tal Pearsall",
+      "title": "Call The Law (Bonus Beats)",
+      "release_title": "Modern Man Featuring Tal Pearsall - Call The Law",
+      "year": "1986",
+      "label": "Saturn Records",
+      "country": "US",
+      "discogs_id": 2487655,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/6QEI_usB50jAEHZfl6Mt0dGu2g5xcKYt95e_XXIzHTQ/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODc2/NTUtMTQ1MDUzNDk0/NS02NDc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The George Gruntz Concert Jazz Band",
+      "title": "Blues 'N Dues Et Cetera",
+      "release_title": "The George Gruntz Concert Jazz Band - Blues 'N Dues Et Cetera",
+      "year": "1991",
+      "label": "Enja Records",
+      "country": "US",
+      "discogs_id": 17022285,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/3OOdp2O49KwSQASzmf_u3DsAxd1zdqRBwmxAPscjvUo/rs:fit/g:sm/q:90/h:493/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDIy/Mjg1LTE2NDQ5ODU3/NTgtNzU4OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Modern Man & Tal Pearsall",
+      "title": "Call The Law (Dance Mix)",
+      "release_title": "Modern Man Featuring Tal Pearsall - Call The Law",
+      "year": "1986",
+      "label": "Saturn Records",
+      "country": "US",
+      "discogs_id": 2487655,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/6QEI_usB50jAEHZfl6Mt0dGu2g5xcKYt95e_XXIzHTQ/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODc2/NTUtMTQ1MDUzNDk0/NS02NDc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Morgana King",
+      "title": "It Only Happens When I Dance With You",
+      "release_title": "Morgana King - I Just Can't Stop Loving You",
+      "year": "1992",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 14013357,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/0z8qxN7rHHDxMiPt0KrFpL2oepCTGu7hoJN5OtHvA7s/rs:fit/g:sm/q:90/h:600/w:397/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDEz/MzU3LTE1NjYwNzYy/NTMtNTQzNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Modern Man & Tal Pearsall",
+      "title": "Call The Law (Dub Mix)",
+      "release_title": "Modern Man Featuring Tal Pearsall - Call The Law",
+      "year": "1986",
+      "label": "Saturn Records",
+      "country": "US",
+      "discogs_id": 2487655,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/6QEI_usB50jAEHZfl6Mt0dGu2g5xcKYt95e_XXIzHTQ/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODc2/NTUtMTQ1MDUzNDk0/NS02NDc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eric Plaks Quintet",
+      "title": "All The Things You Are",
+      "release_title": "Eric Plaks Quintet - Some Ones",
+      "year": "2014",
+      "label": "Cadence Jazz Records",
+      "country": "US",
+      "discogs_id": 10564334,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Z1t0m41G3ejA8ijXkVuTUk3okZqeadVL_iOfq1N_MsI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTY0/MzM0LTE0OTk5Nzkz/OTYtMjY4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Morgana King",
+      "title": "How About You",
+      "release_title": "Morgana King - I Just Can't Stop Loving You",
+      "year": "1992",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 14013357,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/0z8qxN7rHHDxMiPt0KrFpL2oepCTGu7hoJN5OtHvA7s/rs:fit/g:sm/q:90/h:600/w:397/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDEz/MzU3LTE1NjYwNzYy/NTMtNTQzNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Modern Man & Tal Pearsall",
+      "title": "Call The Law (Acapella)",
+      "release_title": "Modern Man Featuring Tal Pearsall - Call The Law",
+      "year": "1986",
+      "label": "Saturn Records",
+      "country": "US",
+      "discogs_id": 2487655,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/6QEI_usB50jAEHZfl6Mt0dGu2g5xcKYt95e_XXIzHTQ/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODc2/NTUtMTQ1MDUzNDk0/NS02NDc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Morgana King",
+      "title": "They All Laughed",
+      "release_title": "Morgana King - I Just Can't Stop Loving You",
+      "year": "1992",
+      "label": "Muse Records",
+      "country": "US",
+      "discogs_id": 14013357,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/0z8qxN7rHHDxMiPt0KrFpL2oepCTGu7hoJN5OtHvA7s/rs:fit/g:sm/q:90/h:600/w:397/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MDEz/MzU3LTE1NjYwNzYy/NTMtNTQzNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lisa Sokolov",
+      "title": "Sunnyside Of The Street",
+      "release_title": "Lisa Sokolov - Lazy Afternoon",
+      "year": "1999",
+      "label": "Laughing Horse Records",
+      "country": "US",
+      "discogs_id": 8353651,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/RKd2WCl1g7Lzm-eQallWABhpd4PyVS-Siy6Bw8IMBtA/rs:fit/g:sm/q:90/h:432/w:430/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNTM2/NTEtMTQ1OTk1NTQy/Mi01MDA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Herbie Hancock",
+      "title": "Trust Me",
+      "release_title": "Herbie Hancock - Ready Or Not / Trust Me",
+      "year": "1979",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 15606188,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/i8QL0kx6Xmzc3JC4nU1qVvcvt7w_Lmgss3YtUZIujMc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjA2/MTg4LTE1OTQ0MTY1/MTktNDM4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lannie McMillan",
+      "title": "Breakin' Through",
+      "release_title": "Lannie McMillan - Breakin' Through",
+      "year": "1980",
+      "label": "Momisey Records",
+      "country": "US",
+      "discogs_id": 35964340,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/crVUhWy860g9PKNGortmyci0DpRBfSUO7GW1VHE1Qpg/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1OTY0/MzQwLTE3NjYxMzQ0/NjMtNTY3My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Herbie Hancock",
+      "title": "Ready Or Not",
+      "release_title": "Herbie Hancock - Ready Or Not / Trust Me",
+      "year": "1979",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 15606188,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/i8QL0kx6Xmzc3JC4nU1qVvcvt7w_Lmgss3YtUZIujMc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjA2/MTg4LTE1OTQ0MTY1/MTktNDM4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stefon Harris",
+      "title": "Jamo",
+      "release_title": "Stefon Harris - A Cloud Of Red Dust",
+      "year": "1998",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 4773720,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/QhskuKqA8YI9V8kPbim7rwzOnceUKtqbYMe519BIOrc/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NzM3/MjAtMTU0NDM1NjU0/MC0xMDM4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pat Martino",
+      "title": "Road Song",
+      "release_title": "Pat Martino - Giants Of Jazz ~ Pat Martino",
+      "year": "2004",
+      "label": "Savoy Jazz",
+      "country": "US",
+      "discogs_id": 17864566,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Lhw5MVxIrZTOlkAmOfrrGq7phuROtJiZya259ABVsJ0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODY0/NTY2LTE2MTU5MTQ4/ODktMjU5MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fred Jackson",
+      "title": "Preach Brother",
+      "release_title": "Fred Jackson - Hootin' 'N Tootin'",
+      "year": "2009",
+      "label": "Analogue Productions",
+      "country": "US",
+      "discogs_id": 4412307,
+      "rating_avg": 4.86,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/avPzvCdqDe5KdrM26-R3eqGUD7QWNN_u7-aCjMhttgc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTIz/MDctMTM2NDE5OTMz/MS03MDE5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Jimmy Castor Bunch & The Everything Man",
+      "title": "Everything Is Beautiful To Me",
+      "release_title": "The Jimmy Castor Bunch Featuring The Everything Man - E-Man Groovin'",
+      "year": "1976",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 6849319,
+      "rating_avg": 4.0,
+      "rating_count": 19,
+      "cover_image": "https://i.discogs.com/HO6cP93WDCFfNJA5sVk_OnOVqSGTdLV6FsGLLOk4z7Y/rs:fit/g:sm/q:90/h:480/w:484/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NDkz/MTktMTQyNzk2ODU4/MS03NTA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nina Simone",
+      "title": "Don't Let Me Be Misunderstood",
+      "release_title": "Nina Simone - For Lovers",
+      "year": "2005",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 24706394,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/i9ve63KDkGw3iElhHTTSKgpjHHtrIxm8dMvLKfTX9tQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NzA2/Mzk0LTE2NjQ5MzQx/NTQtNzc5My5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Jimmy Castor Bunch & The Everything Man",
+      "title": "Dracula Pt. I",
+      "release_title": "The Jimmy Castor Bunch Featuring The Everything Man - E-Man Groovin'",
+      "year": "1976",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 6849319,
+      "rating_avg": 4.0,
+      "rating_count": 19,
+      "cover_image": "https://i.discogs.com/HO6cP93WDCFfNJA5sVk_OnOVqSGTdLV6FsGLLOk4z7Y/rs:fit/g:sm/q:90/h:480/w:484/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NDkz/MTktMTQyNzk2ODU4/MS03NTA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jonathan Butler",
+      "title": "What Would You Do For Love (Radio Edit) (Alternate Mix)",
+      "release_title": "Jonathan Butler - What Would You Do For Love",
+      "year": "1999",
+      "label": "N-Coded Music",
+      "country": "US",
+      "discogs_id": 7374888,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/pAnPnnqs4x9q3LEbRHT8lEJNLLONlc47YCwWEXoLBfA/rs:fit/g:sm/q:90/h:518/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNzQ4/ODgtMTQ0MDExMzI5/Ny02MTI5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stefon Harris",
+      "title": "Sacret Forest",
+      "release_title": "Stefon Harris - A Cloud Of Red Dust",
+      "year": "1998",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 4773720,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/QhskuKqA8YI9V8kPbim7rwzOnceUKtqbYMe519BIOrc/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3NzM3/MjAtMTU0NDM1NjU0/MC0xMDM4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lisa Sokolov",
+      "title": "Tag",
+      "release_title": "Lisa Sokolov - Lazy Afternoon",
+      "year": "1999",
+      "label": "Laughing Horse Records",
+      "country": "US",
+      "discogs_id": 8353651,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/RKd2WCl1g7Lzm-eQallWABhpd4PyVS-Siy6Bw8IMBtA/rs:fit/g:sm/q:90/h:432/w:430/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNTM2/NTEtMTQ1OTk1NTQy/Mi01MDA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Nina Simone",
+      "title": "If You Knew/Let It Be Me",
+      "release_title": "Nina Simone - For Lovers",
+      "year": "2005",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 24706394,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/i9ve63KDkGw3iElhHTTSKgpjHHtrIxm8dMvLKfTX9tQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NzA2/Mzk0LTE2NjQ5MzQx/NTQtNzc5My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Nina Simone",
+      "title": "What More Can I Say",
+      "release_title": "Nina Simone - For Lovers",
+      "year": "2005",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 24706394,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/i9ve63KDkGw3iElhHTTSKgpjHHtrIxm8dMvLKfTX9tQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NzA2/Mzk0LTE2NjQ5MzQx/NTQtNzc5My5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Crusaders",
+      "title": "Dead End",
+      "release_title": "Crusaders* - Dead End",
+      "year": "1984",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 2047058,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/AOhri90ZJWCaA7ugQNXc0fgWbKeIqILO8NmvNwjHzoY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNDcw/NTgtMTI3ODYzMDgx/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fred Jackson",
+      "title": "Easin' On Down",
+      "release_title": "Fred Jackson - Hootin' 'N Tootin'",
+      "year": "2009",
+      "label": "Analogue Productions",
+      "country": "US",
+      "discogs_id": 4412307,
+      "rating_avg": 4.86,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/avPzvCdqDe5KdrM26-R3eqGUD7QWNN_u7-aCjMhttgc/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0MTIz/MDctMTM2NDE5OTMz/MS03MDE5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lisa Sokolov",
+      "title": "Aboriginal Song",
+      "release_title": "Lisa Sokolov - Lazy Afternoon",
+      "year": "1999",
+      "label": "Laughing Horse Records",
+      "country": "US",
+      "discogs_id": 8353651,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/RKd2WCl1g7Lzm-eQallWABhpd4PyVS-Siy6Bw8IMBtA/rs:fit/g:sm/q:90/h:432/w:430/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNTM2/NTEtMTQ1OTk1NTQy/Mi01MDA4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Jimmy Castor Bunch & The Everything Man",
+      "title": "I Love A Mellow Groove",
+      "release_title": "The Jimmy Castor Bunch Featuring The Everything Man - E-Man Groovin'",
+      "year": "1976",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 6849319,
+      "rating_avg": 4.0,
+      "rating_count": 19,
+      "cover_image": "https://i.discogs.com/HO6cP93WDCFfNJA5sVk_OnOVqSGTdLV6FsGLLOk4z7Y/rs:fit/g:sm/q:90/h:480/w:484/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NDkz/MTktMTQyNzk2ODU4/MS03NTA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pat Martino",
+      "title": "Alone Together",
+      "release_title": "Pat Martino - Giants Of Jazz ~ Pat Martino",
+      "year": "2004",
+      "label": "Savoy Jazz",
+      "country": "US",
+      "discogs_id": 17864566,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Lhw5MVxIrZTOlkAmOfrrGq7phuROtJiZya259ABVsJ0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODY0/NTY2LTE2MTU5MTQ4/ODktMjU5MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lannie McMillan",
+      "title": "Mercy Mercy",
+      "release_title": "Lannie McMillan - Breakin' Through",
+      "year": "1980",
+      "label": "Momisey Records",
+      "country": "US",
+      "discogs_id": 35964340,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/crVUhWy860g9PKNGortmyci0DpRBfSUO7GW1VHE1Qpg/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1OTY0/MzQwLTE3NjYxMzQ0/NjMtNTY3My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pat Martino",
+      "title": "How Insensitive",
+      "release_title": "Pat Martino - Giants Of Jazz ~ Pat Martino",
+      "year": "2004",
+      "label": "Savoy Jazz",
+      "country": "US",
+      "discogs_id": 17864566,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Lhw5MVxIrZTOlkAmOfrrGq7phuROtJiZya259ABVsJ0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODY0/NTY2LTE2MTU5MTQ4/ODktMjU5MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eric Plaks Quintet",
+      "title": "42nd Street",
+      "release_title": "Eric Plaks Quintet - Some Ones",
+      "year": "2014",
+      "label": "Cadence Jazz Records",
+      "country": "US",
+      "discogs_id": 10564334,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Z1t0m41G3ejA8ijXkVuTUk3okZqeadVL_iOfq1N_MsI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTY0/MzM0LTE0OTk5Nzkz/OTYtMjY4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ahmad Jamal Trio",
+      "title": "Stolen Moments",
+      "release_title": "Ahmad Jamal Trio - The Awakening",
+      "year": "1986",
+      "label": "MCA Impulse!",
+      "country": "US",
+      "discogs_id": 3019515,
+      "rating_avg": 4.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/OQNsPm3gyxQmV4X45r0Iny-WMYPh26wEp2gw3r_gvpI/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMTk1/MTUtMTQyMzA2OTc0/OS05NTE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The George Gruntz Concert Jazz Band",
+      "title": "Forest Cathedral",
+      "release_title": "The George Gruntz Concert Jazz Band - Blues 'N Dues Et Cetera",
+      "year": "1991",
+      "label": "Enja Records",
+      "country": "US",
+      "discogs_id": 17022285,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/3OOdp2O49KwSQASzmf_u3DsAxd1zdqRBwmxAPscjvUo/rs:fit/g:sm/q:90/h:493/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MDIy/Mjg1LTE2NDQ5ODU3/NTgtNzU4OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eric Plaks Quintet",
+      "title": "Miniature Lasagna",
+      "release_title": "Eric Plaks Quintet - Some Ones",
+      "year": "2014",
+      "label": "Cadence Jazz Records",
+      "country": "US",
+      "discogs_id": 10564334,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Z1t0m41G3ejA8ijXkVuTUk3okZqeadVL_iOfq1N_MsI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTY0/MzM0LTE0OTk5Nzkz/OTYtMjY4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eric Plaks Quintet",
+      "title": "Loni's Tune",
+      "release_title": "Eric Plaks Quintet - Some Ones",
+      "year": "2014",
+      "label": "Cadence Jazz Records",
+      "country": "US",
+      "discogs_id": 10564334,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Z1t0m41G3ejA8ijXkVuTUk3okZqeadVL_iOfq1N_MsI/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNTY0/MzM0LTE0OTk5Nzkz/OTYtMjY4NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pat Martino",
+      "title": "Impressions",
+      "release_title": "Pat Martino - Giants Of Jazz ~ Pat Martino",
+      "year": "2004",
+      "label": "Savoy Jazz",
+      "country": "US",
+      "discogs_id": 17864566,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Lhw5MVxIrZTOlkAmOfrrGq7phuROtJiZya259ABVsJ0/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3ODY0/NTY2LTE2MTU5MTQ4/ODktMjU5MS5qcGVn.jpeg"
+    }
+  ]
+}
