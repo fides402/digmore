@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Macy Gray",
+      "title": "Lucy",
+      "release_title": "Macy Gray - Stripped",
+      "year": "2016",
+      "label": "Chesky Records",
+      "country": "US",
+      "discogs_id": 9129258,
+      "rating_avg": 4.43,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/VSD5XNvzjy7Svg2IzUbJLKXS1yxaLT64UsEGeYqhJbU/rs:fit/g:sm/q:90/h:555/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMjky/NTgtMTQ3NTI3Mjg3/OS05MDE4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Doug Carn & Jean Carn",
+      "title": "Acknowledgement",
+      "release_title": "Doug Carn Featuring The Voice Of Jean Carn - Infant Eyes",
+      "year": "1997",
+      "label": "Black Jazz Records",
+      "country": "US",
+      "discogs_id": 1148003,
+      "rating_avg": 4.11,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/UO9Wy76MwdEmKbX2D-GKTYM_e7vbF3MiYPrKN3r1c6U/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDgw/MDMtMTc0ODMxNTM2/OC01MjUwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Doug Carn & Jean Carn",
+      "title": "Peace",
+      "release_title": "Doug Carn Featuring The Voice Of Jean Carn - Infant Eyes",
+      "year": "1997",
+      "label": "Black Jazz Records",
+      "country": "US",
+      "discogs_id": 1148003,
+      "rating_avg": 4.11,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/UO9Wy76MwdEmKbX2D-GKTYM_e7vbF3MiYPrKN3r1c6U/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDgw/MDMtMTc0ODMxNTM2/OC01MjUwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Brecker Brothers",
+      "title": "Keep It Steady (Brecker Bump)",
+      "release_title": "The Brecker Brothers Band* - Back To Back",
+      "year": "1976",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 9269293,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/okrQ_04UrhnUd8xqKrYCVEqKys_rnI6yasB1ZXSmFh8/rs:fit/g:sm/q:90/h:600/w:438/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNjky/OTMtMTYyMjgyNzYy/MS0xNDkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eddie \"Lockjaw\" Davis & Shirley Scott & Jerome Richardson",
+      "title": "Avalon",
+      "release_title": "Eddie \"Lockjaw\" Davis with Shirley Scott, Jerome Richardson - The Eddie \"Lockjaw\" Davis Cookbook Vol. 1",
+      "year": "2006",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 27657420,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/W-Y-Cn4G-rXxGnpJFdv3XYuj0QDuyL1ziYKp5gCkfHQ/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjU3/NDIwLTE2ODkxOTI2/MzgtMjk1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Taja Sevelle",
+      "title": "Popular (Edit)",
+      "release_title": "Taja Sevelle - Popular",
+      "year": "1988",
+      "label": "Paisley Park",
+      "country": "US",
+      "discogs_id": 569908,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/4A6CpWaSGtToP-y6-dDk0flnOncT6mV25w_4rRlTz88/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2OTkw/OC0xNTYzOTU0NDUy/LTU4OTYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Doug Carn & Jean Carn",
+      "title": "Moon Child",
+      "release_title": "Doug Carn Featuring The Voice Of Jean Carn - Infant Eyes",
+      "year": "1997",
+      "label": "Black Jazz Records",
+      "country": "US",
+      "discogs_id": 1148003,
+      "rating_avg": 4.11,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/UO9Wy76MwdEmKbX2D-GKTYM_e7vbF3MiYPrKN3r1c6U/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDgw/MDMtMTc0ODMxNTM2/OC01MjUwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cameo",
+      "title": "I Care For You",
+      "release_title": "Cameo - Shake Your Pants",
+      "year": "1980",
+      "label": "Chocolate City",
+      "country": "US",
+      "discogs_id": 11735638,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/PSo1hQkohH7fkCwu3mN0UP71svyTG38d6YzmaurbbQs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNzM1/NjM4LTE3Mzk4MTMx/MDMtMTcwNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Places And Spaces",
+      "release_title": "Donald Byrd - Places And Spaces",
+      "year": "1975",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 13919311,
+      "rating_avg": 4.71,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/ma9_csTNQxG8JBgcmmwnKPe79Zub4ZKPOMEDxmjZGD0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTE5/MzExLTE1NjQwNjg2/NDYtNjAxNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ann Byers",
+      "title": "If You Can't Stand The Heat Get Out Of The Kitchen",
+      "release_title": "Ann Byers - If You Can't Stand The Heat Get Out Of The Kitchen / Should I Follow My Heart Or My Mind",
+      "year": "1976",
+      "label": "Virtue",
+      "country": "US",
+      "discogs_id": 5090236,
+      "rating_avg": 4.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/9MbC6q9ACzc4L_m5D_Jtpn-um8_ct2ctUxybGonMQfY/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUwOTAy/MzYtMTYwNjkzNTYz/NS04NDQ0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Brecker Brothers",
+      "title": "What Can A Miracle Do",
+      "release_title": "The Brecker Brothers Band* - Back To Back",
+      "year": "1976",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 9269293,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/okrQ_04UrhnUd8xqKrYCVEqKys_rnI6yasB1ZXSmFh8/rs:fit/g:sm/q:90/h:600/w:438/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNjky/OTMtMTYyMjgyNzYy/MS0xNDkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Brecker Brothers",
+      "title": "Slick Stuff",
+      "release_title": "The Brecker Brothers Band* - Back To Back",
+      "year": "1976",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 9269293,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/okrQ_04UrhnUd8xqKrYCVEqKys_rnI6yasB1ZXSmFh8/rs:fit/g:sm/q:90/h:600/w:438/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyNjky/OTMtMTYyMjgyNzYy/MS0xNDkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eddie \"Lockjaw\" Davis & Shirley Scott & Jerome Richardson",
+      "title": "But Beautiful",
+      "release_title": "Eddie \"Lockjaw\" Davis with Shirley Scott, Jerome Richardson - The Eddie \"Lockjaw\" Davis Cookbook Vol. 1",
+      "year": "2006",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 27657420,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/W-Y-Cn4G-rXxGnpJFdv3XYuj0QDuyL1ziYKp5gCkfHQ/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjU3/NDIwLTE2ODkxOTI2/MzgtMjk1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Herbie Mann",
+      "title": "Push Push",
+      "release_title": "Various - Heavy Flute",
+      "year": "2000",
+      "label": "Label M",
+      "country": "US",
+      "discogs_id": 835305,
+      "rating_avg": 4.25,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/OpuJJS40fvBtPOZpDcwcOMgr6a0OpHUb6kj8_PmlDKU/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNTMw/NS0xMzI5MDE0MjEy/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Roland Kirk",
+      "title": "One Ton",
+      "release_title": "Various - Heavy Flute",
+      "year": "2000",
+      "label": "Label M",
+      "country": "US",
+      "discogs_id": 835305,
+      "rating_avg": 4.25,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/OpuJJS40fvBtPOZpDcwcOMgr6a0OpHUb6kj8_PmlDKU/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNTMw/NS0xMzI5MDE0MjEy/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ella Fitzgerald",
+      "title": "Misty",
+      "release_title": "Ella Fitzgerald - Let No Man Write My Epitaph",
+      "year": "2014",
+      "label": "Analogue Productions",
+      "country": "US",
+      "discogs_id": 7440407,
+      "rating_avg": 4.89,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/tYHhyUyqNr_rhFbZbbWbtZHqsjJD2-ZAR9SQQwFlo9g/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0NDA0/MDctMTQ0MTU1NTYw/OS0yNTE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Taja Sevelle",
+      "title": "Popular (Remix/Edit)",
+      "release_title": "Taja Sevelle - Popular",
+      "year": "1988",
+      "label": "Paisley Park",
+      "country": "US",
+      "discogs_id": 569908,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/4A6CpWaSGtToP-y6-dDk0flnOncT6mV25w_4rRlTz88/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2OTkw/OC0xNTYzOTU0NDUy/LTU4OTYuanBlZw.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Change (Makes You Want To Hustle)",
+      "release_title": "Donald Byrd - Places And Spaces",
+      "year": "1975",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 13919311,
+      "rating_avg": 4.71,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/ma9_csTNQxG8JBgcmmwnKPe79Zub4ZKPOMEDxmjZGD0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTE5/MzExLTE1NjQwNjg2/NDYtNjAxNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Leo Wright",
+      "title": "The Wiggler",
+      "release_title": "Various - Heavy Flute",
+      "year": "2000",
+      "label": "Label M",
+      "country": "US",
+      "discogs_id": 835305,
+      "rating_avg": 4.25,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/OpuJJS40fvBtPOZpDcwcOMgr6a0OpHUb6kj8_PmlDKU/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzNTMw/NS0xMzI5MDE0MjEy/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eddie Harris",
+      "title": "How Can I Find Some Way To Tell You",
+      "release_title": "Eddie Harris - How Can You Live Like That?",
+      "year": "1977",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 6485679,
+      "rating_avg": 4.0,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/2OMUzgH_3HagH70PV7ubNGiYIDigBX5vI1hydnaihu8/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0ODU2/NzktMTQyMDM2NzY5/NS03ODkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eddie Harris",
+      "title": "Love Is Too Much To Touch",
+      "release_title": "Eddie Harris - How Can You Live Like That?",
+      "year": "1977",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 6485679,
+      "rating_avg": 4.0,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/2OMUzgH_3HagH70PV7ubNGiYIDigBX5vI1hydnaihu8/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0ODU2/NzktMTQyMDM2NzY5/NS03ODkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Donald Byrd",
+      "title": "Night Whistler",
+      "release_title": "Donald Byrd - Places And Spaces",
+      "year": "1975",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 13919311,
+      "rating_avg": 4.71,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/ma9_csTNQxG8JBgcmmwnKPe79Zub4ZKPOMEDxmjZGD0/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTE5/MzExLTE1NjQwNjg2/NDYtNjAxNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eddie Harris",
+      "title": "Nothing Else To Do",
+      "release_title": "Eddie Harris - How Can You Live Like That?",
+      "year": "1977",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 6485679,
+      "rating_avg": 4.0,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/2OMUzgH_3HagH70PV7ubNGiYIDigBX5vI1hydnaihu8/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0ODU2/NzktMTQyMDM2NzY5/NS03ODkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dick McGarvin",
+      "title": "Peaceful",
+      "release_title": "Dick McGarvin - Peaceful",
+      "year": "2004",
+      "label": "Uncle Bear Records",
+      "country": "US",
+      "discogs_id": 6920970,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/GyouPk_96UJ8Lz6Szus9auIGOrPRJkAaJvoc6dtKLNE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MjA5/NzAtMTY3ODE0NTI2/Ny02NTgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jonathan Butler",
+      "title": "What Would You Do For Love (Radio Edit) (Alternate Mix)",
+      "release_title": "Jonathan Butler - What Would You Do For Love",
+      "year": "1999",
+      "label": "N-Coded Music",
+      "country": "US",
+      "discogs_id": 7374888,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/pAnPnnqs4x9q3LEbRHT8lEJNLLONlc47YCwWEXoLBfA/rs:fit/g:sm/q:90/h:518/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNzQ4/ODgtMTQ0MDExMzI5/Ny02MTI5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cyril Neville & The Uptown Allstars",
+      "title": "Just For The Funk Of It",
+      "release_title": "Cyril Neville And The Uptown Allstars* - For The Funk Of It",
+      "year": "2003",
+      "label": "Kongo Square Records",
+      "country": "US",
+      "discogs_id": 37108521,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/oP0eijjB6x2wEvBZqQgkk1uECV5xOVLiB5P2Swn59jw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTA4/NTIxLTE3NzY2OTY2/MDQtMjcyNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dick McGarvin",
+      "title": "Rusty Ships & Sandcastles",
+      "release_title": "Dick McGarvin - Peaceful",
+      "year": "2004",
+      "label": "Uncle Bear Records",
+      "country": "US",
+      "discogs_id": 6920970,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/GyouPk_96UJ8Lz6Szus9auIGOrPRJkAaJvoc6dtKLNE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MjA5/NzAtMTY3ODE0NTI2/Ny02NTgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sho Nuff",
+      "title": "Steppin' Out",
+      "release_title": "Sho-Nuff* - I Live Across The Street / Steppin' Out",
+      "year": "1978",
+      "label": "Stax",
+      "country": "US",
+      "discogs_id": 20523370,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/iWGgYZ99fXVMG45XkbFPeCdEgTfB3gsYp-_ACzghRYw/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTIz/MzcwLTE2MzM3Mzcy/NzAtOTE5Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eddie \"Lockjaw\" Davis & Shirley Scott & Jerome Richardson",
+      "title": "Three Deuces",
+      "release_title": "Eddie \"Lockjaw\" Davis with Shirley Scott, Jerome Richardson - The Eddie \"Lockjaw\" Davis Cookbook Vol. 1",
+      "year": "2006",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 27657420,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/W-Y-Cn4G-rXxGnpJFdv3XYuj0QDuyL1ziYKp5gCkfHQ/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjU3/NDIwLTE2ODkxOTI2/MzgtMjk1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dick McGarvin",
+      "title": "Nova",
+      "release_title": "Dick McGarvin - Peaceful",
+      "year": "2004",
+      "label": "Uncle Bear Records",
+      "country": "US",
+      "discogs_id": 6920970,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/GyouPk_96UJ8Lz6Szus9auIGOrPRJkAaJvoc6dtKLNE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MjA5/NzAtMTY3ODE0NTI2/Ny02NTgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Macy Gray",
+      "title": "Redemption Song",
+      "release_title": "Macy Gray - Stripped",
+      "year": "2016",
+      "label": "Chesky Records",
+      "country": "US",
+      "discogs_id": 9129258,
+      "rating_avg": 4.43,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/VSD5XNvzjy7Svg2IzUbJLKXS1yxaLT64UsEGeYqhJbU/rs:fit/g:sm/q:90/h:555/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMjky/NTgtMTQ3NTI3Mjg3/OS05MDE4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ella Fitzgerald",
+      "title": "I Cried For You",
+      "release_title": "Ella Fitzgerald - Let No Man Write My Epitaph",
+      "year": "2014",
+      "label": "Analogue Productions",
+      "country": "US",
+      "discogs_id": 7440407,
+      "rating_avg": 4.89,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/tYHhyUyqNr_rhFbZbbWbtZHqsjJD2-ZAR9SQQwFlo9g/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0NDA0/MDctMTQ0MTU1NTYw/OS0yNTE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eddie \"Lockjaw\" Davis & Shirley Scott & Jerome Richardson",
+      "title": "The Chef",
+      "release_title": "Eddie \"Lockjaw\" Davis with Shirley Scott, Jerome Richardson - The Eddie \"Lockjaw\" Davis Cookbook Vol. 1",
+      "year": "2006",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 27657420,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/W-Y-Cn4G-rXxGnpJFdv3XYuj0QDuyL1ziYKp5gCkfHQ/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NjU3/NDIwLTE2ODkxOTI2/MzgtMjk1Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Doug Carn & Jean Carn",
+      "title": "Passion Dance",
+      "release_title": "Doug Carn Featuring The Voice Of Jean Carn - Infant Eyes",
+      "year": "1997",
+      "label": "Black Jazz Records",
+      "country": "US",
+      "discogs_id": 1148003,
+      "rating_avg": 4.11,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/UO9Wy76MwdEmKbX2D-GKTYM_e7vbF3MiYPrKN3r1c6U/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDgw/MDMtMTc0ODMxNTM2/OC01MjUwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cyril Neville & The Uptown Allstars",
+      "title": "Urban Rainforest",
+      "release_title": "Cyril Neville And The Uptown Allstars* - For The Funk Of It",
+      "year": "2003",
+      "label": "Kongo Square Records",
+      "country": "US",
+      "discogs_id": 37108521,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/oP0eijjB6x2wEvBZqQgkk1uECV5xOVLiB5P2Swn59jw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTA4/NTIxLTE3NzY2OTY2/MDQtMjcyNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Macy Gray",
+      "title": "I Try",
+      "release_title": "Macy Gray - Stripped",
+      "year": "2016",
+      "label": "Chesky Records",
+      "country": "US",
+      "discogs_id": 9129258,
+      "rating_avg": 4.43,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/VSD5XNvzjy7Svg2IzUbJLKXS1yxaLT64UsEGeYqhJbU/rs:fit/g:sm/q:90/h:555/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMjky/NTgtMTQ3NTI3Mjg3/OS05MDE4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jonathan Butler",
+      "title": "What Would You Do For Love (Radio Edit)",
+      "release_title": "Jonathan Butler - What Would You Do For Love",
+      "year": "1999",
+      "label": "N-Coded Music",
+      "country": "US",
+      "discogs_id": 7374888,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/pAnPnnqs4x9q3LEbRHT8lEJNLLONlc47YCwWEXoLBfA/rs:fit/g:sm/q:90/h:518/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNzQ4/ODgtMTQ0MDExMzI5/Ny02MTI5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cyril Neville & The Uptown Allstars",
+      "title": "Foxy Lady",
+      "release_title": "Cyril Neville And The Uptown Allstars* - For The Funk Of It",
+      "year": "2003",
+      "label": "Kongo Square Records",
+      "country": "US",
+      "discogs_id": 37108521,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/oP0eijjB6x2wEvBZqQgkk1uECV5xOVLiB5P2Swn59jw/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MTA4/NTIxLTE3NzY2OTY2/MDQtMjcyNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sho Nuff",
+      "title": "I Live Across The Street",
+      "release_title": "Sho-Nuff* - I Live Across The Street / Steppin' Out",
+      "year": "1978",
+      "label": "Stax",
+      "country": "US",
+      "discogs_id": 20523370,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/iWGgYZ99fXVMG45XkbFPeCdEgTfB3gsYp-_ACzghRYw/rs:fit/g:sm/q:90/h:600/w:589/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwNTIz/MzcwLTE2MzM3Mzcy/NzAtOTE5Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Huntsberry Generation",
+      "title": "Boogie Down",
+      "release_title": "Huntsberry Generation - Boogie Down",
+      "year": "1975",
+      "label": "Cee Tee",
+      "country": "US",
+      "discogs_id": 14197708,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/1v2CaLMrkxZcPB-JFW1lKWT5OgWQGQqJVH2qm5xEoH4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0MTk3/NzA4LTE1Njk5NDg1/NjYtMjM0OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Spyro Gyra",
+      "title": "Mead",
+      "release_title": "Spyro Gyra - Spyro Gyra",
+      "year": "1978",
+      "label": "Amherst Records",
+      "country": "US",
+      "discogs_id": 8998076,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/JAFupOvTmr93lgJmXXGpNbzCaB6hCgG9-ytVnxvZ6Bs/rs:fit/g:sm/q:90/h:600/w:395/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5OTgw/NzYtMTQ3MzAwMTQ2/MC01NTA0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ella Fitzgerald",
+      "title": "Then You've Never Been Blue",
+      "release_title": "Ella Fitzgerald - Let No Man Write My Epitaph",
+      "year": "2014",
+      "label": "Analogue Productions",
+      "country": "US",
+      "discogs_id": 7440407,
+      "rating_avg": 4.89,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/tYHhyUyqNr_rhFbZbbWbtZHqsjJD2-ZAR9SQQwFlo9g/rs:fit/g:sm/q:90/h:450/w:450/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0NDA0/MDctMTQ0MTU1NTYw/OS0yNTE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Macy Gray",
+      "title": "She Ain't Right For You",
+      "release_title": "Macy Gray - Stripped",
+      "year": "2016",
+      "label": "Chesky Records",
+      "country": "US",
+      "discogs_id": 9129258,
+      "rating_avg": 4.43,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/VSD5XNvzjy7Svg2IzUbJLKXS1yxaLT64UsEGeYqhJbU/rs:fit/g:sm/q:90/h:555/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMjky/NTgtMTQ3NTI3Mjg3/OS05MDE4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dick McGarvin",
+      "title": "Waltz For Tricia",
+      "release_title": "Dick McGarvin - Peaceful",
+      "year": "2004",
+      "label": "Uncle Bear Records",
+      "country": "US",
+      "discogs_id": 6920970,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/GyouPk_96UJ8Lz6Szus9auIGOrPRJkAaJvoc6dtKLNE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5MjA5/NzAtMTY3ODE0NTI2/Ny02NTgxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cathi Walkup",
+      "title": "Why Try To Change Me Now",
+      "release_title": "Cathi Walkup - Night Owl",
+      "year": "1996",
+      "label": "Flying Weasel Enterprises",
+      "country": "US",
+      "discogs_id": 29242759,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/znCKxzcPVOwTpyk9UKcuiXLoviZKN3SwITUcULI-crE/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MjQy/NzU5LTE3NDg4Nzc4/NzctMjg0NC5qcGVn.jpeg"
+    }
+  ]
+}
