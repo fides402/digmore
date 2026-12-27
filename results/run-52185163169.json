@@ -1,0 +1,406 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-2",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Latin Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      }
+    ],
+    "countries": [
+      "Italy"
+    ],
+    "year_from": 1966,
+    "year_to": 2020,
+    "target": 10,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": false,
+    "coverage": {
+      "artists_asked": 20,
+      "artists_found": 18,
+      "fresh_lookups": 0,
+      "styles_considered": 84
+    }
+  },
+  "results": [
+    {
+      "artist": "Albert Verrecchia",
+      "title": "Leave It Behind",
+      "release_title": "Albert Verrecchia - Ritmico Moderno",
+      "year": "1977",
+      "label": "CAM",
+      "country": "Italy",
+      "discogs_id": 2312231,
+      "rating_avg": 4.53,
+      "rating_count": 15,
+      "cover_image": "https://i.discogs.com/2g8tba1MZRgAVIogcXhxSXDl7NklwGLBMDCp0nyGeDc/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTIy/MzEtMTI3NjE2MjI3/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lonnie Jordan",
+      "title": "Different Moods Of Me",
+      "release_title": "Lonnie Jordan - Different Moods Of Me",
+      "year": "1978",
+      "label": "Dischi Ricordi S.p.A.",
+      "country": "Italy",
+      "discogs_id": 4287981,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/ejP-7NY1GOa38R5M5dfogPO_mAQYb-qdmkBbGlHLeTM/rs:fit/g:sm/q:90/h:448/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyODc5/ODEtMTY0ODk3MTQ1/Mi00NTk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Santana",
+      "title": "Mother Africa - Conclusione",
+      "release_title": "Santana - Welcome",
+      "year": "1973",
+      "label": "CBS",
+      "country": "Italy",
+      "discogs_id": 14519634,
+      "rating_avg": 4.75,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/zLvz1pG3VUJifCypAmWDYT9321hO01ResgjcGlAk3WQ/rs:fit/g:sm/q:90/h:600/w:389/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTE5/NjM0LTE1NzYyMjY4/NDItNDI1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Billy Cobham / George Duke Band",
+      "title": "Do What Cha Wanna",
+      "release_title": "The Billy Cobham / George Duke Band - \"Live\" On Tour In Europe",
+      "year": "1976",
+      "label": "Atlantic",
+      "country": "Italy",
+      "discogs_id": 786281,
+      "rating_avg": 3.88,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/Nw9oTmdI1A8sCI895Kp1VZNAVlecBPTBWVMvuGs-zjU/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NjI4/MS0xMjY0MTY1MDI5/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sahib Shihab",
+      "title": "End Of A Love Affair",
+      "release_title": "Sahib Shihab - And All Those Cats",
+      "year": "1998",
+      "label": "Rearward",
+      "country": "Italy",
+      "discogs_id": 1758912,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/mjWCQQPMATumg5dJj268UnjghLuHwLOiWjyGKAyP8-4/rs:fit/g:sm/q:90/h:534/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTg5/MTItMTUzODM5OTM4/NC05OTg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Albert Verrecchia",
+      "title": "Discoteque Music",
+      "release_title": "Albert Verrecchia - Ritmico Moderno",
+      "year": "1977",
+      "label": "CAM",
+      "country": "Italy",
+      "discogs_id": 2312231,
+      "rating_avg": 4.53,
+      "rating_count": 15,
+      "cover_image": "https://i.discogs.com/2g8tba1MZRgAVIogcXhxSXDl7NklwGLBMDCp0nyGeDc/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMTIy/MzEtMTI3NjE2MjI3/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Max Roach",
+      "title": "S'il Vous Plait",
+      "release_title": "Max Roach - The Max Roach Collection - A Retrospective",
+      "year": "1988",
+      "label": "Deja Vu",
+      "country": "Italy",
+      "discogs_id": 12176686,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/5EuG7RoS0208FmtWyLQNPtPlx5mRjxtFn1Cy2wXzDz4/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTc2/Njg2LTE1Mjk4Mzky/NDctODYwNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pinto Varez Orchestra",
+      "title": "Manha De Carnaval Da \"Orfeo Negro\"",
+      "release_title": "Pinto Varez Orchestra - Stop the music",
+      "year": "1970",
+      "label": "Vedette Records",
+      "country": "Italy",
+      "discogs_id": 25013584,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/2ovzBRi86HJBm88xXl2APxhdjkf3EnSUESpSKlhZ-94/rs:fit/g:sm/q:90/h:359/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDEz/NTg0LTE2NjcyODk5/ODgtMTA1NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Chick Corea",
+      "title": "Magic Carpet",
+      "release_title": "Chick Corea - Tap Step",
+      "year": "1980",
+      "label": "Warner Bros. Records",
+      "country": "Italy",
+      "discogs_id": 3041309,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/Gm7vsYw4GGk5tWHP3lZT8PKeIErOSndzH-D95qVyyt8/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDEz/MDktMTMxMjk4MzYz/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ian Carr",
+      "title": "Suspension",
+      "release_title": "Ian Carr - Belladonna",
+      "year": "2014",
+      "label": "Timeless",
+      "country": "Italy",
+      "discogs_id": 5960933,
+      "rating_avg": 4.35,
+      "rating_count": 31,
+      "cover_image": "https://i.discogs.com/rFp0DpiWQDClZa4_r4r0WovIQ9C3YGfK51RHcgjZ2NI/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU5NjA5/MzMtMTQ2NDIwNjk4/NS00NjY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Soft Machine",
+      "title": "Peff",
+      "release_title": "Soft Machine - Bundles",
+      "year": "1975",
+      "label": "RCA",
+      "country": "Italy",
+      "discogs_id": 1352228,
+      "rating_avg": 4.08,
+      "rating_count": 52,
+      "cover_image": "https://i.discogs.com/Fljm_qQBa4duvyspdrcZrNOTKEvCc0QBBePx-OPLulA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTIy/MjgtMTY2MDQ2NTAx/OC00MTY1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Soft Machine",
+      "title": "Land Of The Bag Snake",
+      "release_title": "Soft Machine - Bundles",
+      "year": "1975",
+      "label": "RCA",
+      "country": "Italy",
+      "discogs_id": 1352228,
+      "rating_avg": 4.08,
+      "rating_count": 52,
+      "cover_image": "https://i.discogs.com/Fljm_qQBa4duvyspdrcZrNOTKEvCc0QBBePx-OPLulA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTIy/MjgtMTY2MDQ2NTAx/OC00MTY1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Neil Ardley",
+      "title": "Epilogue",
+      "release_title": "Neil Ardley - Kaleidoscope Of Rainbows",
+      "year": "1976",
+      "label": "Gull",
+      "country": "Italy",
+      "discogs_id": 4875268,
+      "rating_avg": 4.67,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/wE2XoncmGMmWs9nVqOrSpJe7yBeLFCGce8PwXcu-C2I/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NzUy/NjgtMTQ4NzI1NzQ1/Ny00MzU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Neil Ardley",
+      "title": "Rainbow 1",
+      "release_title": "Neil Ardley - Kaleidoscope Of Rainbows",
+      "year": "1976",
+      "label": "Gull",
+      "country": "Italy",
+      "discogs_id": 4875268,
+      "rating_avg": 4.67,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/wE2XoncmGMmWs9nVqOrSpJe7yBeLFCGce8PwXcu-C2I/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NzUy/NjgtMTQ4NzI1NzQ1/Ny00MzU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Crusaders",
+      "title": "Rhapsody And Blues",
+      "release_title": "The Crusaders - Rhapsody And Blues",
+      "year": "1980",
+      "label": "MCA Records",
+      "country": "Italy",
+      "discogs_id": 4259770,
+      "rating_avg": 4.0,
+      "rating_count": 24,
+      "cover_image": "https://i.discogs.com/OoI0e3stJ3cZuoJQvUv9EaKvWbSuG_dzzrs8HMsn8kE/rs:fit/g:sm/q:90/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNTk3/NzAtMTM1OTk4Njkw/NS0xNjY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Enrico Rava",
+      "title": "Could Be A Tango",
+      "release_title": "Enrico Rava - Chanson",
+      "year": "1994",
+      "label": "Gala Records",
+      "country": "Italy",
+      "discogs_id": 5540716,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/SLMcgyMhZIfNIIWuBoRblybKDG9tlH7KJZIgHEqoyU8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NDA3/MTYtMTQ2MDEyNDk4/OC00MjExLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Enrico Rava",
+      "title": "What's New",
+      "release_title": "Enrico Rava - Chanson",
+      "year": "1994",
+      "label": "Gala Records",
+      "country": "Italy",
+      "discogs_id": 5540716,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/SLMcgyMhZIfNIIWuBoRblybKDG9tlH7KJZIgHEqoyU8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NDA3/MTYtMTQ2MDEyNDk4/OC00MjExLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lonnie Jordan",
+      "title": "Junkie To My Music",
+      "release_title": "Lonnie Jordan - Different Moods Of Me",
+      "year": "1978",
+      "label": "Dischi Ricordi S.p.A.",
+      "country": "Italy",
+      "discogs_id": 4287981,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/ejP-7NY1GOa38R5M5dfogPO_mAQYb-qdmkBbGlHLeTM/rs:fit/g:sm/q:90/h:448/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyODc5/ODEtMTY0ODk3MTQ1/Mi00NTk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Soft Machine",
+      "title": "The Floating World",
+      "release_title": "Soft Machine - Bundles",
+      "year": "1975",
+      "label": "RCA",
+      "country": "Italy",
+      "discogs_id": 1352228,
+      "rating_avg": 4.08,
+      "rating_count": 52,
+      "cover_image": "https://i.discogs.com/Fljm_qQBa4duvyspdrcZrNOTKEvCc0QBBePx-OPLulA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTIy/MjgtMTY2MDQ2NTAx/OC00MTY1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Billy Cobham / George Duke Band",
+      "title": "Frankenstein Goes To The Disco",
+      "release_title": "The Billy Cobham / George Duke Band - \"Live\" On Tour In Europe",
+      "year": "1976",
+      "label": "Atlantic",
+      "country": "Italy",
+      "discogs_id": 786281,
+      "rating_avg": 3.88,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/Nw9oTmdI1A8sCI895Kp1VZNAVlecBPTBWVMvuGs-zjU/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc4NjI4/MS0xMjY0MTY1MDI5/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pinto Varez Orchestra",
+      "title": "In The Summertime",
+      "release_title": "Pinto Varez Orchestra - Stop the music",
+      "year": "1970",
+      "label": "Vedette Records",
+      "country": "Italy",
+      "discogs_id": 25013584,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/2ovzBRi86HJBm88xXl2APxhdjkf3EnSUESpSKlhZ-94/rs:fit/g:sm/q:90/h:359/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MDEz/NTg0LTE2NjcyODk5/ODgtMTA1NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Steely Dan",
+      "title": "Deacon Blues",
+      "release_title": "Steely Dan - Gold",
+      "year": "1982",
+      "label": "MCA Records",
+      "country": "Italy",
+      "discogs_id": 6861844,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/lA55uohJdYiO0RZGEHBoYPSxOumC5xRQfbxOTaPsJRc/rs:fit/g:sm/q:90/h:399/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY4NjE4/NDQtMTQyODIxMzQ0/MC0zNjI5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lonnie Jordan",
+      "title": "He Used To Be A Friend Of Mine",
+      "release_title": "Lonnie Jordan - Different Moods Of Me",
+      "year": "1978",
+      "label": "Dischi Ricordi S.p.A.",
+      "country": "Italy",
+      "discogs_id": 4287981,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/ejP-7NY1GOa38R5M5dfogPO_mAQYb-qdmkBbGlHLeTM/rs:fit/g:sm/q:90/h:448/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyODc5/ODEtMTY0ODk3MTQ1/Mi00NTk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Santana",
+      "title": "Light Of Life",
+      "release_title": "Santana - Welcome",
+      "year": "1973",
+      "label": "CBS",
+      "country": "Italy",
+      "discogs_id": 14519634,
+      "rating_avg": 4.75,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/zLvz1pG3VUJifCypAmWDYT9321hO01ResgjcGlAk3WQ/rs:fit/g:sm/q:90/h:600/w:389/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NTE5/NjM0LTE1NzYyMjY4/NDItNDI1Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Yoshiko Kishino",
+      "title": "Imagine",
+      "release_title": "Various - (I Got No Kick Against) Modern Jazz ● A GRP Artists' Celebration Of The Songs Of The Beatles",
+      "year": "1995",
+      "label": "GRP",
+      "country": "Italy",
+      "discogs_id": 13367675,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/3F0IutuYPznpsuqfGPtQ1bkXOYZmJgpH06S0L1xq9JE/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzY3/Njc1LTE1NTMwNzk3/NjMtNTI2MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Max Roach",
+      "title": "Stop Motion",
+      "release_title": "Max Roach - The Max Roach Collection - A Retrospective",
+      "year": "1988",
+      "label": "Deja Vu",
+      "country": "Italy",
+      "discogs_id": 12176686,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/5EuG7RoS0208FmtWyLQNPtPlx5mRjxtFn1Cy2wXzDz4/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTc2/Njg2LTE1Mjk4Mzky/NDctODYwNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Crusaders",
+      "title": "Honky Tonk Struttin'",
+      "release_title": "The Crusaders - Rhapsody And Blues",
+      "year": "1980",
+      "label": "MCA Records",
+      "country": "Italy",
+      "discogs_id": 4259770,
+      "rating_avg": 4.0,
+      "rating_count": 24,
+      "cover_image": "https://i.discogs.com/OoI0e3stJ3cZuoJQvUv9EaKvWbSuG_dzzrs8HMsn8kE/rs:fit/g:sm/q:90/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQyNTk3/NzAtMTM1OTk4Njkw/NS0xNjY5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Don Alfio",
+      "title": "Chicago Banana",
+      "release_title": "Don Alfio - Chicago Banana",
+      "year": "1972",
+      "label": "UniFunk",
+      "country": "Italy",
+      "discogs_id": 7987262,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/FGxQp2zubB7AFD2Bz_-Mfqjz_qlKRVj9mja9FYGA87U/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5ODcy/NjItMTQ1Mjk3OTMw/Ni02MjU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Chick Corea",
+      "title": "The Embrace",
+      "release_title": "Chick Corea - Tap Step",
+      "year": "1980",
+      "label": "Warner Bros. Records",
+      "country": "Italy",
+      "discogs_id": 3041309,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/Gm7vsYw4GGk5tWHP3lZT8PKeIErOSndzH-D95qVyyt8/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNDEz/MDktMTMxMjk4MzYz/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Groove Collective",
+      "title": "She's So Heavy (a/k/a I Want You)",
+      "release_title": "Various - (I Got No Kick Against) Modern Jazz ● A GRP Artists' Celebration Of The Songs Of The Beatles",
+      "year": "1995",
+      "label": "GRP",
+      "country": "Italy",
+      "discogs_id": 13367675,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/3F0IutuYPznpsuqfGPtQ1bkXOYZmJgpH06S0L1xq9JE/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzY3/Njc1LTE1NTMwNzk3/NjMtNTI2MS5qcGVn.jpeg"
+    }
+  ]
+}
