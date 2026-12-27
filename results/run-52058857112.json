@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Ernie Krivda & Friends",
+      "title": "Magic Music Box",
+      "release_title": "Ernie Krivda & Friends - Satanic",
+      "year": "1977",
+      "label": "Inner City Records",
+      "country": "US",
+      "discogs_id": 37432014,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/olO-AECf-CSP6xOxCAanlu0KQMRvwbldMQw8N5MUVtY/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDMy/MDE0LTE3Nzk2NTAw/ODQtNjc1MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Paulinho Garcia",
+      "title": "Maria Maria",
+      "release_title": "Paulinho Garcia - Jazzmineiro",
+      "year": "1996",
+      "label": "Southport",
+      "country": "US",
+      "discogs_id": 25874011,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/Y3AUH5eDYo5on8q5RVVj_ctT3PTtJ65JVe3rLYLTXZo/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODc0/MDExLTE2NzQ1ODcz/MTQtMjgzNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cal Tjader",
+      "title": "Vai Querer",
+      "release_title": "Cal Tjader - Plays The Contemporary Music Of Mexico And Brazil",
+      "year": "2000",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 24453362,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/gYFu1ocADF-iq_4QKBrOcauXmIYhwV4MvM6rEYNoYZc/rs:fit/g:sm/q:90/h:543/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDUz/MzYyLTE2NjI2NTcx/NzktMTU5Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stanley Clarke",
+      "title": "Song To John (Part 1)",
+      "release_title": "Stanley Clarke - Journey To Love",
+      "year": "1975",
+      "label": "Nemperor Records",
+      "country": "US",
+      "discogs_id": 13684765,
+      "rating_avg": 4.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/zjGjloFfIoeQXvlv1TvyzDZavxO1CF6c1uCCWqyN3AA/rs:fit/g:sm/q:90/h:534/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjg0/NzY1LTE1NTg5Nzgy/MDMtNDc2Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Al Di Meola",
+      "title": "Casino",
+      "release_title": "Al Di Meola - Casino",
+      "year": "1978",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 2821962,
+      "rating_avg": 4.29,
+      "rating_count": 35,
+      "cover_image": "https://i.discogs.com/k_W1fyVjjMejEI-TPElTwA0euSeGTUzuvWPxNpxeAX0/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MjE5/NjItMTY3ODE1MzU3/Ni05MzkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Les McCann",
+      "title": "Us",
+      "release_title": "Les McCann - Hustle To Survive",
+      "year": "1975",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 12479403,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/0eed12dc65d47e7104cbb0059bf185fdd085d2e6/images/spacer.gif"
+    },
+    {
+      "artist": "Stanley Clarke",
+      "title": "Silly Putty",
+      "release_title": "Stanley Clarke - Journey To Love",
+      "year": "1975",
+      "label": "Nemperor Records",
+      "country": "US",
+      "discogs_id": 13684765,
+      "rating_avg": 4.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/zjGjloFfIoeQXvlv1TvyzDZavxO1CF6c1uCCWqyN3AA/rs:fit/g:sm/q:90/h:534/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjg0/NzY1LTE1NTg5Nzgy/MDMtNDc2Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Flight",
+      "title": "Face To Face",
+      "release_title": "Flight (3) - Excursion Beyond",
+      "year": "1980",
+      "label": "Motown",
+      "country": "US",
+      "discogs_id": 11654709,
+      "rating_avg": 4.22,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/KpuPXAGBrUN-S4pqprsbtyaOy9dW1MK257ksn3_TK_M/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjU0/NzA5LTE1MjAxMDQy/NDItNTYwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Spyro Gyra",
+      "title": "Gotcha",
+      "release_title": "Spyro Gyra - Point Of View",
+      "year": "1989",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 25303438,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/i7ux2iklkL-ImQRllv8jLJUj7wFCiLnTqzkbDJzZ7yw/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MzAz/NDM4LTE2Njk1OTA4/MTQtMTgwMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Odell Brown",
+      "title": "Simizzoke",
+      "release_title": "Odell Brown - Odell Brown",
+      "year": "2003",
+      "label": "Paula Records",
+      "country": "US",
+      "discogs_id": 4818922,
+      "rating_avg": 4.2,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/Zq79E3vy2f-TR01PsDMVWt_icP7jmAAf4sJ0k16Fbhk/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MTg5/MjItMTM3NjQ4OTcy/OS04ODI5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Odell Brown",
+      "title": "South Of 63rd",
+      "release_title": "Odell Brown - Odell Brown",
+      "year": "2003",
+      "label": "Paula Records",
+      "country": "US",
+      "discogs_id": 4818922,
+      "rating_avg": 4.2,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/Zq79E3vy2f-TR01PsDMVWt_icP7jmAAf4sJ0k16Fbhk/rs:fit/g:sm/q:90/h:570/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4MTg5/MjItMTM3NjQ4OTcy/OS04ODI5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Al Di Meola",
+      "title": "Dark Eye Tango",
+      "release_title": "Al Di Meola - Casino",
+      "year": "1978",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 2821962,
+      "rating_avg": 4.29,
+      "rating_count": 35,
+      "cover_image": "https://i.discogs.com/k_W1fyVjjMejEI-TPElTwA0euSeGTUzuvWPxNpxeAX0/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4MjE5/NjItMTY3ODE1MzU3/Ni05MzkzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jimmy Smith",
+      "title": "Born To Groove/From You To Me To You",
+      "release_title": "Jimmy Smith - Sit On It!",
+      "year": "1977",
+      "label": "Mercury",
+      "country": "US",
+      "discogs_id": 3660533,
+      "rating_avg": 4.5,
+      "rating_count": 26,
+      "cover_image": "https://i.discogs.com/n_jRUIxnyE9uSe7HO57AV3UqeMrqNt7Wx0FPwLLHpeQ/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjA1/MzMtMTQ5MTUwMTQ1/Mi0zNDE2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kenia",
+      "title": "Moonlight",
+      "release_title": "Kenia - Project: Ivan Lins",
+      "year": "1997",
+      "label": "Mooka Records",
+      "country": "US",
+      "discogs_id": 27135879,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/rP4-IQ6E38i_ODxb4xTyIdC-KCTtKD8ObrhE4-42RhU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTM1/ODc5LTE3NzkyMDI4/MjktNjE0NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Patrice Rushen",
+      "title": "Kickin' Back",
+      "release_title": "Patrice Rushen - Before The Dawn",
+      "year": "1975",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 27430797,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/lcQmjPTTkBAXU4bR6hZKZ7s7kRB_ijYwU3RjVn5GQVc/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDMw/Nzk3LTE2ODcxOTY2/MzAtNTgzOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Les McCann",
+      "title": "Well, Cuss My Daddy",
+      "release_title": "Les McCann - Hustle To Survive",
+      "year": "1975",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 12479403,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/0eed12dc65d47e7104cbb0059bf185fdd085d2e6/images/spacer.gif"
+    },
+    {
+      "artist": "Cal Tjader",
+      "title": "Silenciosa",
+      "release_title": "Cal Tjader - Plays The Contemporary Music Of Mexico And Brazil",
+      "year": "2000",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 24453362,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/gYFu1ocADF-iq_4QKBrOcauXmIYhwV4MvM6rEYNoYZc/rs:fit/g:sm/q:90/h:543/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDUz/MzYyLTE2NjI2NTcx/NzktMTU5Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Luciana Souza",
+      "title": "Tide",
+      "release_title": "Luciana Souza - Tide",
+      "year": "2009",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 6271706,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/Uhr72cqgA0fgHLlUJv2N_y65XVeqo9dEl0M2v1kTrSM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNzE3/MDYtMTYyMTA4Mzg5/NS01MTg2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Patrice Rushen",
+      "title": "What's The Story",
+      "release_title": "Patrice Rushen - Before The Dawn",
+      "year": "1975",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 27430797,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/lcQmjPTTkBAXU4bR6hZKZ7s7kRB_ijYwU3RjVn5GQVc/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NDMw/Nzk3LTE2ODcxOTY2/MzAtNTgzOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Terje Rypdal",
+      "title": "U. 'N. I.",
+      "release_title": "Terje Rypdal - The Singles Collection",
+      "year": "1989",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 5553648,
+      "rating_avg": 4.29,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/YE_uq6YOGKP0-ek3iDKuGJkp9zXAj0zaCQIOAYk2Gak/rs:fit/g:sm/q:90/h:507/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NTM2/NDgtMTY0MTczNDYz/OC03MzM4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Terje Rypdal",
+      "title": "The Last Hero",
+      "release_title": "Terje Rypdal - The Singles Collection",
+      "year": "1989",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 5553648,
+      "rating_avg": 4.29,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/YE_uq6YOGKP0-ek3iDKuGJkp9zXAj0zaCQIOAYk2Gak/rs:fit/g:sm/q:90/h:507/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NTM2/NDgtMTY0MTczNDYz/OC03MzM4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Ernie Krivda & Friends",
+      "title": "Munchkin",
+      "release_title": "Ernie Krivda & Friends - Satanic",
+      "year": "1977",
+      "label": "Inner City Records",
+      "country": "US",
+      "discogs_id": 37432014,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/olO-AECf-CSP6xOxCAanlu0KQMRvwbldMQw8N5MUVtY/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDMy/MDE0LTE3Nzk2NTAw/ODQtNjc1MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Spyro Gyra",
+      "title": "The Unknown Soldier",
+      "release_title": "Spyro Gyra - Point Of View",
+      "year": "1989",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 25303438,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/i7ux2iklkL-ImQRllv8jLJUj7wFCiLnTqzkbDJzZ7yw/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MzAz/NDM4LTE2Njk1OTA4/MTQtMTgwMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jimmy Chamberlin Complex",
+      "title": "The Parable",
+      "release_title": "Jimmy Chamberlin Complex - The Parable",
+      "year": "2017",
+      "label": "Make Records",
+      "country": "US",
+      "discogs_id": 11288383,
+      "rating_avg": 4.57,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/zeCkaFkn3_0UG6z0rIEdA0r_0G2BFjdZnJN2csqFgZU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjg4/MzgzLTE1MTM0OTMw/NDYtOTAyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ernie Krivda & Friends",
+      "title": "Three-Legged Dance",
+      "release_title": "Ernie Krivda & Friends - Satanic",
+      "year": "1977",
+      "label": "Inner City Records",
+      "country": "US",
+      "discogs_id": 37432014,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/olO-AECf-CSP6xOxCAanlu0KQMRvwbldMQw8N5MUVtY/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDMy/MDE0LTE3Nzk2NTAw/ODQtNjc1MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ernie Krivda & Friends",
+      "title": "Song Of The Moor",
+      "release_title": "Ernie Krivda & Friends - Satanic",
+      "year": "1977",
+      "label": "Inner City Records",
+      "country": "US",
+      "discogs_id": 37432014,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/olO-AECf-CSP6xOxCAanlu0KQMRvwbldMQw8N5MUVtY/rs:fit/g:sm/q:90/h:585/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDMy/MDE0LTE3Nzk2NTAw/ODQtNjc1MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Luciana Souza",
+      "title": "Sorriu Para Mim",
+      "release_title": "Luciana Souza - Tide",
+      "year": "2009",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 6271706,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/Uhr72cqgA0fgHLlUJv2N_y65XVeqo9dEl0M2v1kTrSM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNzE3/MDYtMTYyMTA4Mzg5/NS01MTg2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Flight",
+      "title": "Excursions Beyond",
+      "release_title": "Flight (3) - Excursion Beyond",
+      "year": "1980",
+      "label": "Motown",
+      "country": "US",
+      "discogs_id": 11654709,
+      "rating_avg": 4.22,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/KpuPXAGBrUN-S4pqprsbtyaOy9dW1MK257ksn3_TK_M/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNjU0/NzA5LTE1MjAxMDQy/NDItNTYwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stanley Clarke",
+      "title": "Journey To Love",
+      "release_title": "Stanley Clarke - Journey To Love",
+      "year": "1975",
+      "label": "Nemperor Records",
+      "country": "US",
+      "discogs_id": 13684765,
+      "rating_avg": 4.8,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/zjGjloFfIoeQXvlv1TvyzDZavxO1CF6c1uCCWqyN3AA/rs:fit/g:sm/q:90/h:534/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNjg0/NzY1LTE1NTg5Nzgy/MDMtNDc2Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "John Klemmer",
+      "title": "Gardens Of Uranus",
+      "release_title": "John Klemmer - Blowin' Gold",
+      "year": "1984",
+      "label": "Chess",
+      "country": "US",
+      "discogs_id": 12195719,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/OGOVo3pYKWHY6tjY-6y8uOS1Ji1zkfdYuEHQnGSEeus/rs:fit/g:sm/q:90/h:600/w:397/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTk1/NzE5LTE1MzAyMjU5/NjAtMTE2NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Paulinho Garcia",
+      "title": "Ronco Da Cuica",
+      "release_title": "Paulinho Garcia - Jazzmineiro",
+      "year": "1996",
+      "label": "Southport",
+      "country": "US",
+      "discogs_id": 25874011,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/Y3AUH5eDYo5on8q5RVVj_ctT3PTtJ65JVe3rLYLTXZo/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODc0/MDExLTE2NzQ1ODcz/MTQtMjgzNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jimmy Chamberlin Complex",
+      "title": "El Born",
+      "release_title": "Jimmy Chamberlin Complex - The Parable",
+      "year": "2017",
+      "label": "Make Records",
+      "country": "US",
+      "discogs_id": 11288383,
+      "rating_avg": 4.57,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/zeCkaFkn3_0UG6z0rIEdA0r_0G2BFjdZnJN2csqFgZU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjg4/MzgzLTE1MTM0OTMw/NDYtOTAyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Astrud Gilberto & Stanley Turrentine",
+      "title": "Historia De Amor (Love Story) (From The Paramount Picture \"Love Story\")",
+      "release_title": "Gilberto* With Turrentine* - Gilberto With Turrentine",
+      "year": "1988",
+      "label": "CBS Associated",
+      "country": "US",
+      "discogs_id": 5344592,
+      "rating_avg": 4.31,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/cZzM3_nb8WgTHzwXtIC6ne5q1K2A7GEtpO-0mDc2Fvg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNDQ1/OTItMTU4MjU5NDIx/OS03NzYyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kenia",
+      "title": "Your Own Way",
+      "release_title": "Kenia - Project: Ivan Lins",
+      "year": "1997",
+      "label": "Mooka Records",
+      "country": "US",
+      "discogs_id": 27135879,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/rP4-IQ6E38i_ODxb4xTyIdC-KCTtKD8ObrhE4-42RhU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTM1/ODc5LTE3NzkyMDI4/MjktNjE0NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Astrud Gilberto & Stanley Turrentine",
+      "title": "Ponteio",
+      "release_title": "Gilberto* With Turrentine* - Gilberto With Turrentine",
+      "year": "1988",
+      "label": "CBS Associated",
+      "country": "US",
+      "discogs_id": 5344592,
+      "rating_avg": 4.31,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/cZzM3_nb8WgTHzwXtIC6ne5q1K2A7GEtpO-0mDc2Fvg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNDQ1/OTItMTU4MjU5NDIx/OS03NzYyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jimmy Chamberlin Complex",
+      "title": "Horus And The Pharaoh",
+      "release_title": "Jimmy Chamberlin Complex - The Parable",
+      "year": "2017",
+      "label": "Make Records",
+      "country": "US",
+      "discogs_id": 11288383,
+      "rating_avg": 4.57,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/zeCkaFkn3_0UG6z0rIEdA0r_0G2BFjdZnJN2csqFgZU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMjg4/MzgzLTE1MTM0OTMw/NDYtOTAyNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Cal Tjader",
+      "title": "Elizete",
+      "release_title": "Cal Tjader - Plays The Contemporary Music Of Mexico And Brazil",
+      "year": "2000",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 24453362,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/gYFu1ocADF-iq_4QKBrOcauXmIYhwV4MvM6rEYNoYZc/rs:fit/g:sm/q:90/h:543/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NDUz/MzYyLTE2NjI2NTcx/NzktMTU5Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jimmy Smith",
+      "title": "Slippery Hips",
+      "release_title": "Jimmy Smith - Sit On It!",
+      "year": "1977",
+      "label": "Mercury",
+      "country": "US",
+      "discogs_id": 3660533,
+      "rating_avg": 4.5,
+      "rating_count": 26,
+      "cover_image": "https://i.discogs.com/n_jRUIxnyE9uSe7HO57AV3UqeMrqNt7Wx0FPwLLHpeQ/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjA1/MzMtMTQ5MTUwMTQ1/Mi0zNDE2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jimmy Smith",
+      "title": "My Place In Space",
+      "release_title": "Jimmy Smith - Sit On It!",
+      "year": "1977",
+      "label": "Mercury",
+      "country": "US",
+      "discogs_id": 3660533,
+      "rating_avg": 4.5,
+      "rating_count": 26,
+      "cover_image": "https://i.discogs.com/n_jRUIxnyE9uSe7HO57AV3UqeMrqNt7Wx0FPwLLHpeQ/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NjA1/MzMtMTQ5MTUwMTQ1/Mi0zNDE2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Luciana Souza",
+      "title": "Amulet",
+      "release_title": "Luciana Souza - Tide",
+      "year": "2009",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 6271706,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/Uhr72cqgA0fgHLlUJv2N_y65XVeqo9dEl0M2v1kTrSM/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyNzE3/MDYtMTYyMTA4Mzg5/NS01MTg2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Terje Rypdal",
+      "title": "Coyote",
+      "release_title": "Terje Rypdal - The Singles Collection",
+      "year": "1989",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 5553648,
+      "rating_avg": 4.29,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/YE_uq6YOGKP0-ek3iDKuGJkp9zXAj0zaCQIOAYk2Gak/rs:fit/g:sm/q:90/h:507/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NTM2/NDgtMTY0MTczNDYz/OC03MzM4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Astrud Gilberto & Stanley Turrentine",
+      "title": "Vera Cruz (Instrumental)",
+      "release_title": "Gilberto* With Turrentine* - Gilberto With Turrentine",
+      "year": "1988",
+      "label": "CBS Associated",
+      "country": "US",
+      "discogs_id": 5344592,
+      "rating_avg": 4.31,
+      "rating_count": 16,
+      "cover_image": "https://i.discogs.com/cZzM3_nb8WgTHzwXtIC6ne5q1K2A7GEtpO-0mDc2Fvg/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUzNDQ1/OTItMTU4MjU5NDIx/OS03NzYyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Les McCann",
+      "title": "Got To Hustle To Survive",
+      "release_title": "Les McCann - Hustle To Survive",
+      "year": "1975",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 12479403,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/0eed12dc65d47e7104cbb0059bf185fdd085d2e6/images/spacer.gif"
+    },
+    {
+      "artist": "Terje Rypdal",
+      "title": "Mystery Man",
+      "release_title": "Terje Rypdal - The Singles Collection",
+      "year": "1989",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 5553648,
+      "rating_avg": 4.29,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/YE_uq6YOGKP0-ek3iDKuGJkp9zXAj0zaCQIOAYk2Gak/rs:fit/g:sm/q:90/h:507/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NTM2/NDgtMTY0MTczNDYz/OC03MzM4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Klemmer",
+      "title": "Here Comes The Child",
+      "release_title": "John Klemmer - Blowin' Gold",
+      "year": "1984",
+      "label": "Chess",
+      "country": "US",
+      "discogs_id": 12195719,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/OGOVo3pYKWHY6tjY-6y8uOS1Ji1zkfdYuEHQnGSEeus/rs:fit/g:sm/q:90/h:600/w:397/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTk1/NzE5LTE1MzAyMjU5/NjAtMTE2NS5qcGVn.jpeg"
+    }
+  ]
+}
