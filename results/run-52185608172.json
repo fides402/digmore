@@ -1,0 +1,402 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-3",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1969,
+    "year_to": 2022,
+    "target": 10,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": false,
+    "coverage": {
+      "artists_asked": 19,
+      "artists_found": 18,
+      "fresh_lookups": 0,
+      "styles_considered": 91
+    }
+  },
+  "results": [
+    {
+      "artist": "Grant Green",
+      "title": "For All We Know",
+      "release_title": "Grant Green - Am I Blue",
+      "year": "1981",
+      "label": "Applause Records",
+      "country": "US",
+      "discogs_id": 29857714,
+      "rating_avg": 4.29,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/oOWvPkJe6DATHvSrqn1OJyBbuhg9xJBkI2PWS2GO7SY/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5ODU3/NzE0LTE3MDg1Mzkz/MTctMzUwNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gregory Porter",
+      "title": "Movin'",
+      "release_title": "Gregory Porter - Liquid Spirit",
+      "year": "2013",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 7139214,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/xfMAIdReXECdsG6HTpMavDoeDkQVgLdA7NRnKO1ejLM/rs:fit/g:sm/q:90/h:334/w:334/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMzky/MTQtMTQzNDU4OTAy/My02ODY1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Freddie Hubbard",
+      "title": "Baraka Sasa",
+      "release_title": "Freddie Hubbard - Crisis / Baraka Sasa",
+      "year": "1974",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 3229385,
+      "rating_avg": 4.5,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/AF-dzTRG5htV1RassdqlctcYyk2se9MH_6iHwL6kJuw/rs:fit/g:sm/q:90/h:456/w:455/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyMjkz/ODUtMTMyMTQzNjcw/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bobbi Humphrey",
+      "title": "The Trip",
+      "release_title": "Bobbi Humphrey - Fancy Dancer",
+      "year": "1975",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 12325059,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/dWJl5YXR0ukr93dlKeA_TCdjf1C2WPwtsHbP4za_pNk/rs:fit/g:sm/q:90/h:600/w:446/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzI1/MDU5LTE1NjM4MjU1/MjQtODg0Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fishbelly Black",
+      "title": "VIP",
+      "release_title": "Fishbelly Black - Movin'",
+      "year": "1995",
+      "label": "Backbeat Records",
+      "country": "US",
+      "discogs_id": 1873446,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/xLqHWLVXenwbRK3WnK9HLy-Fd1r8PNllxQf3uoX-uD8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzM0/NDYtMTUzNjQ3Mzc0/Ny03OTY2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Hiroshima",
+      "title": "Warriors",
+      "release_title": "Hiroshima (3) - Odori",
+      "year": "1980",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 21154663,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/nRtL1O5_8ny_ED7QeXFgV4ybsdfanRnOSLKSrFluISI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTU0/NjYzLTE2ODgxOTcy/NDYtNTM3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dick Bauerle Group",
+      "title": "Sit Tight",
+      "release_title": "Dick Bauerle Group - Dbg",
+      "year": "1985",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 1443204,
+      "rating_avg": 3.91,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/nyNgKb-Pjni3cmdtaauyweqAUXIrAnETDt3muih89sc/rs:fit/g:sm/q:90/h:288/w:288/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDMy/MDQtMTI2MDcwNTU2/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Young Holt Unlimited",
+      "title": "Going In Circles",
+      "release_title": "Young Holt Unlimited - Mellow Dreamin'",
+      "year": "1970",
+      "label": "Cotillion",
+      "country": "US",
+      "discogs_id": 11057355,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/X02A0rAkdsTXzrgNd2-G--XWjvvNnvHuTsDdQA639Dw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDU3/MzU1LTE1MDkwNTEx/ODQtMTY4Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hiroshima",
+      "title": "Odori",
+      "release_title": "Hiroshima (3) - Odori",
+      "year": "1980",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 21154663,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/nRtL1O5_8ny_ED7QeXFgV4ybsdfanRnOSLKSrFluISI/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTU0/NjYzLTE2ODgxOTcy/NDYtNTM3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pat Metheny Group",
+      "title": "San Lorenzo",
+      "release_title": "Pat Metheny Group - Pat Metheny Group",
+      "year": "1978",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 26489822,
+      "rating_avg": 4.62,
+      "rating_count": 21,
+      "cover_image": "https://i.discogs.com/vsvuEtGyxooI67_3GiDhvH9UwQWT543W5305zAPmqRE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDg5/ODIyLTE3MDE2ODc5/MDMtNzQxMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jimmy Scott",
+      "title": "I Cried For You",
+      "release_title": "Jimmy Scott - Dream",
+      "year": "1994",
+      "label": "Sire",
+      "country": "US",
+      "discogs_id": 17286073,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/H-fyFdCUJgTT9JgDkBq8UfvSu81xfIh3yB1CBNJo5Ls/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mjg2/MDczLTE2MjczNDYx/MzItMjYwMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Eleventh House & Larry Coryell",
+      "title": "Level One",
+      "release_title": "The Eleventh House Featuring Larry Coryell - Level One",
+      "year": "1975",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 34793228,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/IaUoLjqHzOTOb3QgopBwpjiPDFnJeAeFQ3k1n7Vgh4k/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Nzkz/MjI4LTE3NjkzMjYy/MzgtMzEwOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fishbelly Black",
+      "title": "Grover",
+      "release_title": "Fishbelly Black - Movin'",
+      "year": "1995",
+      "label": "Backbeat Records",
+      "country": "US",
+      "discogs_id": 1873446,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/xLqHWLVXenwbRK3WnK9HLy-Fd1r8PNllxQf3uoX-uD8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzM0/NDYtMTUzNjQ3Mzc0/Ny03OTY2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Grant Green",
+      "title": "Take These Chains From My Heart",
+      "release_title": "Grant Green - Am I Blue",
+      "year": "1981",
+      "label": "Applause Records",
+      "country": "US",
+      "discogs_id": 29857714,
+      "rating_avg": 4.29,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/oOWvPkJe6DATHvSrqn1OJyBbuhg9xJBkI2PWS2GO7SY/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5ODU3/NzE0LTE3MDg1Mzkz/MTctMzUwNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Blue Mitchell",
+      "title": "Golden Feathered Bird",
+      "release_title": "Blue Mitchell - Many Shades Of Blue",
+      "year": "1974",
+      "label": "Mainstream Records",
+      "country": "US",
+      "discogs_id": 22268065,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/S2RYhslKJDL9n-9D_GL9Fpeh1JV8x_r8Yvs8FfuWtm0/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjY4/MDY1LTE2NDkyODIw/NzctNjA2MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jarrett Cherner Trio",
+      "title": "Stand Your Own",
+      "release_title": "Jarrett Cherner Trio - Burgeoning",
+      "year": "2006",
+      "label": "BaldHill Records",
+      "country": "US",
+      "discogs_id": 9817391,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/KbIi28Ifvs4K4_AgTF07Sf0gHTKzaXBIOKQNtkhnXAc/rs:fit/g:sm/q:90/h:537/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4MTcz/OTEtMTQ4Njc5OTYz/MS0xODEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pat Metheny Group",
+      "title": "Aprilwind",
+      "release_title": "Pat Metheny Group - Pat Metheny Group",
+      "year": "1978",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 26489822,
+      "rating_avg": 4.62,
+      "rating_count": 21,
+      "cover_image": "https://i.discogs.com/vsvuEtGyxooI67_3GiDhvH9UwQWT543W5305zAPmqRE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDg5/ODIyLTE3MDE2ODc5/MDMtNzQxMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Young Holt Unlimited",
+      "title": "Wichita Lineman",
+      "release_title": "Young Holt Unlimited - Mellow Dreamin'",
+      "year": "1970",
+      "label": "Cotillion",
+      "country": "US",
+      "discogs_id": 11057355,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/X02A0rAkdsTXzrgNd2-G--XWjvvNnvHuTsDdQA639Dw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMDU3/MzU1LTE1MDkwNTEx/ODQtMTY4Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Eleventh House & Larry Coryell",
+      "title": "Eyes Of Love",
+      "release_title": "The Eleventh House Featuring Larry Coryell - Level One",
+      "year": "1975",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 34793228,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/IaUoLjqHzOTOb3QgopBwpjiPDFnJeAeFQ3k1n7Vgh4k/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Nzkz/MjI4LTE3NjkzMjYy/MzgtMzEwOC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dick Bauerle Group",
+      "title": "It's Not Too Late",
+      "release_title": "Dick Bauerle Group - Dbg",
+      "year": "1985",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 1443204,
+      "rating_avg": 3.91,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/nyNgKb-Pjni3cmdtaauyweqAUXIrAnETDt3muih89sc/rs:fit/g:sm/q:90/h:288/w:288/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDMy/MDQtMTI2MDcwNTU2/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ray Charles",
+      "title": "Crying Time",
+      "release_title": "Ray Charles - Greatest Country & Western Hits",
+      "year": "1988",
+      "label": "Dunhill Compact Classics",
+      "country": "US",
+      "discogs_id": 6200338,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/lPiV-SfG_g2LHyJOotrmMJ-tV8OqrAG4453tyfe1ysw/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYyMDAz/MzgtMTYwOTAxMzMy/Ni0xMDUxLnBuZw.jpeg"
+    },
+    {
+      "artist": "Monika Herzig",
+      "title": "The House Of The Rising Sun",
+      "release_title": "Monika Herzig - Sheroes",
+      "year": "2018",
+      "label": "Whaling City Sound",
+      "country": "US",
+      "discogs_id": 11931597,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/FARkxIcgx7G29cbk_bJ-Gz7hvnq-OWcyp7VQ1sIlyOc/rs:fit/g:sm/q:90/h:319/w:355/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTMx/NTk3LTE1MjQ5ODI4/NjgtMzAyMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jimmy Scott",
+      "title": "I'm Through With Love",
+      "release_title": "Jimmy Scott - Dream",
+      "year": "1994",
+      "label": "Sire",
+      "country": "US",
+      "discogs_id": 17286073,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/H-fyFdCUJgTT9JgDkBq8UfvSu81xfIh3yB1CBNJo5Ls/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mjg2/MDczLTE2MjczNDYx/MzItMjYwMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fishbelly Black",
+      "title": "Sweet Vision",
+      "release_title": "Fishbelly Black - Movin'",
+      "year": "1995",
+      "label": "Backbeat Records",
+      "country": "US",
+      "discogs_id": 1873446,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/xLqHWLVXenwbRK3WnK9HLy-Fd1r8PNllxQf3uoX-uD8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzM0/NDYtMTUzNjQ3Mzc0/Ny03OTY2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pat Metheny Group",
+      "title": "Phase Dance",
+      "release_title": "Pat Metheny Group - Pat Metheny Group",
+      "year": "1978",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 26489822,
+      "rating_avg": 4.62,
+      "rating_count": 21,
+      "cover_image": "https://i.discogs.com/vsvuEtGyxooI67_3GiDhvH9UwQWT543W5305zAPmqRE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2NDg5/ODIyLTE3MDE2ODc5/MDMtNzQxMS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bobbi Humphrey",
+      "title": "Fancy Dancer",
+      "release_title": "Bobbi Humphrey - Fancy Dancer",
+      "year": "1975",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 12325059,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/dWJl5YXR0ukr93dlKeA_TCdjf1C2WPwtsHbP4za_pNk/rs:fit/g:sm/q:90/h:600/w:446/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzI1/MDU5LTE1NjM4MjU1/MjQtODg0Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Monika Herzig",
+      "title": "Ain't No Mountain High Enough",
+      "release_title": "Monika Herzig - Sheroes",
+      "year": "2018",
+      "label": "Whaling City Sound",
+      "country": "US",
+      "discogs_id": 11931597,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/FARkxIcgx7G29cbk_bJ-Gz7hvnq-OWcyp7VQ1sIlyOc/rs:fit/g:sm/q:90/h:319/w:355/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTMx/NTk3LTE1MjQ5ODI4/NjgtMzAyMy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Blue Mitchell",
+      "title": "Where It's At",
+      "release_title": "Blue Mitchell - Many Shades Of Blue",
+      "year": "1974",
+      "label": "Mainstream Records",
+      "country": "US",
+      "discogs_id": 22268065,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/S2RYhslKJDL9n-9D_GL9Fpeh1JV8x_r8Yvs8FfuWtm0/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMjY4/MDY1LTE2NDkyODIw/NzctNjA2MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Fishbelly Black",
+      "title": "Funk Cafe",
+      "release_title": "Fishbelly Black - Movin'",
+      "year": "1995",
+      "label": "Backbeat Records",
+      "country": "US",
+      "discogs_id": 1873446,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/xLqHWLVXenwbRK3WnK9HLy-Fd1r8PNllxQf3uoX-uD8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4NzM0/NDYtMTUzNjQ3Mzc0/Ny03OTY2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jimmy Scott",
+      "title": "Laughing On The Outside",
+      "release_title": "Jimmy Scott - Dream",
+      "year": "1994",
+      "label": "Sire",
+      "country": "US",
+      "discogs_id": 17286073,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/H-fyFdCUJgTT9JgDkBq8UfvSu81xfIh3yB1CBNJo5Ls/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mjg2/MDczLTE2MjczNDYx/MzItMjYwMy5qcGVn.jpeg"
+    }
+  ]
+}
