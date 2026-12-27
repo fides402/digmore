@@ -1,0 +1,398 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-0",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": ""
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1970,
+    "year_to": 2016,
+    "target": 10,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": false,
+    "coverage": {
+      "artists_asked": 40,
+      "artists_found": 37,
+      "fresh_lookups": 0,
+      "styles_considered": 108
+    }
+  },
+  "results": [
+    {
+      "artist": "Dizzy Gillespie & Thelonious Monk & Kai Winding & Sonny Stitt & Art Blakey & Al McKibbon",
+      "title": "Straight No Chaser",
+      "release_title": "Dizzy Gillespie, Thelonius Monk*, Kai Winding, Sonny Stitt, Art Blakey, Al McKibbon - Giants Of Jazz",
+      "year": "1984",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 4497075,
+      "rating_avg": 4.15,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/R2_r65OQWp-pcAxhDLGdaVU-ALl7Mf-L7yV-YT52Fy8/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTcw/NzUtMTc0NjA3Nzkw/My04MzM0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Duke Ellington Orchestra",
+      "title": "22 Cent Stomp",
+      "release_title": "The Duke Ellington Orchestra - Digital Duke",
+      "year": "1987",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 566750,
+      "rating_avg": 4.42,
+      "rating_count": 19,
+      "cover_image": "https://i.discogs.com/O5u8Vo8p9TGcxCjFHrSwKniZimY15i-AjcXGy5e_h74/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2Njc1/MC0xNDM5MDMyNjI2/LTMyMjQuanBlZw.jpeg"
+    },
+    {
+      "artist": "Jack DeJohnette's Directions",
+      "title": "Shades Of The Phantom",
+      "release_title": "Jack DeJohnette's Directions - Cosmic Chicken",
+      "year": "1975",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 12359950,
+      "rating_avg": 4.25,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/XJ9QeaORcY9Gxd9N3osG6txbkkx_n0nvXhDOp-WNkzU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzU5/OTUwLTE1MzM2NjUy/NjktMjE5Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "James Branch",
+      "title": "Until I Find Love Again",
+      "release_title": "James Branch - The Oneness Of Phunk",
+      "year": "1994",
+      "label": "N.A.M.E. Brand Records",
+      "country": "US",
+      "discogs_id": 25329862,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/9aCZUi5X_9oocciZ6y-J07fmac41kACutet3sCx56vM/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MzI5/ODYyLTE2Njk4MjQ3/NDctMTgzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jimmy McGriff",
+      "title": "Spirit In The Dark",
+      "release_title": "Jimmy McGriff - Soul Sugar",
+      "year": "1970",
+      "label": "Capitol Records",
+      "country": "US",
+      "discogs_id": 14447597,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/vgH0SA7Yu0lvMCvOKEm8suCfwBaPijkk2BMkrim17OI/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDQ3/NTk3LTE1NzQ3MDYy/NjctNjgwNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jimmy McGriff",
+      "title": "Sugar, Sugar",
+      "release_title": "Jimmy McGriff - Soul Sugar",
+      "year": "1970",
+      "label": "Capitol Records",
+      "country": "US",
+      "discogs_id": 14447597,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/vgH0SA7Yu0lvMCvOKEm8suCfwBaPijkk2BMkrim17OI/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NDQ3/NTk3LTE1NzQ3MDYy/NjctNjgwNC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Crusaders",
+      "title": "Sugar Cane",
+      "release_title": "The Crusaders - Chain Reaction",
+      "year": "1980",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 2705188,
+      "rating_avg": 4.41,
+      "rating_count": 39,
+      "cover_image": "https://i.discogs.com/jlQAaIhw2p_0oysyQOieqEBo9e8uC47A13VkC_tjNsU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDUx/ODgtMTMzMTQ3MTAz/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "B & G Rhythm",
+      "title": "(Sittin' On) The Dock Of The Bay",
+      "release_title": "B & G Rhythm - B & G Rhythm",
+      "year": "1978",
+      "label": "Polydor",
+      "country": "US",
+      "discogs_id": 18027409,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/XvUbmWjEM_Hz-ck77gSQisgnnLBPFVKE0GLNEwUKCoM/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDI3/NDA5LTE2MTc0ODEx/MzktODAxNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "C'est What?!",
+      "title": "On A Promise",
+      "release_title": "C'est What?! - Eight Stories",
+      "year": "1984",
+      "label": "Palo Alto Records",
+      "country": "US",
+      "discogs_id": 5738108,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/P65L4EK7Bbgq9Ebudr4TfRWVuvvuOBRjFARj99uoEnE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Mzgx/MDgtMTU3MTk0OTky/MC05MTg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Elvin Jones",
+      "title": "My Ship",
+      "release_title": "Elvin Jones - Live At The Lighthouse",
+      "year": "1975",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 2261810,
+      "rating_avg": 4.33,
+      "rating_count": 30,
+      "cover_image": "https://i.discogs.com/SzNatrn91-pxyPZlkvfhHYu99PsseinrE-L37bSBOlw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyNjE4/MTAtMTI3MzE5OTY2/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dizzy Gillespie & Thelonious Monk & Kai Winding & Sonny Stitt & Art Blakey & Al McKibbon",
+      "title": "I'll Wait For You",
+      "release_title": "Dizzy Gillespie, Thelonius Monk*, Kai Winding, Sonny Stitt, Art Blakey, Al McKibbon - Giants Of Jazz",
+      "year": "1984",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 4497075,
+      "rating_avg": 4.15,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/R2_r65OQWp-pcAxhDLGdaVU-ALl7Mf-L7yV-YT52Fy8/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTcw/NzUtMTc0NjA3Nzkw/My04MzM0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Paul Winter",
+      "title": "Sun Singer",
+      "release_title": "Paul Winter (2) - Sun Singer",
+      "year": "1983",
+      "label": "Living Music",
+      "country": "US",
+      "discogs_id": 2394028,
+      "rating_avg": 4.4,
+      "rating_count": 25,
+      "cover_image": "https://i.discogs.com/70Xrv56gakCy2oHIfTEl6k_cYffMRp5g7JNpjf89W50/rs:fit/g:sm/q:90/h:600/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTQw/MjgtMTI4OTUwODU4/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stan Getz",
+      "title": "Desafinado (Instrumental Version)",
+      "release_title": "Stan Getz - Getz Plays Jobim: The Girl From Ipanema",
+      "year": "2002",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 4783413,
+      "rating_avg": 4.7,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/IFOFO_A-gbuQVgNkKmr1iD1VTPiYqhwvRrcUJhPO5O4/rs:fit/g:sm/q:90/h:455/w:455/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3ODM0/MTMtMTM3NTM4MTU2/OS01NzAwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Blake",
+      "title": "New Beginning",
+      "release_title": "John Blake - A New Beginning",
+      "year": "1988",
+      "label": "Gramavision",
+      "country": "US",
+      "discogs_id": 5436823,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/VZPjQFzUq4rTDp77QY9BQp7sjY6afueT5bqdpNZmJRI/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MzY4/MjMtMTc1MDYwNTA0/OC00Njk0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Paul Winter",
+      "title": "Winter's Dream",
+      "release_title": "Paul Winter (2) - Sun Singer",
+      "year": "1983",
+      "label": "Living Music",
+      "country": "US",
+      "discogs_id": 2394028,
+      "rating_avg": 4.4,
+      "rating_count": 25,
+      "cover_image": "https://i.discogs.com/70Xrv56gakCy2oHIfTEl6k_cYffMRp5g7JNpjf89W50/rs:fit/g:sm/q:90/h:600/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTQw/MjgtMTI4OTUwODU4/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Weather Report",
+      "title": "Birdland",
+      "release_title": "Weather Report - Birdland",
+      "year": "1977",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 1727872,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/rc5hz1161VVODmU2pGXHrvA5abipweWN2B7zTZ7BTWQ/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Mjc4/NzItMTQyMjQ4MTM2/Mi0zMjg0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "B & G Rhythm",
+      "title": "I Know You",
+      "release_title": "B & G Rhythm - B & G Rhythm",
+      "year": "1978",
+      "label": "Polydor",
+      "country": "US",
+      "discogs_id": 18027409,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/XvUbmWjEM_Hz-ck77gSQisgnnLBPFVKE0GLNEwUKCoM/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDI3/NDA5LTE2MTc0ODEx/MzktODAxNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Chick Corea",
+      "title": "Lenore",
+      "release_title": "Chick Corea - The Leprechaun",
+      "year": "1976",
+      "label": "Polydor",
+      "country": "US",
+      "discogs_id": 12759727,
+      "rating_avg": 3.86,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/YnklgSa9_n0e3hOEbY_5DTIQMMwXUCRykNAVIh_KqdI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzU5/NzI3LTE2NDQ2MTgx/MTctODE3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Steps Ahead",
+      "title": "Charanga",
+      "release_title": "Steps Ahead - N.Y.C.",
+      "year": "1989",
+      "label": "Capitol Records",
+      "country": "US",
+      "discogs_id": 15547585,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/qGrRVCKpOLK83dqSV_pA_O8mV1wGypZ1qAozoMS3GB8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTQ3/NTg1LTE1OTM0MzEw/ODgtMjM5Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "James Branch",
+      "title": "Endless Unfolding",
+      "release_title": "James Branch - The Oneness Of Phunk",
+      "year": "1994",
+      "label": "N.A.M.E. Brand Records",
+      "country": "US",
+      "discogs_id": 25329862,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/9aCZUi5X_9oocciZ6y-J07fmac41kACutet3sCx56vM/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MzI5/ODYyLTE2Njk4MjQ3/NDctMTgzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "John Blake",
+      "title": "Yours And Mine",
+      "release_title": "John Blake - A New Beginning",
+      "year": "1988",
+      "label": "Gramavision",
+      "country": "US",
+      "discogs_id": 5436823,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/VZPjQFzUq4rTDp77QY9BQp7sjY6afueT5bqdpNZmJRI/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0MzY4/MjMtMTc1MDYwNTA0/OC00Njk0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "B & G Rhythm",
+      "title": "B & G Rhythm",
+      "release_title": "B & G Rhythm - B & G Rhythm",
+      "year": "1978",
+      "label": "Polydor",
+      "country": "US",
+      "discogs_id": 18027409,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/XvUbmWjEM_Hz-ck77gSQisgnnLBPFVKE0GLNEwUKCoM/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDI3/NDA5LTE2MTc0ODEx/MzktODAxNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Chick Corea",
+      "title": "Leprechaun's Dream",
+      "release_title": "Chick Corea - The Leprechaun",
+      "year": "1976",
+      "label": "Polydor",
+      "country": "US",
+      "discogs_id": 12759727,
+      "rating_avg": 3.86,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/YnklgSa9_n0e3hOEbY_5DTIQMMwXUCRykNAVIh_KqdI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzU5/NzI3LTE2NDQ2MTgx/MTctODE3MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "C'est What?!",
+      "title": "I Will",
+      "release_title": "C'est What?! - Eight Stories",
+      "year": "1984",
+      "label": "Palo Alto Records",
+      "country": "US",
+      "discogs_id": 5738108,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/P65L4EK7Bbgq9Ebudr4TfRWVuvvuOBRjFARj99uoEnE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3Mzgx/MDgtMTU3MTk0OTky/MC05MTg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Steps Ahead",
+      "title": "Get It",
+      "release_title": "Steps Ahead - N.Y.C.",
+      "year": "1989",
+      "label": "Capitol Records",
+      "country": "US",
+      "discogs_id": 15547585,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/qGrRVCKpOLK83dqSV_pA_O8mV1wGypZ1qAozoMS3GB8/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NTQ3/NTg1LTE1OTM0MzEw/ODgtMjM5Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dizzy Gillespie & Thelonious Monk & Kai Winding & Sonny Stitt & Art Blakey & Al McKibbon",
+      "title": "Thelonious",
+      "release_title": "Dizzy Gillespie, Thelonius Monk*, Kai Winding, Sonny Stitt, Art Blakey, Al McKibbon - Giants Of Jazz",
+      "year": "1984",
+      "label": "Concord Jazz",
+      "country": "US",
+      "discogs_id": 4497075,
+      "rating_avg": 4.15,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/R2_r65OQWp-pcAxhDLGdaVU-ALl7Mf-L7yV-YT52Fy8/rs:fit/g:sm/q:90/h:600/w:593/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0OTcw/NzUtMTc0NjA3Nzkw/My04MzM0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stan Getz",
+      "title": "Once Again (Outra Vez)",
+      "release_title": "Stan Getz - Getz Plays Jobim: The Girl From Ipanema",
+      "year": "2002",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 4783413,
+      "rating_avg": 4.7,
+      "rating_count": 10,
+      "cover_image": "https://i.discogs.com/IFOFO_A-gbuQVgNkKmr1iD1VTPiYqhwvRrcUJhPO5O4/rs:fit/g:sm/q:90/h:455/w:455/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ3ODM0/MTMtMTM3NTM4MTU2/OS01NzAwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "James Branch",
+      "title": "World Wide Party",
+      "release_title": "James Branch - The Oneness Of Phunk",
+      "year": "1994",
+      "label": "N.A.M.E. Brand Records",
+      "country": "US",
+      "discogs_id": 25329862,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/9aCZUi5X_9oocciZ6y-J07fmac41kACutet3sCx56vM/rs:fit/g:sm/q:90/h:528/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1MzI5/ODYyLTE2Njk4MjQ3/NDctMTgzMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Paul Winter",
+      "title": "Sun Singer Theme",
+      "release_title": "Paul Winter (2) - Sun Singer",
+      "year": "1983",
+      "label": "Living Music",
+      "country": "US",
+      "discogs_id": 2394028,
+      "rating_avg": 4.4,
+      "rating_count": 25,
+      "cover_image": "https://i.discogs.com/70Xrv56gakCy2oHIfTEl6k_cYffMRp5g7JNpjf89W50/rs:fit/g:sm/q:90/h:600/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzOTQw/MjgtMTI4OTUwODU4/MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Crusaders",
+      "title": "Rainbow Visions",
+      "release_title": "The Crusaders - Chain Reaction",
+      "year": "1980",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 2705188,
+      "rating_avg": 4.41,
+      "rating_count": 39,
+      "cover_image": "https://i.discogs.com/jlQAaIhw2p_0oysyQOieqEBo9e8uC47A13VkC_tjNsU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDUx/ODgtMTMzMTQ3MTAz/My5qcGVn.jpeg"
+    }
+  ]
+}
