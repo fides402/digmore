@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "David \"Fathead\" Newman",
+      "title": "Skylark",
+      "release_title": "David \"Fathead\" Newman - It's Mister Fathead",
+      "year": "1998",
+      "label": "32 Jazz",
+      "country": "US",
+      "discogs_id": 8197933,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/98_REuJQZ6Syl3GiygtqpR7PIOTwubbQLRuKAv1QTZQ/rs:fit/g:sm/q:90/h:515/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxOTc5/MzMtMTU2MDQyMDQ5/Ny0yNTk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Art Webb",
+      "title": "Devotion",
+      "release_title": "Art Webb - Love Eyes",
+      "year": "2009",
+      "label": "Wounded Bird Records",
+      "country": "US",
+      "discogs_id": 4177249,
+      "rating_avg": 3.86,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/OzTeTDA_HyfmG9re6X-Zg9w1XjvT28z5yB0w5cbE4Tw/rs:fit/g:sm/q:90/h:295/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNzcy/NDktMTM1Nzc2NzMw/NC0xNTA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Louis Armstrong",
+      "title": "Dream A Little Dream Of Me",
+      "release_title": "Louis Armstrong - What A Wonderful World",
+      "year": "1988",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 27393525,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/oxPkUKDN6PI7WHaGdLq4JXgqrWhiyxAHsMRQvcYMk3o/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mzkz/NTI1LTE2ODY4NTkz/NTAtNTA1NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "David \"Fathead\" Newman",
+      "title": "Little Sister",
+      "release_title": "David \"Fathead\" Newman - It's Mister Fathead",
+      "year": "1998",
+      "label": "32 Jazz",
+      "country": "US",
+      "discogs_id": 8197933,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/98_REuJQZ6Syl3GiygtqpR7PIOTwubbQLRuKAv1QTZQ/rs:fit/g:sm/q:90/h:515/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxOTc5/MzMtMTU2MDQyMDQ5/Ny0yNTk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gene Harris & The Three Sounds",
+      "title": "Down Home",
+      "release_title": "Gene Harris And The Three Sounds - Live At The 'It Club' Volume 2",
+      "year": "2000",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 31516760,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/8RFJ6IvXXeWIG3KrtJca_2mGkEoSLBMpixaILDmtCSs/rs:fit/g:sm/q:90/h:352/w:357/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTE2/NzYwLTE3MjQwNjMx/OTQtNzkyMS5wbmc.jpeg"
+    },
+    {
+      "artist": "David \"Fathead\" Newman",
+      "title": "Just Like A Woman",
+      "release_title": "David \"Fathead\" Newman - It's Mister Fathead",
+      "year": "1998",
+      "label": "32 Jazz",
+      "country": "US",
+      "discogs_id": 8197933,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/98_REuJQZ6Syl3GiygtqpR7PIOTwubbQLRuKAv1QTZQ/rs:fit/g:sm/q:90/h:515/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxOTc5/MzMtMTU2MDQyMDQ5/Ny0yNTk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Lou Donaldson",
+      "title": "Hamp's Hump",
+      "release_title": "Lou Donaldson - Everything I Play Is Funky",
+      "year": "1995",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 838031,
+      "rating_avg": 4.47,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/aWqrXeI0jJ4pXQqeiZTQ8u_Zwk_I7tJ1SlYWdbuy6ss/rs:fit/g:sm/q:90/h:533/w:533/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODAz/MS0xMTYzOTUxNjc0/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gregory Porter",
+      "title": "In Heaven",
+      "release_title": "Gregory Porter - Take Me To The Alley",
+      "year": "2016",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 12223663,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/wf-1d2HO5ZVVP1nSqAOOIis8FxZWsTTciKQNOZT-jfM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjIz/NjYzLTE1MzA4NDQ1/MDUtNTEwMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Art Sherrod Jr.",
+      "title": "Mustang Sally",
+      "release_title": "Art Sherrod Jr. - All 4 Love",
+      "year": "2005",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 25677841,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/YlnbQQK-n-WYcc75T-EBTH2AQSGvcDvZtR4TDyzPfbE/rs:fit/g:sm/q:90/h:534/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Njc3/ODQxLTE2NzMwNDUz/NDQtNjM0OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bryan Adams",
+      "title": "Let Me Take You Dancing (Instrumental Version)",
+      "release_title": "Bryan Adams - Let Me Take You Dancing",
+      "year": "1979",
+      "label": "A&M Disco",
+      "country": "US",
+      "discogs_id": 406770,
+      "rating_avg": 4.1,
+      "rating_count": 41,
+      "cover_image": "https://i.discogs.com/iXYeJeJ2s1W8lOBqYINDkaiENgAzsdgQx9YDXlgV2zs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwNjc3/MC0xNjM2NzMyNDAw/LTk3MTguanBlZw.jpeg"
+    },
+    {
+      "artist": "Sam & Dave",
+      "title": "Why Did You Do It",
+      "release_title": "Sam & Dave - We Can Work It Out / Why Did You Do It  ",
+      "year": "1977",
+      "label": "Contempo",
+      "country": "US",
+      "discogs_id": 1916659,
+      "rating_avg": 4.14,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/N5V_rGQhTQTqOaFNE8cYGMqSqNlN-DwUt69F_X2U7jo/rs:fit/g:sm/q:90/h:480/w:488/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTY2/NTktMTM4NjE3NzQz/MC0yNDcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Art Sherrod Jr.",
+      "title": "Sarah Smile",
+      "release_title": "Art Sherrod Jr. - All 4 Love",
+      "year": "2005",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 25677841,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/YlnbQQK-n-WYcc75T-EBTH2AQSGvcDvZtR4TDyzPfbE/rs:fit/g:sm/q:90/h:534/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Njc3/ODQxLTE2NzMwNDUz/NDQtNjM0OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Louis Armstrong",
+      "title": "I Guess I'll Take The Papers And Go Home",
+      "release_title": "Louis Armstrong - What A Wonderful World",
+      "year": "1988",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 27393525,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/oxPkUKDN6PI7WHaGdLq4JXgqrWhiyxAHsMRQvcYMk3o/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mzkz/NTI1LTE2ODY4NTkz/NTAtNTA1NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lou Donaldson",
+      "title": "West Indian Daddy",
+      "release_title": "Lou Donaldson - Everything I Play Is Funky",
+      "year": "1995",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 838031,
+      "rating_avg": 4.47,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/aWqrXeI0jJ4pXQqeiZTQ8u_Zwk_I7tJ1SlYWdbuy6ss/rs:fit/g:sm/q:90/h:533/w:533/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODAz/MS0xMTYzOTUxNjc0/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Meco Monardo",
+      "title": "Theme From The Black Hole",
+      "release_title": "Meco* - Music From Star Trek And The Black Hole",
+      "year": "1980",
+      "label": "Casablanca",
+      "country": "US",
+      "discogs_id": 5535856,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/AVPsrh2WNZd4jDG9NMMp6E-XVS-tUXPxh_MVGGRmndQ/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MzU4/NTYtMTM5NjA3NTQy/MC0xOTk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Art Webb",
+      "title": "Love Eyes",
+      "release_title": "Art Webb - Love Eyes",
+      "year": "2009",
+      "label": "Wounded Bird Records",
+      "country": "US",
+      "discogs_id": 4177249,
+      "rating_avg": 3.86,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/OzTeTDA_HyfmG9re6X-Zg9w1XjvT28z5yB0w5cbE4Tw/rs:fit/g:sm/q:90/h:295/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNzcy/NDktMTM1Nzc2NzMw/NC0xNTA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Art Sherrod Jr.",
+      "title": "All 4 Love",
+      "release_title": "Art Sherrod Jr. - All 4 Love",
+      "year": "2005",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 25677841,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/YlnbQQK-n-WYcc75T-EBTH2AQSGvcDvZtR4TDyzPfbE/rs:fit/g:sm/q:90/h:534/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Njc3/ODQxLTE2NzMwNDUz/NDQtNjM0OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lou Donaldson",
+      "title": "Everything I Do Gonna Be Funky (From Now On)",
+      "release_title": "Lou Donaldson - Everything I Play Is Funky",
+      "year": "1995",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 838031,
+      "rating_avg": 4.47,
+      "rating_count": 17,
+      "cover_image": "https://i.discogs.com/aWqrXeI0jJ4pXQqeiZTQ8u_Zwk_I7tJ1SlYWdbuy6ss/rs:fit/g:sm/q:90/h:533/w:533/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzODAz/MS0xMTYzOTUxNjc0/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sam & Dave",
+      "title": "We Can Work It Out",
+      "release_title": "Sam & Dave - We Can Work It Out / Why Did You Do It  ",
+      "year": "1977",
+      "label": "Contempo",
+      "country": "US",
+      "discogs_id": 1916659,
+      "rating_avg": 4.14,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/N5V_rGQhTQTqOaFNE8cYGMqSqNlN-DwUt69F_X2U7jo/rs:fit/g:sm/q:90/h:480/w:488/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5MTY2/NTktMTM4NjE3NzQz/MC0yNDcxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Brian Ho",
+      "title": "Rehab",
+      "release_title": "Brian Ho - Organic",
+      "year": "2015",
+      "label": "Brian Ho/B2B Music",
+      "country": "US",
+      "discogs_id": 27819009,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/769xPEeOZtgIfcjQtbDYSDZaaJ9s6vQP_8pDZfiUZzo/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODE5/MDA5LTE2OTA2NTg0/MDQtNzM1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gayle Adams",
+      "title": "Stretch In Out",
+      "release_title": "Gayle Adams - Stretch In Out / Your Love Is A Life Saver",
+      "year": "1980",
+      "label": "Prelude Records",
+      "country": "US",
+      "discogs_id": 603383,
+      "rating_avg": 4.55,
+      "rating_count": 31,
+      "cover_image": "https://i.discogs.com/VtTjeo7iyan15Zzkr9NjqjF93N4d2v3f2C1w1ofuOBU/rs:fit/g:sm/q:90/h:425/w:425/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMzM4/My0xMTQ5NTgxMjY1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Zachary Breaux",
+      "title": "Coming Home Baby",
+      "release_title": "Zachary Breaux - Groovin’ - Radio Edits",
+      "year": "1993",
+      "label": "NYC Records",
+      "country": "US",
+      "discogs_id": 36444771,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/cAv2vhhxG2gPXPuPoXbaLowZqBUh3B1TcOTyrAaSzwk/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDQ0/NzcxLTE3NzA1Njcw/ODktMzY1MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Meco Monardo",
+      "title": "Love Theme From Star Trek",
+      "release_title": "Meco* - Music From Star Trek And The Black Hole",
+      "year": "1980",
+      "label": "Casablanca",
+      "country": "US",
+      "discogs_id": 5535856,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/AVPsrh2WNZd4jDG9NMMp6E-XVS-tUXPxh_MVGGRmndQ/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1MzU4/NTYtMTM5NjA3NTQy/MC0xOTk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Art Webb",
+      "title": "Flute Magic",
+      "release_title": "Art Webb - Love Eyes",
+      "year": "2009",
+      "label": "Wounded Bird Records",
+      "country": "US",
+      "discogs_id": 4177249,
+      "rating_avg": 3.86,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/OzTeTDA_HyfmG9re6X-Zg9w1XjvT28z5yB0w5cbE4Tw/rs:fit/g:sm/q:90/h:295/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNzcy/NDktMTM1Nzc2NzMw/NC0xNTA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eddie Harris",
+      "title": "That's It",
+      "release_title": "Eddie Harris - I Need Some Money",
+      "year": "1975",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 5789657,
+      "rating_avg": 4.89,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/QFgJOkBoLWNgizgIhXr3480JOKd1pJVW8IiOvRYyNmY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3ODk2/NTctMTQwMjc0OTMx/MC03OTE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gene Harris & The Three Sounds",
+      "title": "Eleanor Rigby",
+      "release_title": "Gene Harris And The Three Sounds - Live At The 'It Club' Volume 2",
+      "year": "2000",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 31516760,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/8RFJ6IvXXeWIG3KrtJca_2mGkEoSLBMpixaILDmtCSs/rs:fit/g:sm/q:90/h:352/w:357/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTE2/NzYwLTE3MjQwNjMx/OTQtNzkyMS5wbmc.jpeg"
+    },
+    {
+      "artist": "Eddie Harris",
+      "title": "Carnival",
+      "release_title": "Eddie Harris - I Need Some Money",
+      "year": "1975",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 5789657,
+      "rating_avg": 4.89,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/QFgJOkBoLWNgizgIhXr3480JOKd1pJVW8IiOvRYyNmY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3ODk2/NTctMTQwMjc0OTMx/MC03OTE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cleo Laine",
+      "title": "Unlucky Woman (Born On A Friday)",
+      "release_title": "Cleo Laine - Streets Of London / Unlucky Woman (Born On A Friday)",
+      "year": "1976",
+      "label": "RCA",
+      "country": "US",
+      "discogs_id": 17541358,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/_y4Vpdr-DhHiNfP1hzHiYvL4X4UGCdMryQYYeQo6L3s/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTQx/MzU4LTE2MTQwMjQ5/NDEtMTYyMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Zachary Breaux",
+      "title": "Where Is The Love",
+      "release_title": "Zachary Breaux - Groovin’ - Radio Edits",
+      "year": "1993",
+      "label": "NYC Records",
+      "country": "US",
+      "discogs_id": 36444771,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/cAv2vhhxG2gPXPuPoXbaLowZqBUh3B1TcOTyrAaSzwk/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDQ0/NzcxLTE3NzA1Njcw/ODktMzY1MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Brian Ho",
+      "title": "Reversi",
+      "release_title": "Brian Ho - Organic",
+      "year": "2015",
+      "label": "Brian Ho/B2B Music",
+      "country": "US",
+      "discogs_id": 27819009,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/769xPEeOZtgIfcjQtbDYSDZaaJ9s6vQP_8pDZfiUZzo/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODE5/MDA5LTE2OTA2NTg0/MDQtNzM1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gayle Adams",
+      "title": "Your Love Is A Lifesaver",
+      "release_title": "Gayle Adams - Stretch In Out / Your Love Is A Life Saver",
+      "year": "1980",
+      "label": "Prelude Records",
+      "country": "US",
+      "discogs_id": 603383,
+      "rating_avg": 4.55,
+      "rating_count": 31,
+      "cover_image": "https://i.discogs.com/VtTjeo7iyan15Zzkr9NjqjF93N4d2v3f2C1w1ofuOBU/rs:fit/g:sm/q:90/h:425/w:425/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwMzM4/My0xMTQ5NTgxMjY1/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sister Sledge",
+      "title": "Somebody Loves Me",
+      "release_title": "Sister Sledge - He's The Greatest Dancer",
+      "year": "1978",
+      "label": "Cotillion",
+      "country": "US",
+      "discogs_id": 8214209,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/djcGBTge5m19E9rTRRUKqg9QMVpZgb0_0TSESxX-6nE/rs:fit/g:sm/q:90/h:452/w:463/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyMTQy/MDktMTQ1NzI3NTU3/OC01OTA3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cleo Laine",
+      "title": "Streets Of London",
+      "release_title": "Cleo Laine - Streets Of London / Unlucky Woman (Born On A Friday)",
+      "year": "1976",
+      "label": "RCA",
+      "country": "US",
+      "discogs_id": 17541358,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/_y4Vpdr-DhHiNfP1hzHiYvL4X4UGCdMryQYYeQo6L3s/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NTQx/MzU4LTE2MTQwMjQ5/NDEtMTYyMC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eddie Harris",
+      "title": "Get On Down",
+      "release_title": "Eddie Harris - I Need Some Money",
+      "year": "1975",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 5789657,
+      "rating_avg": 4.89,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/QFgJOkBoLWNgizgIhXr3480JOKd1pJVW8IiOvRYyNmY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3ODk2/NTctMTQwMjc0OTMx/MC03OTE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Zachary Breaux",
+      "title": "Impressions",
+      "release_title": "Zachary Breaux - Groovin’ - Radio Edits",
+      "year": "1993",
+      "label": "NYC Records",
+      "country": "US",
+      "discogs_id": 36444771,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/cAv2vhhxG2gPXPuPoXbaLowZqBUh3B1TcOTyrAaSzwk/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDQ0/NzcxLTE3NzA1Njcw/ODktMzY1MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Art Sherrod Jr.",
+      "title": "Sarah Smile Interlude",
+      "release_title": "Art Sherrod Jr. - All 4 Love",
+      "year": "2005",
+      "label": "Not On Label",
+      "country": "US",
+      "discogs_id": 25677841,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/YlnbQQK-n-WYcc75T-EBTH2AQSGvcDvZtR4TDyzPfbE/rs:fit/g:sm/q:90/h:534/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1Njc3/ODQxLTE2NzMwNDUz/NDQtNjM0OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eddie Harris",
+      "title": "Bumpin",
+      "release_title": "Eddie Harris - I Need Some Money",
+      "year": "1975",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 5789657,
+      "rating_avg": 4.89,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/QFgJOkBoLWNgizgIhXr3480JOKd1pJVW8IiOvRYyNmY/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3ODk2/NTctMTQwMjc0OTMx/MC03OTE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "David \"Fathead\" Newman",
+      "title": "Mean To Me",
+      "release_title": "David \"Fathead\" Newman - It's Mister Fathead",
+      "year": "1998",
+      "label": "32 Jazz",
+      "country": "US",
+      "discogs_id": 8197933,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/98_REuJQZ6Syl3GiygtqpR7PIOTwubbQLRuKAv1QTZQ/rs:fit/g:sm/q:90/h:515/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgxOTc5/MzMtMTU2MDQyMDQ5/Ny0yNTk1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gene Harris & The Three Sounds",
+      "title": "Girl Talk",
+      "release_title": "Gene Harris And The Three Sounds - Live At The 'It Club' Volume 2",
+      "year": "2000",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 31516760,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/8RFJ6IvXXeWIG3KrtJca_2mGkEoSLBMpixaILDmtCSs/rs:fit/g:sm/q:90/h:352/w:357/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNTE2/NzYwLTE3MjQwNjMx/OTQtNzkyMS5wbmc.jpeg"
+    },
+    {
+      "artist": "Louis Armstrong",
+      "title": "What A Wonderful World",
+      "release_title": "Louis Armstrong - What A Wonderful World",
+      "year": "1988",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 27393525,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/oxPkUKDN6PI7WHaGdLq4JXgqrWhiyxAHsMRQvcYMk3o/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mzkz/NTI1LTE2ODY4NTkz/NTAtNTA1NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Zachary Breaux",
+      "title": "Lagos",
+      "release_title": "Zachary Breaux - Groovin’ - Radio Edits",
+      "year": "1993",
+      "label": "NYC Records",
+      "country": "US",
+      "discogs_id": 36444771,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/cAv2vhhxG2gPXPuPoXbaLowZqBUh3B1TcOTyrAaSzwk/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2NDQ0/NzcxLTE3NzA1Njcw/ODktMzY1MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Brian Ho",
+      "title": "Beat Street",
+      "release_title": "Brian Ho - Organic",
+      "year": "2015",
+      "label": "Brian Ho/B2B Music",
+      "country": "US",
+      "discogs_id": 27819009,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/769xPEeOZtgIfcjQtbDYSDZaaJ9s6vQP_8pDZfiUZzo/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODE5/MDA5LTE2OTA2NTg0/MDQtNzM1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Louis Armstrong",
+      "title": "Cabaret",
+      "release_title": "Louis Armstrong - What A Wonderful World",
+      "year": "1988",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 27393525,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/oxPkUKDN6PI7WHaGdLq4JXgqrWhiyxAHsMRQvcYMk3o/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3Mzkz/NTI1LTE2ODY4NTkz/NTAtNTA1NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Brian Ho",
+      "title": "Song For My Father",
+      "release_title": "Brian Ho - Organic",
+      "year": "2015",
+      "label": "Brian Ho/B2B Music",
+      "country": "US",
+      "discogs_id": 27819009,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/769xPEeOZtgIfcjQtbDYSDZaaJ9s6vQP_8pDZfiUZzo/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3ODE5/MDA5LTE2OTA2NTg0/MDQtNzM1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gregory Porter",
+      "title": "Insanity",
+      "release_title": "Gregory Porter - Take Me To The Alley",
+      "year": "2016",
+      "label": "Blue Note",
+      "country": "US",
+      "discogs_id": 12223663,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/wf-1d2HO5ZVVP1nSqAOOIis8FxZWsTTciKQNOZT-jfM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjIz/NjYzLTE1MzA4NDQ1/MDUtNTEwMC5qcGVn.jpeg"
+    }
+  ]
+}
