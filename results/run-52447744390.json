@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Clyde Brown",
+      "title": "You Call Me Back",
+      "release_title": "Various - Disco-Trek",
+      "year": "1976",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 3705992,
+      "rating_avg": 4.29,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/sz0zRkVk4A2uEGt5kXwGTMjk_XcGvvqTLmOIB1sRQ-Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDU5/OTItMTY1ODM4ODM4/OS0yNDU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "La Voyage",
+      "title": "All Nite Affair",
+      "release_title": "La Voyage - All Nite Affair",
+      "year": "1982",
+      "label": "Trans A Records",
+      "country": "US",
+      "discogs_id": 2122589,
+      "rating_avg": 4.72,
+      "rating_count": 65,
+      "cover_image": "https://i.discogs.com/OEutHGzr29waXgw3YVXLOsTOuXvHpKnNXnFgG-1LLIU/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjI1/ODktMTU0Njc5OTE5/Ni05NDg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Miracles",
+      "title": "Love Machine (Part 1)",
+      "release_title": "The Miracles - Love Machine",
+      "year": "1975",
+      "label": "Tamla",
+      "country": "US",
+      "discogs_id": 3077869,
+      "rating_avg": 3.88,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/20_C9EF6dRbdy5IPwLsjNfRC_fEDiamD8ryNi15YP54/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzc4/NjktMTMxNDY1MzI3/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Art Webb",
+      "title": "Love Eyes",
+      "release_title": "Art Webb - Love Eyes",
+      "year": "1977",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 7360039,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/XOXZVT9s_QHUbeav5LyBUJ5R6wV3vHGNsI6GYgMdauE/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNjAw/MzktMTQzOTc2MjAw/OC01ODg5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Les Hooper",
+      "title": "Lady Of The Night",
+      "release_title": "Les Hooper - Hoopla",
+      "year": "1977",
+      "label": "Churchill Records, Ltd.",
+      "country": "US",
+      "discogs_id": 2489237,
+      "rating_avg": 4.44,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/dPTRwg2cjf7h6tukbkqZaKHMotIu7ZuEHRM2--uDOAE/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODky/MzctMTY1MjkxNTE3/NC00MDk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Marvin Gaye",
+      "title": "Joy",
+      "release_title": "Marvin Gaye - Joy",
+      "year": "1982",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 1813861,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/-_6opWwS764qG1pYTJy4R7lnMbrviymPdYtTr7SHr9Y/rs:fit/g:sm/q:90/h:446/w:459/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTM4/NjEtMTI0NTA3NjQ1/NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Gene Page",
+      "title": "Close Encounters Of The Third Kind (Short Version)",
+      "release_title": "Gene Page - Close Encounters Of The Third Kind",
+      "year": "1977",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 2008547,
+      "rating_avg": 4.57,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/d3kKay_BqNNRyA6ndDKX7_J3BESgQdxSKuEK56X7vxg/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDg1/NDctMTI4OTM2ODE0/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Chick Corea Elektric Band",
+      "title": "Eye Of The Beholder",
+      "release_title": "Chick Corea Elektric Band* - Eye Of The Beholder",
+      "year": "1988",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 6994514,
+      "rating_avg": 4.75,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/ZQC8NcqXuXt8naoHyrwAjWpimcLsfL9wUO6btbTOSho/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5OTQ1/MTQtMTQ2NjE0NDYw/NC0xMzE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Hank Crawford",
+      "title": "Lady Soul",
+      "release_title": "Hank Crawford - Tico Rico",
+      "year": "1977",
+      "label": "Kudu",
+      "country": "US",
+      "discogs_id": 15662557,
+      "rating_avg": 4.14,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/LuNiq0kQUORACo9RunyhupPVd4CBywBGLIixu6lKdGE/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NjYy/NTU3LTE1OTU0NjE0/OTctOTk2MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ray Riendeau",
+      "title": "Electro-Jazz",
+      "release_title": "Ray Riendeau - Atmospheres",
+      "year": "2010",
+      "label": "Groove Theory Records",
+      "country": "US",
+      "discogs_id": 8337215,
+      "rating_avg": 5.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/QAnsQc4uGVIUJwlBl_moTJrHwfG_-l-UYM2Z_RsIvoI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMzcy/MTUtMTYwOTQwNTU2/MS05NDc4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bob James",
+      "title": "Treasure Island",
+      "release_title": "Bob James - BJ4",
+      "year": "1977",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 3890855,
+      "rating_avg": 4.36,
+      "rating_count": 36,
+      "cover_image": "https://i.discogs.com/KXNOj1YplG0J_f7Ou7PtIPbPkJkfGg6hUhVenkOjPXY/rs:fit/g:sm/q:90/h:551/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTA4/NTUtMTM0ODI0NjA2/OC0yMjk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Jeff Lorber Fusion",
+      "title": "Cousin Stu",
+      "release_title": "The Jeff Lorber Fusion - The Jeff Lorber Fusion",
+      "year": "1977",
+      "label": "Inner City Records",
+      "country": "US",
+      "discogs_id": 31671374,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/t5tGqXX8DoJ5J5zBS8MOIGZayA2MgqRhh-elxOvuoIU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjcx/Mzc0LTE3MjU2NjIx/MDYtMTI5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Koinonia",
+      "title": "More Than A Feelin'",
+      "release_title": "Koinonia - More Than A Feelin'",
+      "year": "1983",
+      "label": "Breaker",
+      "country": "US",
+      "discogs_id": 16975620,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/9_ei3hBKIC64dyqbCUFpmmI61-JkK7qAuJzVoGU9lJQ/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTc1/NjIwLTE2MTA5MDY3/NzYtMjk3MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Jeff Lorber Fusion",
+      "title": "Water Music",
+      "release_title": "The Jeff Lorber Fusion - The Jeff Lorber Fusion",
+      "year": "1977",
+      "label": "Inner City Records",
+      "country": "US",
+      "discogs_id": 31671374,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/t5tGqXX8DoJ5J5zBS8MOIGZayA2MgqRhh-elxOvuoIU/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjcx/Mzc0LTE3MjU2NjIx/MDYtMTI5NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Natural Life",
+      "title": "Captain Thyroid",
+      "release_title": "Natural Life (2) - Natural Life",
+      "year": "1977",
+      "label": "Asi Records",
+      "country": "US",
+      "discogs_id": 1203315,
+      "rating_avg": 4.49,
+      "rating_count": 47,
+      "cover_image": "https://i.discogs.com/CPLZEUpsCzC6rS4YKsGankBh2xfzpjuONTWio7qCitY/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDMz/MTUtMTYzNTgyNTAz/OS05NzA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stanley Turrentine",
+      "title": "Everybody Come On Out",
+      "release_title": "Stanley Turrentine - Everybody Come On Out",
+      "year": "1976",
+      "label": "Fantasy",
+      "country": "US",
+      "discogs_id": 21931333,
+      "rating_avg": 4.17,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/-KyqSOkv-jJVoHCg5AuWFuejQ1ggGFekex8EOXLcCew/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTMx/MzMzLTE2NDM0MDIw/NTgtNTAyNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bob James",
+      "title": "Nights Are Forever Without You",
+      "release_title": "Bob James - BJ4",
+      "year": "1977",
+      "label": "CTI Records",
+      "country": "US",
+      "discogs_id": 3890855,
+      "rating_avg": 4.36,
+      "rating_count": 36,
+      "cover_image": "https://i.discogs.com/KXNOj1YplG0J_f7Ou7PtIPbPkJkfGg6hUhVenkOjPXY/rs:fit/g:sm/q:90/h:551/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4OTA4/NTUtMTM0ODI0NjA2/OC0yMjk3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mitch Watkins",
+      "title": "Sublime In Time",
+      "release_title": "Mitch Watkins - Curves",
+      "year": "1990",
+      "label": "Enja Records",
+      "country": "US",
+      "discogs_id": 31951325,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/66046ed8ee53fcec8010a2369ab36510d031df05/images/spacer.gif"
+    },
+    {
+      "artist": "Juggy Murray Jones",
+      "title": "Come On Do It Some More",
+      "release_title": "Juggy Jones* - Come On Do It Some More",
+      "year": "1977",
+      "label": "Jupiter Records",
+      "country": "US",
+      "discogs_id": 263189,
+      "rating_avg": 4.54,
+      "rating_count": 26,
+      "cover_image": "https://i.discogs.com/jb21k_0Xq9BMp3TbEkbALMIsrp7dsQ_GViuIDHLE21c/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MzE4/OS0xMjkxNzQ1Mjcw/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Miracles",
+      "title": "Love Machine (Part 2)",
+      "release_title": "The Miracles - Love Machine",
+      "year": "1975",
+      "label": "Tamla",
+      "country": "US",
+      "discogs_id": 3077869,
+      "rating_avg": 3.88,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/20_C9EF6dRbdy5IPwLsjNfRC_fEDiamD8ryNi15YP54/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwNzc4/NjktMTMxNDY1MzI3/Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Art Webb",
+      "title": "Pyramids",
+      "release_title": "Art Webb - Love Eyes",
+      "year": "1977",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 7360039,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/XOXZVT9s_QHUbeav5LyBUJ5R6wV3vHGNsI6GYgMdauE/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNjAw/MzktMTQzOTc2MjAw/OC01ODg5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "La Voyage",
+      "title": "Never Lookin Back",
+      "release_title": "La Voyage - All Nite Affair",
+      "year": "1982",
+      "label": "Trans A Records",
+      "country": "US",
+      "discogs_id": 2122589,
+      "rating_avg": 4.72,
+      "rating_count": 65,
+      "cover_image": "https://i.discogs.com/OEutHGzr29waXgw3YVXLOsTOuXvHpKnNXnFgG-1LLIU/rs:fit/g:sm/q:90/h:589/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjI1/ODktMTU0Njc5OTE5/Ni05NDg4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sons Of Robin Stone",
+      "title": "Got To Get You Back",
+      "release_title": "Various - Disco-Trek",
+      "year": "1976",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 3705992,
+      "rating_avg": 4.29,
+      "rating_count": 14,
+      "cover_image": "https://i.discogs.com/sz0zRkVk4A2uEGt5kXwGTMjk_XcGvvqTLmOIB1sRQ-Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDU5/OTItMTY1ODM4ODM4/OS0yNDU2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Gene Page",
+      "title": "Close Encounters Of The Third Kind (Long Version)",
+      "release_title": "Gene Page - Close Encounters Of The Third Kind",
+      "year": "1977",
+      "label": "Arista",
+      "country": "US",
+      "discogs_id": 2008547,
+      "rating_avg": 4.57,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/d3kKay_BqNNRyA6ndDKX7_J3BESgQdxSKuEK56X7vxg/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMDg1/NDctMTI4OTM2ODE0/My5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mitch Watkins",
+      "title": "For A Friend",
+      "release_title": "Mitch Watkins - Curves",
+      "year": "1990",
+      "label": "Enja Records",
+      "country": "US",
+      "discogs_id": 31951325,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/66046ed8ee53fcec8010a2369ab36510d031df05/images/spacer.gif"
+    },
+    {
+      "artist": "Stanley Turrentine",
+      "title": "Hope That We Can Be Together Soon",
+      "release_title": "Stanley Turrentine - Everybody Come On Out",
+      "year": "1976",
+      "label": "Fantasy",
+      "country": "US",
+      "discogs_id": 21931333,
+      "rating_avg": 4.17,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/-KyqSOkv-jJVoHCg5AuWFuejQ1ggGFekex8EOXLcCew/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTMx/MzMzLTE2NDM0MDIw/NTgtNTAyNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ray Riendeau",
+      "title": "Architeusthis Dux",
+      "release_title": "Ray Riendeau - Atmospheres",
+      "year": "2010",
+      "label": "Groove Theory Records",
+      "country": "US",
+      "discogs_id": 8337215,
+      "rating_avg": 5.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/QAnsQc4uGVIUJwlBl_moTJrHwfG_-l-UYM2Z_RsIvoI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMzcy/MTUtMTYwOTQwNTU2/MS05NDc4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Chick Corea Elektric Band",
+      "title": "Home Universe",
+      "release_title": "Chick Corea Elektric Band* - Eye Of The Beholder",
+      "year": "1988",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 6994514,
+      "rating_avg": 4.75,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/ZQC8NcqXuXt8naoHyrwAjWpimcLsfL9wUO6btbTOSho/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5OTQ1/MTQtMTQ2NjE0NDYw/NC0xMzE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kevin Eubanks",
+      "title": "Mice Mobsters",
+      "release_title": "Kevin Eubanks - Shadow Prophets",
+      "year": "1988",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 2759014,
+      "rating_avg": 3.88,
+      "rating_count": 24,
+      "cover_image": "https://i.discogs.com/sQBx49-DM7oW-onBdO0ZbhNfY9UObEVyUGFxd_BPa-g/rs:fit/g:sm/q:90/h:466/w:472/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NTkw/MTQtMTI5OTc1MjM1/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Ray Riendeau",
+      "title": "A Search For Lifeforms",
+      "release_title": "Ray Riendeau - Atmospheres",
+      "year": "2010",
+      "label": "Groove Theory Records",
+      "country": "US",
+      "discogs_id": 8337215,
+      "rating_avg": 5.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/QAnsQc4uGVIUJwlBl_moTJrHwfG_-l-UYM2Z_RsIvoI/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgzMzcy/MTUtMTYwOTQwNTU2/MS05NDc4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Art Webb",
+      "title": "A Little Traveling Music - Please",
+      "release_title": "Art Webb - Love Eyes",
+      "year": "1977",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 7360039,
+      "rating_avg": 4.0,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/XOXZVT9s_QHUbeav5LyBUJ5R6wV3vHGNsI6GYgMdauE/rs:fit/g:sm/q:90/h:240/w:240/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTczNjAw/MzktMTQzOTc2MjAw/OC01ODg5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mitch Watkins",
+      "title": "Castlet",
+      "release_title": "Mitch Watkins - Curves",
+      "year": "1990",
+      "label": "Enja Records",
+      "country": "US",
+      "discogs_id": 31951325,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/66046ed8ee53fcec8010a2369ab36510d031df05/images/spacer.gif"
+    },
+    {
+      "artist": "Stanley Turrentine",
+      "title": "Stairway To Heaven",
+      "release_title": "Stanley Turrentine - Everybody Come On Out",
+      "year": "1976",
+      "label": "Fantasy",
+      "country": "US",
+      "discogs_id": 21931333,
+      "rating_avg": 4.17,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/-KyqSOkv-jJVoHCg5AuWFuejQ1ggGFekex8EOXLcCew/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTMx/MzMzLTE2NDM0MDIw/NTgtNTAyNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Chick Corea Elektric Band",
+      "title": "Beauty",
+      "release_title": "Chick Corea Elektric Band* - Eye Of The Beholder",
+      "year": "1988",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 6994514,
+      "rating_avg": 4.75,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/ZQC8NcqXuXt8naoHyrwAjWpimcLsfL9wUO6btbTOSho/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5OTQ1/MTQtMTQ2NjE0NDYw/NC0xMzE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "The Chick Corea Elektric Band",
+      "title": "Trance Dance",
+      "release_title": "Chick Corea Elektric Band* - Eye Of The Beholder",
+      "year": "1988",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 6994514,
+      "rating_avg": 4.75,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/ZQC8NcqXuXt8naoHyrwAjWpimcLsfL9wUO6btbTOSho/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY5OTQ1/MTQtMTQ2NjE0NDYw/NC0xMzE3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Natural Life",
+      "title": "Natural Life",
+      "release_title": "Natural Life (2) - Natural Life",
+      "year": "1977",
+      "label": "Asi Records",
+      "country": "US",
+      "discogs_id": 1203315,
+      "rating_avg": 4.49,
+      "rating_count": 47,
+      "cover_image": "https://i.discogs.com/CPLZEUpsCzC6rS4YKsGankBh2xfzpjuONTWio7qCitY/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDMz/MTUtMTYzNTgyNTAz/OS05NzA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Juggy Murray Jones",
+      "title": "Dance Groove",
+      "release_title": "Juggy Jones* - Come On Do It Some More",
+      "year": "1977",
+      "label": "Jupiter Records",
+      "country": "US",
+      "discogs_id": 263189,
+      "rating_avg": 4.54,
+      "rating_count": 26,
+      "cover_image": "https://i.discogs.com/jb21k_0Xq9BMp3TbEkbALMIsrp7dsQ_GViuIDHLE21c/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MzE4/OS0xMjkxNzQ1Mjcw/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Natural Life",
+      "title": "Theme For Carla",
+      "release_title": "Natural Life (2) - Natural Life",
+      "year": "1977",
+      "label": "Asi Records",
+      "country": "US",
+      "discogs_id": 1203315,
+      "rating_avg": 4.49,
+      "rating_count": 47,
+      "cover_image": "https://i.discogs.com/CPLZEUpsCzC6rS4YKsGankBh2xfzpjuONTWio7qCitY/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMDMz/MTUtMTYzNTgyNTAz/OS05NzA1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Stanley Turrentine",
+      "title": "Many Rivers To Cross",
+      "release_title": "Stanley Turrentine - Everybody Come On Out",
+      "year": "1976",
+      "label": "Fantasy",
+      "country": "US",
+      "discogs_id": 21931333,
+      "rating_avg": 4.17,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/-KyqSOkv-jJVoHCg5AuWFuejQ1ggGFekex8EOXLcCew/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxOTMx/MzMzLTE2NDM0MDIw/NTgtNTAyNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Les Hooper",
+      "title": "One Potato Two Potato",
+      "release_title": "Les Hooper - Hoopla",
+      "year": "1977",
+      "label": "Churchill Records, Ltd.",
+      "country": "US",
+      "discogs_id": 2489237,
+      "rating_avg": 4.44,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/dPTRwg2cjf7h6tukbkqZaKHMotIu7ZuEHRM2--uDOAE/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODky/MzctMTY1MjkxNTE3/NC00MDk5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kevin Eubanks",
+      "title": "Eye Spy",
+      "release_title": "Kevin Eubanks - Shadow Prophets",
+      "year": "1988",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 2759014,
+      "rating_avg": 3.88,
+      "rating_count": 24,
+      "cover_image": "https://i.discogs.com/sQBx49-DM7oW-onBdO0ZbhNfY9UObEVyUGFxd_BPa-g/rs:fit/g:sm/q:90/h:466/w:472/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NTkw/MTQtMTI5OTc1MjM1/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Mitch Watkins",
+      "title": "Hand It Over",
+      "release_title": "Mitch Watkins - Curves",
+      "year": "1990",
+      "label": "Enja Records",
+      "country": "US",
+      "discogs_id": 31951325,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://st.discogs.com/66046ed8ee53fcec8010a2369ab36510d031df05/images/spacer.gif"
+    },
+    {
+      "artist": "Kevin Eubanks",
+      "title": "Twilight Tears",
+      "release_title": "Kevin Eubanks - Shadow Prophets",
+      "year": "1988",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 2759014,
+      "rating_avg": 3.88,
+      "rating_count": 24,
+      "cover_image": "https://i.discogs.com/sQBx49-DM7oW-onBdO0ZbhNfY9UObEVyUGFxd_BPa-g/rs:fit/g:sm/q:90/h:466/w:472/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3NTkw/MTQtMTI5OTc1MjM1/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Koinonia",
+      "title": "Funky Bumpkins",
+      "release_title": "Koinonia - More Than A Feelin'",
+      "year": "1983",
+      "label": "Breaker",
+      "country": "US",
+      "discogs_id": 16975620,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/9_ei3hBKIC64dyqbCUFpmmI61-JkK7qAuJzVoGU9lJQ/rs:fit/g:sm/q:90/h:581/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTc1/NjIwLTE2MTA5MDY3/NzYtMjk3MC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Les Hooper",
+      "title": "Dee Bee",
+      "release_title": "Les Hooper - Hoopla",
+      "year": "1977",
+      "label": "Churchill Records, Ltd.",
+      "country": "US",
+      "discogs_id": 2489237,
+      "rating_avg": 4.44,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/dPTRwg2cjf7h6tukbkqZaKHMotIu7ZuEHRM2--uDOAE/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODky/MzctMTY1MjkxNTE3/NC00MDk5LmpwZWc.jpeg"
+    }
+  ]
+}
