@@ -60986,6 +60986,142 @@
    1988
   ]
  },
+ "diamond district": {
+  "countries": [
+   "US",
+   "US",
+   "US",
+   "US",
+   "US",
+   "US",
+   "US",
+   "US",
+   "US",
+   "US",
+   "US",
+   "US",
+   "US",
+   "US",
+   "US",
+   "US",
+   "US",
+   "US",
+   "US",
+   "US",
+   "US"
+  ],
+  "genres": [
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop",
+   "Hip Hop"
+  ],
+  "pairs": [
+   [
+    "Conscious",
+    "Hip Hop"
+   ],
+   [
+    "Jazzy Hip-Hop",
+    "Hip Hop"
+   ],
+   [
+    "Conscious",
+    "Hip Hop"
+   ],
+   [
+    "Conscious",
+    "Hip Hop"
+   ],
+   [
+    "Conscious",
+    "Hip Hop"
+   ],
+   [
+    "Boom Bap",
+    "Hip Hop"
+   ],
+   [
+    "Jazzy Hip-Hop",
+    "Hip Hop"
+   ],
+   [
+    "Conscious",
+    "Hip Hop"
+   ],
+   [
+    "Conscious",
+    "Hip Hop"
+   ],
+   [
+    "Jazzy Hip-Hop",
+    "Hip Hop"
+   ],
+   [
+    "Conscious",
+    "Hip Hop"
+   ],
+   [
+    "Conscious",
+    "Hip Hop"
+   ]
+  ],
+  "releases": 21,
+  "styles": [
+   "Conscious",
+   "Jazzy Hip-Hop",
+   "Conscious",
+   "Conscious",
+   "Conscious",
+   "Boom Bap",
+   "Jazzy Hip-Hop",
+   "Conscious",
+   "Conscious",
+   "Jazzy Hip-Hop",
+   "Conscious",
+   "Conscious"
+  ],
+  "years": [
+   2014,
+   2015,
+   2014,
+   2009,
+   2014,
+   2018,
+   2015,
+   2009,
+   2015,
+   2014,
+   2014,
+   2014,
+   2015,
+   2014,
+   2009,
+   1999,
+   2011,
+   1999,
+   1999,
+   2014,
+   2014
+  ]
+ },
  "diana ross": {
   "countries": [
    "Japan",
