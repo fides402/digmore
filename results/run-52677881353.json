@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Brazzaville",
+      "title": "Pablo's Lament",
+      "release_title": "Brazzaville - 2002",
+      "year": "1998",
+      "label": "South China Sea Records",
+      "country": "US",
+      "discogs_id": 1927542,
+      "rating_avg": 4.88,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/_BRfBpCBDR_bSSzM9CYVb-mOXY1n2zGdJWkTZQshYO0/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mjc1/NDItMTM0MzgzODY1/MS0zODYzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Bill Ware & The Club Bird All-Stars",
+      "title": "Time Of Arrival",
+      "release_title": "Bill Ware And The Club Bird All-Stars - Long And Skinny",
+      "year": "1993",
+      "label": "Knitting Factory Works",
+      "country": "US",
+      "discogs_id": 3945696,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/FNMoPBWDz8HfhOuSyiIoZi8PQ8zNCgBv-h9xKO_mdio/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDU2/OTYtMTY4MTg4MDE0/My00NjQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Pizzarelli",
+      "title": "Estate",
+      "release_title": "John Pizzarelli - Bossa Nova",
+      "year": "2004",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 38807823,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/JoEKvaiEi9nVAjJCePteu1hcqpokCZVSMCDVMCkIXDo/rs:fit/g:sm/q:90/h:491/w:553/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODA3/ODIzLTE3OTI3ODY4/MDItMTkwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Astrud Gilberto",
+      "title": "Once I Loved",
+      "release_title": "Astrud Gilberto - Astrud Gilberto",
+      "year": "1987",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 21618358,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/UvwkFCeaf7VT-8cUgKjwCUQ0YjTu6YouXHtvPqj8xvU/rs:fit/g:sm/q:90/h:600/w:460/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjE4/MzU4LTE2ODg3NjYx/NDktNTcxNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carmen Cuesta",
+      "title": "Triste",
+      "release_title": "Carmen Cuesta - Mi Bossa Nova",
+      "year": "2010",
+      "label": "Tweety Records",
+      "country": "US",
+      "discogs_id": 14714942,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/BlXYc5kYm6AoTTb84uF1RttYp4z9gsjdUqbjdvhf1J0/rs:fit/g:sm/q:90/h:458/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzE0/OTQyLTE1ODAxNzU0/MDQtMTY1Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Bad Plus",
+      "title": "Layin' A Strip For The Higher-Self State Line",
+      "release_title": "The Bad Plus - Give",
+      "year": "2004",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 9352385,
+      "rating_avg": 4.6,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/vKua2KSyHrCJRZQFz7Dw2o7Jcwz5Fxtr7Zf30jekaFU/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNTIz/ODUtMTY4NTA3MDA3/Ny01MTE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Typical Sisters",
+      "title": "Trapiche",
+      "release_title": "Typical Sisters - Typical Sisters",
+      "year": "2015",
+      "label": "ears&eyes Records",
+      "country": "US",
+      "discogs_id": 37411299,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/0WYbfgdwlG7OMfNhOMJ2slfugTlPqn3UnW9cZW5tG0A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDEx/Mjk5LTE3Nzk0NTE5/NzEtOTU3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Joe Pass",
+      "title": "I Can't Kick",
+      "release_title": "Joe Pass - My Song",
+      "year": "1993",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 8639549,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Fm-bKTRMa1CDap-1baD42TQ7S5Np4Doc4TZVD8Mt3uQ/rs:fit/g:sm/q:90/h:296/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Mzk1/NDktMTQ2NTY5NDQ5/Mi05NjAxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sonny Stitt",
+      "title": "Living Without You",
+      "release_title": "Sonny Stitt - Goin' Down Slow",
+      "year": "2003",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 13174027,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/QXrF3LgqJ6GKcdJZgOZgrDwpqFrH9c6CHuy7bANZlHc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTc0/MDI3LTE1NDkzNDA2/NzgtODcwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sonny Stitt",
+      "title": "The More I See You",
+      "release_title": "Sonny Stitt - Goin' Down Slow",
+      "year": "2003",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 13174027,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/QXrF3LgqJ6GKcdJZgOZgrDwpqFrH9c6CHuy7bANZlHc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTc0/MDI3LTE1NDkzNDA2/NzgtODcwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Sabia",
+      "release_title": "Antonio Carlos Jobim - Stone Flower",
+      "year": "2002",
+      "label": "Epic",
+      "country": "US",
+      "discogs_id": 15690164,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/1SOAy1keVaDmuBNNlbI82sZCdQlB7BHUf2srs8fHWlM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Njkw/MTY0LTE1OTU5Njcx/MzctNTYwNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sonny Stitt",
+      "title": "Where Is Love?",
+      "release_title": "Sonny Stitt - Goin' Down Slow",
+      "year": "2003",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 13174027,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/QXrF3LgqJ6GKcdJZgOZgrDwpqFrH9c6CHuy7bANZlHc/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMTc0/MDI3LTE1NDkzNDA2/NzgtODcwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Wilbert Longmire",
+      "title": "But Beautiful",
+      "release_title": "Wilbert Longmire - This Side Of Heaven",
+      "year": "1976",
+      "label": "J&M Records",
+      "country": "US",
+      "discogs_id": 2300009,
+      "rating_avg": 4.88,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/ihrK8Yv3rK2q9Yujybbe6B9Dd22bZY1yL8FniqBtYQc/rs:fit/g:sm/q:90/h:537/w:537/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDAw/MDktMTY5NTM1MjI1/Mi04Mjk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Joe Pass",
+      "title": "The Duke",
+      "release_title": "Joe Pass - My Song",
+      "year": "1993",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 8639549,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Fm-bKTRMa1CDap-1baD42TQ7S5Np4Doc4TZVD8Mt3uQ/rs:fit/g:sm/q:90/h:296/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Mzk1/NDktMTQ2NTY5NDQ5/Mi05NjAxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Wilbert Longmire",
+      "title": "Touch Me In The Morning",
+      "release_title": "Wilbert Longmire - This Side Of Heaven",
+      "year": "1976",
+      "label": "J&M Records",
+      "country": "US",
+      "discogs_id": 2300009,
+      "rating_avg": 4.88,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/ihrK8Yv3rK2q9Yujybbe6B9Dd22bZY1yL8FniqBtYQc/rs:fit/g:sm/q:90/h:537/w:537/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDAw/MDktMTY5NTM1MjI1/Mi04Mjk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Brazzaville",
+      "title": "Shioda",
+      "release_title": "Brazzaville - 2002",
+      "year": "1998",
+      "label": "South China Sea Records",
+      "country": "US",
+      "discogs_id": 1927542,
+      "rating_avg": 4.88,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/_BRfBpCBDR_bSSzM9CYVb-mOXY1n2zGdJWkTZQshYO0/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mjc1/NDItMTM0MzgzODY1/MS0zODYzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mike Levine",
+      "title": "The Work Song",
+      "release_title": "Mike Levine (7) - Thinking Of You",
+      "year": "2011",
+      "label": "Downtimes Productions",
+      "country": "US",
+      "discogs_id": 33247965,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/VKWsWz85lYQiMbQE5m24ThFiHrawELqQWvs2KpOGTis/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjQ3/OTY1LTE3NDA1MTM0/MDgtNDM1OC5wbmc.jpeg"
+    },
+    {
+      "artist": "Mike Levine",
+      "title": "Bewitched Bothered And Bewildered",
+      "release_title": "Mike Levine (7) - Thinking Of You",
+      "year": "2011",
+      "label": "Downtimes Productions",
+      "country": "US",
+      "discogs_id": 33247965,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/VKWsWz85lYQiMbQE5m24ThFiHrawELqQWvs2KpOGTis/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjQ3/OTY1LTE3NDA1MTM0/MDgtNDM1OC5wbmc.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "So' Tinha De Ser Com Você",
+      "release_title": "Antonio Carlos Jobim - The Wonderful World Of Antonio Carlos Jobim",
+      "year": "2005",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 10841347,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/6fA1NgtKIHlmHKs3xF8dOlllim4tugbCOe6l1jZ_ZZY/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODQx/MzQ3LTE1NTc4MDk3/NjctNzQ3NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carmen Cuesta",
+      "title": "O Barquinho",
+      "release_title": "Carmen Cuesta - Mi Bossa Nova",
+      "year": "2010",
+      "label": "Tweety Records",
+      "country": "US",
+      "discogs_id": 14714942,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/BlXYc5kYm6AoTTb84uF1RttYp4z9gsjdUqbjdvhf1J0/rs:fit/g:sm/q:90/h:458/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzE0/OTQyLTE1ODAxNzU0/MDQtMTY1Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Les McCann & Eddie Harris",
+      "title": "Compared To What",
+      "release_title": "Les McCann & Eddie Harris - Swiss Movement",
+      "year": "1989",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 15096931,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/oPq1DWZzlEjnjpUfZ1eyqxa3ZPfUUtkOE7DgZnqSQR4/rs:fit/g:sm/q:90/h:600/w:389/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDk2/OTMxLTE2MTM3Njg1/MzAtNTQ4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bill Ware & The Club Bird All-Stars",
+      "title": "Don't Stop Now",
+      "release_title": "Bill Ware And The Club Bird All-Stars - Long And Skinny",
+      "year": "1993",
+      "label": "Knitting Factory Works",
+      "country": "US",
+      "discogs_id": 3945696,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/FNMoPBWDz8HfhOuSyiIoZi8PQ8zNCgBv-h9xKO_mdio/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDU2/OTYtMTY4MTg4MDE0/My00NjQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Wilbert Longmire",
+      "title": "Old Dan",
+      "release_title": "Wilbert Longmire - This Side Of Heaven",
+      "year": "1976",
+      "label": "J&M Records",
+      "country": "US",
+      "discogs_id": 2300009,
+      "rating_avg": 4.88,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/ihrK8Yv3rK2q9Yujybbe6B9Dd22bZY1yL8FniqBtYQc/rs:fit/g:sm/q:90/h:537/w:537/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDAw/MDktMTY5NTM1MjI1/Mi04Mjk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Pizzarelli",
+      "title": "Love Dance",
+      "release_title": "John Pizzarelli - Bossa Nova",
+      "year": "2004",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 38807823,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/JoEKvaiEi9nVAjJCePteu1hcqpokCZVSMCDVMCkIXDo/rs:fit/g:sm/q:90/h:491/w:553/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODA3/ODIzLTE3OTI3ODY4/MDItMTkwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Typical Sisters",
+      "title": "Slug",
+      "release_title": "Typical Sisters - Typical Sisters",
+      "year": "2015",
+      "label": "ears&eyes Records",
+      "country": "US",
+      "discogs_id": 37411299,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/0WYbfgdwlG7OMfNhOMJ2slfugTlPqn3UnW9cZW5tG0A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDEx/Mjk5LTE3Nzk0NTE5/NzEtOTU3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Astrud Gilberto",
+      "title": "O Morro (Nao Tem Vez)",
+      "release_title": "Astrud Gilberto - Astrud Gilberto",
+      "year": "1987",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 21618358,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/UvwkFCeaf7VT-8cUgKjwCUQ0YjTu6YouXHtvPqj8xvU/rs:fit/g:sm/q:90/h:600/w:460/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjE4/MzU4LTE2ODg3NjYx/NDktNTcxNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "John Pizzarelli",
+      "title": "So Danco Samba",
+      "release_title": "John Pizzarelli - Bossa Nova",
+      "year": "2004",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 38807823,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/JoEKvaiEi9nVAjJCePteu1hcqpokCZVSMCDVMCkIXDo/rs:fit/g:sm/q:90/h:491/w:553/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODA3/ODIzLTE3OTI3ODY4/MDItMTkwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Bad Plus",
+      "title": "Neptune (The Planet)",
+      "release_title": "The Bad Plus - Give",
+      "year": "2004",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 9352385,
+      "rating_avg": 4.6,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/vKua2KSyHrCJRZQFz7Dw2o7Jcwz5Fxtr7Zf30jekaFU/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNTIz/ODUtMTY4NTA3MDA3/Ny01MTE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "John Pizzarelli",
+      "title": "Desafinado (Off Key)",
+      "release_title": "John Pizzarelli - Bossa Nova",
+      "year": "2004",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 38807823,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/JoEKvaiEi9nVAjJCePteu1hcqpokCZVSMCDVMCkIXDo/rs:fit/g:sm/q:90/h:491/w:553/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4ODA3/ODIzLTE3OTI3ODY4/MDItMTkwOS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Les McCann & Eddie Harris",
+      "title": "The Generation Gap",
+      "release_title": "Les McCann & Eddie Harris - Swiss Movement",
+      "year": "1989",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 15096931,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/oPq1DWZzlEjnjpUfZ1eyqxa3ZPfUUtkOE7DgZnqSQR4/rs:fit/g:sm/q:90/h:600/w:389/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDk2/OTMxLTE2MTM3Njg1/MzAtNTQ4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Tereza My Love",
+      "release_title": "Antonio Carlos Jobim - Stone Flower",
+      "year": "2002",
+      "label": "Epic",
+      "country": "US",
+      "discogs_id": 15690164,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/1SOAy1keVaDmuBNNlbI82sZCdQlB7BHUf2srs8fHWlM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Njkw/MTY0LTE1OTU5Njcx/MzctNTYwNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Bad Plus",
+      "title": "Dirty Blonde",
+      "release_title": "The Bad Plus - Give",
+      "year": "2004",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 9352385,
+      "rating_avg": 4.6,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/vKua2KSyHrCJRZQFz7Dw2o7Jcwz5Fxtr7Zf30jekaFU/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNTIz/ODUtMTY4NTA3MDA3/Ny01MTE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Andorinha",
+      "release_title": "Antonio Carlos Jobim - Stone Flower",
+      "year": "2002",
+      "label": "Epic",
+      "country": "US",
+      "discogs_id": 15690164,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/1SOAy1keVaDmuBNNlbI82sZCdQlB7BHUf2srs8fHWlM/rs:fit/g:sm/q:90/h:500/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Njkw/MTY0LTE1OTU5Njcx/MzctNTYwNy5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carmen Cuesta",
+      "title": "Meditaçao",
+      "release_title": "Carmen Cuesta - Mi Bossa Nova",
+      "year": "2010",
+      "label": "Tweety Records",
+      "country": "US",
+      "discogs_id": 14714942,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/BlXYc5kYm6AoTTb84uF1RttYp4z9gsjdUqbjdvhf1J0/rs:fit/g:sm/q:90/h:458/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE0NzE0/OTQyLTE1ODAxNzU0/MDQtMTY1Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Brazzaville",
+      "title": "Oi",
+      "release_title": "Brazzaville - 2002",
+      "year": "1998",
+      "label": "South China Sea Records",
+      "country": "US",
+      "discogs_id": 1927542,
+      "rating_avg": 4.88,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/_BRfBpCBDR_bSSzM9CYVb-mOXY1n2zGdJWkTZQshYO0/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mjc1/NDItMTM0MzgzODY1/MS0zODYzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Astrud Gilberto",
+      "title": "The Girl From Ipanema",
+      "release_title": "Astrud Gilberto - Astrud Gilberto",
+      "year": "1987",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 21618358,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/UvwkFCeaf7VT-8cUgKjwCUQ0YjTu6YouXHtvPqj8xvU/rs:fit/g:sm/q:90/h:600/w:460/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjE4/MzU4LTE2ODg3NjYx/NDktNTcxNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "The Bad Plus",
+      "title": "Do Your Sums-Die Like A Dog-Play For Home",
+      "release_title": "The Bad Plus - Give",
+      "year": "2004",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 9352385,
+      "rating_avg": 4.6,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/vKua2KSyHrCJRZQFz7Dw2o7Jcwz5Fxtr7Zf30jekaFU/rs:fit/g:sm/q:90/h:529/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkzNTIz/ODUtMTY4NTA3MDA3/Ny01MTE1LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Wilbert Longmire",
+      "title": "Wildflower",
+      "release_title": "Wilbert Longmire - This Side Of Heaven",
+      "year": "1976",
+      "label": "J&M Records",
+      "country": "US",
+      "discogs_id": 2300009,
+      "rating_avg": 4.88,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/ihrK8Yv3rK2q9Yujybbe6B9Dd22bZY1yL8FniqBtYQc/rs:fit/g:sm/q:90/h:537/w:537/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMDAw/MDktMTY5NTM1MjI1/Mi04Mjk2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Mike Levine",
+      "title": "Gettin' Ready",
+      "release_title": "Mike Levine (7) - Thinking Of You",
+      "year": "2011",
+      "label": "Downtimes Productions",
+      "country": "US",
+      "discogs_id": 33247965,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/VKWsWz85lYQiMbQE5m24ThFiHrawELqQWvs2KpOGTis/rs:fit/g:sm/q:90/h:540/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMjQ3/OTY1LTE3NDA1MTM0/MDgtNDM1OC5wbmc.jpeg"
+    },
+    {
+      "artist": "Antonio Carlos Jobim",
+      "title": "Valsa De Pôrto Das Caixas",
+      "release_title": "Antonio Carlos Jobim - The Wonderful World Of Antonio Carlos Jobim",
+      "year": "2005",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 10841347,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/6fA1NgtKIHlmHKs3xF8dOlllim4tugbCOe6l1jZ_ZZY/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwODQx/MzQ3LTE1NTc4MDk3/NjctNzQ3NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Typical Sisters",
+      "title": "Llano Estacado",
+      "release_title": "Typical Sisters - Typical Sisters",
+      "year": "2015",
+      "label": "ears&eyes Records",
+      "country": "US",
+      "discogs_id": 37411299,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/0WYbfgdwlG7OMfNhOMJ2slfugTlPqn3UnW9cZW5tG0A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NDEx/Mjk5LTE3Nzk0NTE5/NzEtOTU3OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Joe Pass",
+      "title": "Song For Ellen",
+      "release_title": "Joe Pass - My Song",
+      "year": "1993",
+      "label": "Telarc",
+      "country": "US",
+      "discogs_id": 8639549,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/Fm-bKTRMa1CDap-1baD42TQ7S5Np4Doc4TZVD8Mt3uQ/rs:fit/g:sm/q:90/h:296/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2Mzk1/NDktMTQ2NTY5NDQ5/Mi05NjAxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Brazzaville",
+      "title": "Caldo De Cana",
+      "release_title": "Brazzaville - 2002",
+      "year": "1998",
+      "label": "South China Sea Records",
+      "country": "US",
+      "discogs_id": 1927542,
+      "rating_avg": 4.88,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/_BRfBpCBDR_bSSzM9CYVb-mOXY1n2zGdJWkTZQshYO0/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE5Mjc1/NDItMTM0MzgzODY1/MS0zODYzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Astrud Gilberto",
+      "title": "Beach Samba",
+      "release_title": "Astrud Gilberto - Astrud Gilberto",
+      "year": "1987",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 21618358,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/UvwkFCeaf7VT-8cUgKjwCUQ0YjTu6YouXHtvPqj8xvU/rs:fit/g:sm/q:90/h:600/w:460/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjE4/MzU4LTE2ODg3NjYx/NDktNTcxNS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Bill Ware & The Club Bird All-Stars",
+      "title": "Turn The Screw",
+      "release_title": "Bill Ware And The Club Bird All-Stars - Long And Skinny",
+      "year": "1993",
+      "label": "Knitting Factory Works",
+      "country": "US",
+      "discogs_id": 3945696,
+      "rating_avg": 4.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/FNMoPBWDz8HfhOuSyiIoZi8PQ8zNCgBv-h9xKO_mdio/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NDU2/OTYtMTY4MTg4MDE0/My00NjQ5LmpwZWc.jpeg"
+    }
+  ]
+}
