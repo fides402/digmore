@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Al Di Meola",
+      "title": "Cruisin'",
+      "release_title": "Al Di Meola - Electric Rendezvous",
+      "year": "1982",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 7234857,
+      "rating_avg": 4.1,
+      "rating_count": 21,
+      "cover_image": "https://i.discogs.com/5oBm2taA0pZPlAhjXQ46TEept9XdYYcp6MhPmb0wbNM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMzQ4/NTctMTQzNjc5ODA5/OC01NDIwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Randy Goodrum",
+      "title": "Silhouette",
+      "release_title": "Randy Goodrum - Silhouette",
+      "year": "1985",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 5671085,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/E0-z4mrZ0CzKmuHhyPC2f1bGTd5XW597M0HDcE0vC3Y/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU2NzEw/ODUtMTM5OTQ5ODI3/Mi0xMDkyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Will Sessions",
+      "title": "Hominy",
+      "release_title": "Billy Love / Will Sessions - Harmony / Hominy",
+      "year": "2010",
+      "label": "Fnr",
+      "country": "US",
+      "discogs_id": 15786101,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/8BBwfVO4yiNxhB1jgkIRantjm53iKRRb6cWXc_-g1Gk/rs:fit/g:sm/q:90/h:575/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Nzg2/MTAxLTE1OTc3Njc5/NDUtODU5NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dizzy Gillespie Quintet",
+      "title": "Morning Of The Carnival",
+      "release_title": "Dizzy Gillespie Quintet - Live In Vegas, 1963 Vol. 2",
+      "year": "2016",
+      "label": "Jazz Rewind Records",
+      "country": "US",
+      "discogs_id": 26097841,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/j4GDAn1wRZx5C-en3xo-3jPNZwSXSwPr0B-AsUEpUyA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDk3/ODQxLTE2NzYzNzc2/MTUtNTA3Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pat Metheny Group",
+      "title": "San Lorenzo",
+      "release_title": "The Pat Metheny Group* - Live In Concert",
+      "year": "1977",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 1776577,
+      "rating_avg": 4.67,
+      "rating_count": 21,
+      "cover_image": "https://i.discogs.com/9Ceey3NC0PJ9XBOs-aTkJYsGWRcYpOp0Gw6MMUcU0mc/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzY1/NzctMTU2MjkyMzQ4/MS04MzEzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Joanne Brackeen",
+      "title": "Madalena",
+      "release_title": "JoAnne Brackeen* - Breath Of Brazil",
+      "year": "1991",
+      "label": "Concord Picante",
+      "country": "US",
+      "discogs_id": 21822118,
+      "rating_avg": 4.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/dLnhoZtihtQG0M8AGjiCRDHTuWmCWMIfqclxJoYUbLE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODIy/MTE4LTE2NDI3MjI2/NDEtMzg2NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Wee Gee",
+      "title": "Have All The Fun - Pt. 1 (Your Body Can Stand)",
+      "release_title": "Wee Gee - Have All The Fun",
+      "year": "1977",
+      "label": "Juney Records",
+      "country": "US",
+      "discogs_id": 8922365,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/-dTBqAZLvkXk1bF8N3G4lwojABNgNjP5Lfa6aQvXDN8/rs:fit/g:sm/q:90/h:400/w:393/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg5MjIz/NjUtMTUwMTAwNjkx/Mi0yNTc5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Joanne Brackeen",
+      "title": "Samba Do Soho",
+      "release_title": "JoAnne Brackeen* - Breath Of Brazil",
+      "year": "1991",
+      "label": "Concord Picante",
+      "country": "US",
+      "discogs_id": 21822118,
+      "rating_avg": 4.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/dLnhoZtihtQG0M8AGjiCRDHTuWmCWMIfqclxJoYUbLE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODIy/MTE4LTE2NDI3MjI2/NDEtMzg2NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Al Di Meola Project",
+      "title": "Phantom",
+      "release_title": "The Al Di Meola Project* - Kiss My Axe",
+      "year": "1991",
+      "label": "Tomato",
+      "country": "US",
+      "discogs_id": 13058914,
+      "rating_avg": 4.33,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/h2ZZsP8Zd-6dLWR4tMj_XxH8yAMZqaa1-Y_xnorUFKc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDU4/OTE0LTE1NDczODc5/MDUtNTU2Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Billy Love",
+      "title": "Harmony",
+      "release_title": "Billy Love / Will Sessions - Harmony / Hominy",
+      "year": "2010",
+      "label": "Fnr",
+      "country": "US",
+      "discogs_id": 15786101,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/8BBwfVO4yiNxhB1jgkIRantjm53iKRRb6cWXc_-g1Gk/rs:fit/g:sm/q:90/h:575/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1Nzg2/MTAxLTE1OTc3Njc5/NDUtODU5NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eliane Elias",
+      "title": "Ivan Lins Medley",
+      "release_title": "Eliane Elias - Fantasia",
+      "year": "1992",
+      "label": "Somethin' Else",
+      "country": "US",
+      "discogs_id": 36336841,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/i7VzOeEJUAlGhVyveGAegAYMGQJNF9j1P98eUov6rs4/rs:fit/g:sm/q:90/h:517/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MzM2/ODQxLTE3Njk1NzA3/OTktNzk3NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Carol Britto & Michael Moore",
+      "title": "\"Porgy & Bess\" Medley",
+      "release_title": "Carol Britto With Michael Moore (2) - Inner Voices",
+      "year": "1994",
+      "label": "Town Crier Recordings",
+      "country": "US",
+      "discogs_id": 13211879,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/12aeohJQCUjGnjv6g1w6qWWhTA0jelCkBT908CQrE-k/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjEx/ODc5LTE1NTAwMjU5/NjMtNjU3Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dizzy Gillespie Quintet",
+      "title": "Kush",
+      "release_title": "Dizzy Gillespie Quintet - Live In Vegas, 1963 Vol. 2",
+      "year": "2016",
+      "label": "Jazz Rewind Records",
+      "country": "US",
+      "discogs_id": 26097841,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/j4GDAn1wRZx5C-en3xo-3jPNZwSXSwPr0B-AsUEpUyA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDk3/ODQxLTE2NzYzNzc2/MTUtNTA3Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dizzy Gillespie Quintet",
+      "title": "I Can't Get Started",
+      "release_title": "Dizzy Gillespie Quintet - Live In Vegas, 1963 Vol. 2",
+      "year": "2016",
+      "label": "Jazz Rewind Records",
+      "country": "US",
+      "discogs_id": 26097841,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/j4GDAn1wRZx5C-en3xo-3jPNZwSXSwPr0B-AsUEpUyA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDk3/ODQxLTE2NzYzNzc2/MTUtNTA3Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Midnight Movers Unlimited",
+      "title": "Stop Look And Listen",
+      "release_title": "Midnight Movers Unltd.* - Truckin'",
+      "year": "2002",
+      "label": "Funky Delicacies",
+      "country": "US",
+      "discogs_id": 6449134,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/oRQwV1z9W04Kyiu-wMVtsKczLh4AvrK0iWolnaqzrTk/rs:fit/g:sm/q:90/h:520/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NDkx/MzQtMTQ0NDY0MTE1/My00MDE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Eliane Elias",
+      "title": "Gravo E. Canela",
+      "release_title": "Eliane Elias - Fantasia",
+      "year": "1992",
+      "label": "Somethin' Else",
+      "country": "US",
+      "discogs_id": 36336841,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/i7VzOeEJUAlGhVyveGAegAYMGQJNF9j1P98eUov6rs4/rs:fit/g:sm/q:90/h:517/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MzM2/ODQxLTE3Njk1NzA3/OTktNzk3NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Don Friedman",
+      "title": "If I Should Lose You",
+      "release_title": "Don Friedman - I Hear A Rhapsody ",
+      "year": "1994",
+      "label": "Stash Records",
+      "country": "US",
+      "discogs_id": 6052979,
+      "rating_avg": 4.4,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/gS24M-cjktjJTRKB6vvBZfH9udoz5ErQVg6cLZsdGrM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTI5/NzktMTY1NjI0NjU5/MC04MjY3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Don Friedman",
+      "title": "The Song Is You",
+      "release_title": "Don Friedman - I Hear A Rhapsody ",
+      "year": "1994",
+      "label": "Stash Records",
+      "country": "US",
+      "discogs_id": 6052979,
+      "rating_avg": 4.4,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/gS24M-cjktjJTRKB6vvBZfH9udoz5ErQVg6cLZsdGrM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTI5/NzktMTY1NjI0NjU5/MC04MjY3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jeff McCarthy",
+      "title": "I'll Be By Your Side",
+      "release_title": "Jeff McCarthy (3) - I'll Be By Your Side",
+      "year": "1985",
+      "label": "Tallulah Records",
+      "country": "US",
+      "discogs_id": 3761514,
+      "rating_avg": 4.67,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/OnDQ3DMundzyc_LVBDVNUtNaAyx9H3ftyDS4V-FjXDM/rs:fit/g:sm/q:90/h:564/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjE1/MTQtMTQ2Mjg4MzI1/NS01MjIzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Carol Britto & Michael Moore",
+      "title": "Angel Eyes",
+      "release_title": "Carol Britto With Michael Moore (2) - Inner Voices",
+      "year": "1994",
+      "label": "Town Crier Recordings",
+      "country": "US",
+      "discogs_id": 13211879,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/12aeohJQCUjGnjv6g1w6qWWhTA0jelCkBT908CQrE-k/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMjEx/ODc5LTE1NTAwMjU5/NjMtNjU3Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Richie Cole & Hank Crawford",
+      "title": "Confirmation",
+      "release_title": "Richie Cole / Hank Crawford - Bossa International",
+      "year": "1990",
+      "label": "Milestone",
+      "country": "US",
+      "discogs_id": 1719908,
+      "rating_avg": 4.5,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/MXFM1mzghwoIQTfJf6vs1Qs_ZE206ssXW965TR14_SE/rs:fit/g:sm/q:90/h:594/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTk5/MDgtMTI0MTEyNTg3/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Al Di Meola",
+      "title": "Jewel Inside A Dream",
+      "release_title": "Al Di Meola - Electric Rendezvous",
+      "year": "1982",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 7234857,
+      "rating_avg": 4.1,
+      "rating_count": 21,
+      "cover_image": "https://i.discogs.com/5oBm2taA0pZPlAhjXQ46TEept9XdYYcp6MhPmb0wbNM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMzQ4/NTctMTQzNjc5ODA5/OC01NDIwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Richie Cole & Hank Crawford",
+      "title": "Samba De Orpheus",
+      "release_title": "Richie Cole / Hank Crawford - Bossa International",
+      "year": "1990",
+      "label": "Milestone",
+      "country": "US",
+      "discogs_id": 1719908,
+      "rating_avg": 4.5,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/MXFM1mzghwoIQTfJf6vs1Qs_ZE206ssXW965TR14_SE/rs:fit/g:sm/q:90/h:594/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTk5/MDgtMTI0MTEyNTg3/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Eliane Elias",
+      "title": "The Girl From Ipanema",
+      "release_title": "Eliane Elias - Fantasia",
+      "year": "1992",
+      "label": "Somethin' Else",
+      "country": "US",
+      "discogs_id": 36336841,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/i7VzOeEJUAlGhVyveGAegAYMGQJNF9j1P98eUov6rs4/rs:fit/g:sm/q:90/h:517/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MzM2/ODQxLTE3Njk1NzA3/OTktNzk3NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dave Grusin & Lee Ritenour & Diane Schuur & Dave Valentin",
+      "title": "Dolphin Dreams",
+      "release_title": "Dave Grusin / Lee Ritenour / Diane Schuur / Dave Valentin - GRP Live In Session",
+      "year": "1986",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 2617060,
+      "rating_avg": 3.89,
+      "rating_count": 18,
+      "cover_image": "https://i.discogs.com/R467obIPshgwPixDL06jxU_nA9l-2PrYvBa_rD-aZik/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTcw/NjAtMTY0MTg1NzI2/MC00MzMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Midnight Movers Unlimited",
+      "title": "Tough Enough",
+      "release_title": "Midnight Movers Unltd.* - Truckin'",
+      "year": "2002",
+      "label": "Funky Delicacies",
+      "country": "US",
+      "discogs_id": 6449134,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/oRQwV1z9W04Kyiu-wMVtsKczLh4AvrK0iWolnaqzrTk/rs:fit/g:sm/q:90/h:520/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NDkx/MzQtMTQ0NDY0MTE1/My00MDE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Joanne Brackeen",
+      "title": "Velas",
+      "release_title": "JoAnne Brackeen* - Breath Of Brazil",
+      "year": "1991",
+      "label": "Concord Picante",
+      "country": "US",
+      "discogs_id": 21822118,
+      "rating_avg": 4.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/dLnhoZtihtQG0M8AGjiCRDHTuWmCWMIfqclxJoYUbLE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODIy/MTE4LTE2NDI3MjI2/NDEtMzg2NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Don Friedman",
+      "title": "Olivia",
+      "release_title": "Don Friedman - I Hear A Rhapsody ",
+      "year": "1994",
+      "label": "Stash Records",
+      "country": "US",
+      "discogs_id": 6052979,
+      "rating_avg": 4.4,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/gS24M-cjktjJTRKB6vvBZfH9udoz5ErQVg6cLZsdGrM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTI5/NzktMTY1NjI0NjU5/MC04MjY3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dizzy Gillespie Quintet",
+      "title": "Oo-Shoo-Be Doo-Be",
+      "release_title": "Dizzy Gillespie Quintet - Live In Vegas, 1963 Vol. 2",
+      "year": "2016",
+      "label": "Jazz Rewind Records",
+      "country": "US",
+      "discogs_id": 26097841,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/j4GDAn1wRZx5C-en3xo-3jPNZwSXSwPr0B-AsUEpUyA/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MDk3/ODQxLTE2NzYzNzc2/MTUtNTA3Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Midnight Movers Unlimited",
+      "title": "Music Makers",
+      "release_title": "Midnight Movers Unltd.* - Truckin'",
+      "year": "2002",
+      "label": "Funky Delicacies",
+      "country": "US",
+      "discogs_id": 6449134,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/oRQwV1z9W04Kyiu-wMVtsKczLh4AvrK0iWolnaqzrTk/rs:fit/g:sm/q:90/h:520/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NDkx/MzQtMTQ0NDY0MTE1/My00MDE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dave Grusin & Lee Ritenour & Diane Schuur & Dave Valentin",
+      "title": "The Rit Variations",
+      "release_title": "Dave Grusin / Lee Ritenour / Diane Schuur / Dave Valentin - GRP Live In Session",
+      "year": "1986",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 2617060,
+      "rating_avg": 3.89,
+      "rating_count": 18,
+      "cover_image": "https://i.discogs.com/R467obIPshgwPixDL06jxU_nA9l-2PrYvBa_rD-aZik/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTcw/NjAtMTY0MTg1NzI2/MC00MzMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jeff McCarthy",
+      "title": "I'll Be By Your Side (Instrumental)",
+      "release_title": "Jeff McCarthy (3) - I'll Be By Your Side",
+      "year": "1985",
+      "label": "Tallulah Records",
+      "country": "US",
+      "discogs_id": 3761514,
+      "rating_avg": 4.67,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/OnDQ3DMundzyc_LVBDVNUtNaAyx9H3ftyDS4V-FjXDM/rs:fit/g:sm/q:90/h:564/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NjE1/MTQtMTQ2Mjg4MzI1/NS01MjIzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Richie Cole & Hank Crawford",
+      "title": "Snowfall",
+      "release_title": "Richie Cole / Hank Crawford - Bossa International",
+      "year": "1990",
+      "label": "Milestone",
+      "country": "US",
+      "discogs_id": 1719908,
+      "rating_avg": 4.5,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/MXFM1mzghwoIQTfJf6vs1Qs_ZE206ssXW965TR14_SE/rs:fit/g:sm/q:90/h:594/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTk5/MDgtMTI0MTEyNTg3/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Al Di Meola Project",
+      "title": "Kiss My Axe",
+      "release_title": "The Al Di Meola Project* - Kiss My Axe",
+      "year": "1991",
+      "label": "Tomato",
+      "country": "US",
+      "discogs_id": 13058914,
+      "rating_avg": 4.33,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/h2ZZsP8Zd-6dLWR4tMj_XxH8yAMZqaa1-Y_xnorUFKc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDU4/OTE0LTE1NDczODc5/MDUtNTU2Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Don Friedman",
+      "title": "'Round Midnight",
+      "release_title": "Don Friedman - I Hear A Rhapsody ",
+      "year": "1994",
+      "label": "Stash Records",
+      "country": "US",
+      "discogs_id": 6052979,
+      "rating_avg": 4.4,
+      "rating_count": 5,
+      "cover_image": "https://i.discogs.com/gS24M-cjktjJTRKB6vvBZfH9udoz5ErQVg6cLZsdGrM/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwNTI5/NzktMTY1NjI0NjU5/MC04MjY3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Richie Cole & Hank Crawford",
+      "title": "Bossa International",
+      "release_title": "Richie Cole / Hank Crawford - Bossa International",
+      "year": "1990",
+      "label": "Milestone",
+      "country": "US",
+      "discogs_id": 1719908,
+      "rating_avg": 4.5,
+      "rating_count": 8,
+      "cover_image": "https://i.discogs.com/MXFM1mzghwoIQTfJf6vs1Qs_ZE206ssXW965TR14_SE/rs:fit/g:sm/q:90/h:594/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MTk5/MDgtMTI0MTEyNTg3/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dave Grusin & Lee Ritenour & Diane Schuur & Dave Valentin",
+      "title": "St. Elsewhere",
+      "release_title": "Dave Grusin / Lee Ritenour / Diane Schuur / Dave Valentin - GRP Live In Session",
+      "year": "1986",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 2617060,
+      "rating_avg": 3.89,
+      "rating_count": 18,
+      "cover_image": "https://i.discogs.com/R467obIPshgwPixDL06jxU_nA9l-2PrYvBa_rD-aZik/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTcw/NjAtMTY0MTg1NzI2/MC00MzMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Joanne Brackeen",
+      "title": "So Many Stars",
+      "release_title": "JoAnne Brackeen* - Breath Of Brazil",
+      "year": "1991",
+      "label": "Concord Picante",
+      "country": "US",
+      "discogs_id": 21822118,
+      "rating_avg": 4.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/dLnhoZtihtQG0M8AGjiCRDHTuWmCWMIfqclxJoYUbLE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxODIy/MTE4LTE2NDI3MjI2/NDEtMzg2NC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Midnight Movers Unlimited",
+      "title": "Put Your Mind In Your Pocket",
+      "release_title": "Midnight Movers Unltd.* - Truckin'",
+      "year": "2002",
+      "label": "Funky Delicacies",
+      "country": "US",
+      "discogs_id": 6449134,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/oRQwV1z9W04Kyiu-wMVtsKczLh4AvrK0iWolnaqzrTk/rs:fit/g:sm/q:90/h:520/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NDkx/MzQtMTQ0NDY0MTE1/My00MDE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Al Di Meola Project",
+      "title": "Purple Orchids",
+      "release_title": "The Al Di Meola Project* - Kiss My Axe",
+      "year": "1991",
+      "label": "Tomato",
+      "country": "US",
+      "discogs_id": 13058914,
+      "rating_avg": 4.33,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/h2ZZsP8Zd-6dLWR4tMj_XxH8yAMZqaa1-Y_xnorUFKc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDU4/OTE0LTE1NDczODc5/MDUtNTU2Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Al Di Meola",
+      "title": "Passion, Grace & Fire",
+      "release_title": "Al Di Meola - Electric Rendezvous",
+      "year": "1982",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 7234857,
+      "rating_avg": 4.1,
+      "rating_count": 21,
+      "cover_image": "https://i.discogs.com/5oBm2taA0pZPlAhjXQ46TEept9XdYYcp6MhPmb0wbNM/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyMzQ4/NTctMTQzNjc5ODA5/OC01NDIwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dave Grusin & Lee Ritenour & Diane Schuur & Dave Valentin",
+      "title": "Oasis",
+      "release_title": "Dave Grusin / Lee Ritenour / Diane Schuur / Dave Valentin - GRP Live In Session",
+      "year": "1986",
+      "label": "GRP",
+      "country": "US",
+      "discogs_id": 2617060,
+      "rating_avg": 3.89,
+      "rating_count": 18,
+      "cover_image": "https://i.discogs.com/R467obIPshgwPixDL06jxU_nA9l-2PrYvBa_rD-aZik/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI2MTcw/NjAtMTY0MTg1NzI2/MC00MzMzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Al Di Meola Project",
+      "title": "The Prophet (Interlude #4)",
+      "release_title": "The Al Di Meola Project* - Kiss My Axe",
+      "year": "1991",
+      "label": "Tomato",
+      "country": "US",
+      "discogs_id": 13058914,
+      "rating_avg": 4.33,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/h2ZZsP8Zd-6dLWR4tMj_XxH8yAMZqaa1-Y_xnorUFKc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMDU4/OTE0LTE1NDczODc5/MDUtNTU2Ny5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pat Metheny Group",
+      "title": "Phase Dancer",
+      "release_title": "The Pat Metheny Group* - Live In Concert",
+      "year": "1977",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 1776577,
+      "rating_avg": 4.67,
+      "rating_count": 21,
+      "cover_image": "https://i.discogs.com/9Ceey3NC0PJ9XBOs-aTkJYsGWRcYpOp0Gw6MMUcU0mc/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzY1/NzctMTU2MjkyMzQ4/MS04MzEzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Pat Metheny Group",
+      "title": "Watercolors",
+      "release_title": "The Pat Metheny Group* - Live In Concert",
+      "year": "1977",
+      "label": "ECM Records",
+      "country": "US",
+      "discogs_id": 1776577,
+      "rating_avg": 4.67,
+      "rating_count": 21,
+      "cover_image": "https://i.discogs.com/9Ceey3NC0PJ9XBOs-aTkJYsGWRcYpOp0Gw6MMUcU0mc/rs:fit/g:sm/q:90/h:593/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzY1/NzctMTU2MjkyMzQ4/MS04MzEzLmpwZWc.jpeg"
+    }
+  ]
+}
