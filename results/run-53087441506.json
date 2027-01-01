@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Dark Hall",
+      "title": "Synaptic Static",
+      "release_title": "Dark Hall (2) - DARK HALL (2023 RE​-​MASTER)",
+      "year": "2003",
+      "label": "Sub Continental Records",
+      "country": "US",
+      "discogs_id": 28425127,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/iMdYAgudE1JXXwZuFL0IpC0F-j_ZBKu9ZBJPGlYiEr8/rs:fit/g:sm/q:90/h:600/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDI1/MTI3LTE2OTU5MTY3/NDAtMTU3NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stanley Clarke",
+      "title": "Lost In A Thought (Radio Edit)",
+      "release_title": "Stanley Clarke - Between Love & Magic",
+      "year": "1997",
+      "label": "Epic",
+      "country": "US",
+      "discogs_id": 13377215,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/J9Iex76OtasG649tFqjPJr0ix1NYW9RnpYu2daP7zek/rs:fit/g:sm/q:90/h:600/w:586/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzMzc3/MjE1LTE2NTQ3MjU4/NTgtNjY4Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Chuck Mangione",
+      "title": "Can't We Do This All Night (Edited Version) (Mono)",
+      "release_title": "Chuck Mangione - Can't We Do This All Night  (Edited Version) ",
+      "year": "1975",
+      "label": "A&M Records",
+      "country": "US",
+      "discogs_id": 8609080,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/rdDUHulUb0WtK96NMk95L_fuE3w-JalB1oBUVCum6jE/rs:fit/g:sm/q:90/h:562/w:547/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MDkw/ODAtMTUxNDAxMjk5/NS04MTU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "ulu",
+      "title": "Preble",
+      "release_title": "ulu - ulu",
+      "year": "1998",
+      "label": "Neva Recordings",
+      "country": "US",
+      "discogs_id": 35439664,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/-G13-GTJUR-KFyYCFxrsp_PJ0467zk696Bxxw4UmTlo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDM5/NjY0LTE3NjEyNTk2/MDUtNDIzNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pacific Blue",
+      "title": "Argentina Forever",
+      "release_title": "Pacific Blue (2) - Argentina Forever / You Gotta Dance",
+      "year": "1978",
+      "label": "Prelude Records",
+      "country": "US",
+      "discogs_id": 2975338,
+      "rating_avg": 4.31,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/mrdNJFBfhHihs2JWc_4AMv8pus-7l3fIX7bg7g34tdI/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NzUz/MzgtMTMwOTk3MTU5/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Dark Hall",
+      "title": "Orange Moon",
+      "release_title": "Dark Hall (2) - DARK HALL (2023 RE​-​MASTER)",
+      "year": "2003",
+      "label": "Sub Continental Records",
+      "country": "US",
+      "discogs_id": 28425127,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/iMdYAgudE1JXXwZuFL0IpC0F-j_ZBKu9ZBJPGlYiEr8/rs:fit/g:sm/q:90/h:600/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDI1/MTI3LTE2OTU5MTY3/NDAtMTU3NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Tony Joe White",
+      "title": "I Get Off On It",
+      "release_title": "Tony Joe White - I Get Off On It ",
+      "year": "1980",
+      "label": "Casablanca",
+      "country": "US",
+      "discogs_id": 3933209,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/MBuK0cTKdCB7Amef7YXj-_T0rndPnOWK8VeMwOFSk_4/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzMy/MDktMTQyMTMwODE2/MC00MjkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "David Diggs",
+      "title": "Soundtrack",
+      "release_title": "David Diggs - Nothing But The Truth",
+      "year": "1989",
+      "label": "Artful Balance Records",
+      "country": "US",
+      "discogs_id": 9845622,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/z6ynb3jfX5CLghRJw0w6y8iMZiBUZ9_tLxZK7zKyeI8/rs:fit/g:sm/q:90/h:600/w:378/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NDU2/MjItMTQ4NzI2Nzc4/MC00ODQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Alex Skolnick Trio",
+      "title": "Culture Shock",
+      "release_title": "Alex Skolnick Trio - AST ‎– Live Unbound",
+      "year": "2016",
+      "label": "Skol Productions Inc",
+      "country": "US",
+      "discogs_id": 9929887,
+      "rating_avg": 5.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/vzV127v9-0tj_L3KWZgKkp8dxMT7gfSEgs8ren5RGME/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5Mjk4/ODctMTQ4ODcyOTAw/OS02MDM4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "ulu",
+      "title": "Apes Feet",
+      "release_title": "ulu - ulu",
+      "year": "1998",
+      "label": "Neva Recordings",
+      "country": "US",
+      "discogs_id": 35439664,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/-G13-GTJUR-KFyYCFxrsp_PJ0467zk696Bxxw4UmTlo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDM5/NjY0LTE3NjEyNTk2/MDUtNDIzNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Joe Thomas",
+      "title": "Poinciana (Disco Version)",
+      "release_title": "Joe Thomas - Poinciana",
+      "year": "1976",
+      "label": "Groove Merchant",
+      "country": "US",
+      "discogs_id": 5146834,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/LVDfAet2m7g2hviIKXVxU0N2kp2aNUcFuuxI5wj3r6E/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDY4/MzQtMTYxODM3MjE4/Ni02Nzc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dark Hall",
+      "title": "The Pharaoh And The Nomad",
+      "release_title": "Dark Hall (2) - DARK HALL (2023 RE​-​MASTER)",
+      "year": "2003",
+      "label": "Sub Continental Records",
+      "country": "US",
+      "discogs_id": 28425127,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/iMdYAgudE1JXXwZuFL0IpC0F-j_ZBKu9ZBJPGlYiEr8/rs:fit/g:sm/q:90/h:600/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDI1/MTI3LTE2OTU5MTY3/NDAtMTU3NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hypercolor",
+      "title": "Little Brother",
+      "release_title": "Hypercolor - Hypercolor",
+      "year": "2015",
+      "label": "Tzadik",
+      "country": "US",
+      "discogs_id": 6552028,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/_lGfaAQgm-yJ8fAOVpAfIXLwV9oC5mWzRhpJS2Xoqlg/rs:fit/g:sm/q:90/h:155/w:155/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NTIw/MjgtMTQyMTgzMzk3/OS0zMDEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tom Scott",
+      "title": "We Belong Together",
+      "release_title": "Tom Scott - Apple Juice",
+      "year": "1981",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 10401410,
+      "rating_avg": 4.45,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/0HjQvzc6p9Y9P3to66wv9ZHzP12TaezT87m011mSdtQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDAx/NDEwLTE0OTY3MDgx/ODktOTc1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "7th Wonder",
+      "title": "Busy Man",
+      "release_title": "7th Wonder - Thunder",
+      "year": "1980",
+      "label": "Chocolate City",
+      "country": "US",
+      "discogs_id": 12353074,
+      "rating_avg": 4.17,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/kZNnB6RPoqm4GiBGNYiH15evwM1vxNC22dFTVWs5zG0/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzUz/MDc0LTE1NjU5MzA0/NjQtNTM1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Prince",
+      "title": "North",
+      "release_title": "Prince - N·E·W·S",
+      "year": "2003",
+      "label": "NPG Records",
+      "country": "US",
+      "discogs_id": 7478766,
+      "rating_avg": 4.33,
+      "rating_count": 43,
+      "cover_image": "https://i.discogs.com/vPdAwA-Bga1wcOAIRLaITvKGsZomQnMXmJ1-TiMyeCQ/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0Nzg3/NjYtMTQ0MjMwOTEw/My04NDc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Yellowjackets",
+      "title": "Market Street",
+      "release_title": "Yellowjackets - Ballad Of The Whale / Market Street",
+      "year": "1986",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 2169500,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/Thftf26DSaclZDmuyNkXwv_uZnOBC7r-RPsxpt7zfo8/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjk1/MDAtMTU0NDEyNjA0/OS05NjYzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "7th Wonder",
+      "title": "Missin' Out",
+      "release_title": "7th Wonder - Thunder",
+      "year": "1980",
+      "label": "Chocolate City",
+      "country": "US",
+      "discogs_id": 12353074,
+      "rating_avg": 4.17,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/kZNnB6RPoqm4GiBGNYiH15evwM1vxNC22dFTVWs5zG0/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzUz/MDc0LTE1NjU5MzA0/NjQtNTM1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Tony Joe White",
+      "title": "Feelin' Loose",
+      "release_title": "Tony Joe White - I Get Off On It ",
+      "year": "1980",
+      "label": "Casablanca",
+      "country": "US",
+      "discogs_id": 3933209,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/MBuK0cTKdCB7Amef7YXj-_T0rndPnOWK8VeMwOFSk_4/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MzMy/MDktMTQyMTMwODE2/MC00MjkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Chuck Mangione",
+      "title": "Can't We Do This All Night  (Edited Version) (Stereo)",
+      "release_title": "Chuck Mangione - Can't We Do This All Night  (Edited Version) ",
+      "year": "1975",
+      "label": "A&M Records",
+      "country": "US",
+      "discogs_id": 8609080,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/rdDUHulUb0WtK96NMk95L_fuE3w-JalB1oBUVCum6jE/rs:fit/g:sm/q:90/h:562/w:547/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MDkw/ODAtMTUxNDAxMjk5/NS04MTU4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Yellowjackets",
+      "title": "Ballad Of The Whale",
+      "release_title": "Yellowjackets - Ballad Of The Whale / Market Street",
+      "year": "1986",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 2169500,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/Thftf26DSaclZDmuyNkXwv_uZnOBC7r-RPsxpt7zfo8/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNjk1/MDAtMTU0NDEyNjA0/OS05NjYzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Hypercolor",
+      "title": "Far Connection",
+      "release_title": "Hypercolor - Hypercolor",
+      "year": "2015",
+      "label": "Tzadik",
+      "country": "US",
+      "discogs_id": 6552028,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/_lGfaAQgm-yJ8fAOVpAfIXLwV9oC5mWzRhpJS2Xoqlg/rs:fit/g:sm/q:90/h:155/w:155/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NTIw/MjgtMTQyMTgzMzk3/OS0zMDEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Hypercolor",
+      "title": "Palace",
+      "release_title": "Hypercolor - Hypercolor",
+      "year": "2015",
+      "label": "Tzadik",
+      "country": "US",
+      "discogs_id": 6552028,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/_lGfaAQgm-yJ8fAOVpAfIXLwV9oC5mWzRhpJS2Xoqlg/rs:fit/g:sm/q:90/h:155/w:155/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NTIw/MjgtMTQyMTgzMzk3/OS0zMDEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Joe Thomas",
+      "title": "Poinciana",
+      "release_title": "Joe Thomas - Poinciana",
+      "year": "1976",
+      "label": "Groove Merchant",
+      "country": "US",
+      "discogs_id": 5146834,
+      "rating_avg": 4.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/LVDfAet2m7g2hviIKXVxU0N2kp2aNUcFuuxI5wj3r6E/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNDY4/MzQtMTYxODM3MjE4/Ni02Nzc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tom Scott",
+      "title": "Gettin' Up",
+      "release_title": "Tom Scott - Apple Juice",
+      "year": "1981",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 10401410,
+      "rating_avg": 4.45,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/0HjQvzc6p9Y9P3to66wv9ZHzP12TaezT87m011mSdtQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDAx/NDEwLTE0OTY3MDgx/ODktOTc1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Prince",
+      "title": "West",
+      "release_title": "Prince - N·E·W·S",
+      "year": "2003",
+      "label": "NPG Records",
+      "country": "US",
+      "discogs_id": 7478766,
+      "rating_avg": 4.33,
+      "rating_count": 43,
+      "cover_image": "https://i.discogs.com/vPdAwA-Bga1wcOAIRLaITvKGsZomQnMXmJ1-TiMyeCQ/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0Nzg3/NjYtMTQ0MjMwOTEw/My04NDc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tom Scott",
+      "title": "Apple Juice",
+      "release_title": "Tom Scott - Apple Juice",
+      "year": "1981",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 10401410,
+      "rating_avg": 4.45,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/0HjQvzc6p9Y9P3to66wv9ZHzP12TaezT87m011mSdtQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDAx/NDEwLTE0OTY3MDgx/ODktOTc1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "ulu",
+      "title": "The Grape",
+      "release_title": "ulu - ulu",
+      "year": "1998",
+      "label": "Neva Recordings",
+      "country": "US",
+      "discogs_id": 35439664,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/-G13-GTJUR-KFyYCFxrsp_PJ0467zk696Bxxw4UmTlo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDM5/NjY0LTE3NjEyNTk2/MDUtNDIzNi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Richard Elliot",
+      "title": "Work All Night",
+      "release_title": "Richard Elliot - Crush",
+      "year": "2001",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 13959166,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/QgL_OMKKu_iam3ykP2cdKNsc-KjRPNQKWgcjQkwbpLk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTU5/MTY2LTE1NjQ5MzM0/MzUtMTgwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "David Diggs",
+      "title": "Nothing But The Truth",
+      "release_title": "David Diggs - Nothing But The Truth",
+      "year": "1989",
+      "label": "Artful Balance Records",
+      "country": "US",
+      "discogs_id": 9845622,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/z6ynb3jfX5CLghRJw0w6y8iMZiBUZ9_tLxZK7zKyeI8/rs:fit/g:sm/q:90/h:600/w:378/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NDU2/MjItMTQ4NzI2Nzc4/MC00ODQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kellee Patterson",
+      "title": "Let Go, Let Go (Let Love Be The Driver)",
+      "release_title": "Kellee Patterson - Let Go, Let Go (Let Love Be The Driver)",
+      "year": "1979",
+      "label": "Shadybrook Records",
+      "country": "US",
+      "discogs_id": 2918173,
+      "rating_avg": 5.0,
+      "rating_count": 2,
+      "cover_image": "https://i.discogs.com/zt8AJiw5O2H_VWI9a-0MCRexbQfnco2oy7moe4uhKho/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5MTgx/NzMtMTMwNzI1OTc3/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Alex Skolnick Trio",
+      "title": "Electric Eye",
+      "release_title": "Alex Skolnick Trio - AST ‎– Live Unbound",
+      "year": "2016",
+      "label": "Skol Productions Inc",
+      "country": "US",
+      "discogs_id": 9929887,
+      "rating_avg": 5.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/vzV127v9-0tj_L3KWZgKkp8dxMT7gfSEgs8ren5RGME/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5Mjk4/ODctMTQ4ODcyOTAw/OS02MDM4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Dark Hall",
+      "title": "Changing Weather",
+      "release_title": "Dark Hall (2) - DARK HALL (2023 RE​-​MASTER)",
+      "year": "2003",
+      "label": "Sub Continental Records",
+      "country": "US",
+      "discogs_id": 28425127,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/iMdYAgudE1JXXwZuFL0IpC0F-j_ZBKu9ZBJPGlYiEr8/rs:fit/g:sm/q:90/h:600/w:579/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI4NDI1/MTI3LTE2OTU5MTY3/NDAtMTU3NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Prince",
+      "title": "South",
+      "release_title": "Prince - N·E·W·S",
+      "year": "2003",
+      "label": "NPG Records",
+      "country": "US",
+      "discogs_id": 7478766,
+      "rating_avg": 4.33,
+      "rating_count": 43,
+      "cover_image": "https://i.discogs.com/vPdAwA-Bga1wcOAIRLaITvKGsZomQnMXmJ1-TiMyeCQ/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0Nzg3/NjYtMTQ0MjMwOTEw/My04NDc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Richard Elliot",
+      "title": "Q.T.",
+      "release_title": "Richard Elliot - Crush",
+      "year": "2001",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 13959166,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/QgL_OMKKu_iam3ykP2cdKNsc-KjRPNQKWgcjQkwbpLk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTU5/MTY2LTE1NjQ5MzM0/MzUtMTgwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Pacific Blue",
+      "title": "You Gotta Dance",
+      "release_title": "Pacific Blue (2) - Argentina Forever / You Gotta Dance",
+      "year": "1978",
+      "label": "Prelude Records",
+      "country": "US",
+      "discogs_id": 2975338,
+      "rating_avg": 4.31,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/mrdNJFBfhHihs2JWc_4AMv8pus-7l3fIX7bg7g34tdI/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI5NzUz/MzgtMTMwOTk3MTU5/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Prince",
+      "title": "East",
+      "release_title": "Prince - N·E·W·S",
+      "year": "2003",
+      "label": "NPG Records",
+      "country": "US",
+      "discogs_id": 7478766,
+      "rating_avg": 4.33,
+      "rating_count": 43,
+      "cover_image": "https://i.discogs.com/vPdAwA-Bga1wcOAIRLaITvKGsZomQnMXmJ1-TiMyeCQ/rs:fit/g:sm/q:90/h:535/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc0Nzg3/NjYtMTQ0MjMwOTEw/My04NDc2LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Helen Reddy",
+      "title": "Take What You Find",
+      "release_title": "Helen Reddy - Take What You Find",
+      "year": "1980",
+      "label": "Capitol Records",
+      "country": "US",
+      "discogs_id": 2085550,
+      "rating_avg": 4.25,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/86c3DYAslnxBLwpjyf2RKHdhwGFTR6tNS87maLZQkhE/rs:fit/g:sm/q:90/h:288/w:384/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwODU1/NTAtMTM0MDM4OTQy/OC04ODA5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Alex Skolnick Trio",
+      "title": "Unbound",
+      "release_title": "Alex Skolnick Trio - AST ‎– Live Unbound",
+      "year": "2016",
+      "label": "Skol Productions Inc",
+      "country": "US",
+      "discogs_id": 9929887,
+      "rating_avg": 5.0,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/vzV127v9-0tj_L3KWZgKkp8dxMT7gfSEgs8ren5RGME/rs:fit/g:sm/q:90/h:200/w:200/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk5Mjk4/ODctMTQ4ODcyOTAw/OS02MDM4LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Richard Elliot",
+      "title": "Still Sweet On You",
+      "release_title": "Richard Elliot - Crush",
+      "year": "2001",
+      "label": "Verve Records",
+      "country": "US",
+      "discogs_id": 13959166,
+      "rating_avg": 5.0,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/QgL_OMKKu_iam3ykP2cdKNsc-KjRPNQKWgcjQkwbpLk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzOTU5/MTY2LTE1NjQ5MzM0/MzUtMTgwMi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Hypercolor",
+      "title": "Ernesto, Do You Have A Cotton Box?",
+      "release_title": "Hypercolor - Hypercolor",
+      "year": "2015",
+      "label": "Tzadik",
+      "country": "US",
+      "discogs_id": 6552028,
+      "rating_avg": 4.67,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/_lGfaAQgm-yJ8fAOVpAfIXLwV9oC5mWzRhpJS2Xoqlg/rs:fit/g:sm/q:90/h:155/w:155/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1NTIw/MjgtMTQyMTgzMzk3/OS0zMDEwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tom Scott",
+      "title": "So White And So Funky",
+      "release_title": "Tom Scott - Apple Juice",
+      "year": "1981",
+      "label": "Columbia",
+      "country": "US",
+      "discogs_id": 10401410,
+      "rating_avg": 4.45,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/0HjQvzc6p9Y9P3to66wv9ZHzP12TaezT87m011mSdtQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwNDAx/NDEwLTE0OTY3MDgx/ODktOTc1OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "David Diggs",
+      "title": "Heart Intruder",
+      "release_title": "David Diggs - Nothing But The Truth",
+      "year": "1989",
+      "label": "Artful Balance Records",
+      "country": "US",
+      "discogs_id": 9845622,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/z6ynb3jfX5CLghRJw0w6y8iMZiBUZ9_tLxZK7zKyeI8/rs:fit/g:sm/q:90/h:600/w:378/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk4NDU2/MjItMTQ4NzI2Nzc4/MC00ODQ5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "7th Wonder",
+      "title": "Stop Before You Break My Heart",
+      "release_title": "7th Wonder - Thunder",
+      "year": "1980",
+      "label": "Chocolate City",
+      "country": "US",
+      "discogs_id": 12353074,
+      "rating_avg": 4.17,
+      "rating_count": 6,
+      "cover_image": "https://i.discogs.com/kZNnB6RPoqm4GiBGNYiH15evwM1vxNC22dFTVWs5zG0/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMzUz/MDc0LTE1NjU5MzA0/NjQtNTM1NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "ulu",
+      "title": "Prince Igor",
+      "release_title": "ulu - ulu",
+      "year": "1998",
+      "label": "Neva Recordings",
+      "country": "US",
+      "discogs_id": 35439664,
+      "rating_avg": 5.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/-G13-GTJUR-KFyYCFxrsp_PJ0467zk696Bxxw4UmTlo/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDM5/NjY0LTE3NjEyNTk2/MDUtNDIzNi5qcGVn.jpeg"
+    }
+  ]
+}
