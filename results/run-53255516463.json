@@ -1,0 +1,598 @@
+{
+  "status": "done",
+  "spec_used": {
+    "id": "lib-1",
+    "searches": [
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Contemporary Jazz"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Disco"
+      },
+      {
+        "genre": "Funk / Soul",
+        "style": "Funk"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Fusion"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Soul-Jazz"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Jazz-Rock"
+      },
+      {
+        "genre": "Jazz",
+        "style": "Bossa Nova"
+      }
+    ],
+    "countries": [
+      "US"
+    ],
+    "year_from": 1975,
+    "year_to": 2017,
+    "target": 2,
+    "derived": true,
+    "widened": false,
+    "rounds": 1,
+    "obscure": true,
+    "coverage": {
+      "artists_asked": 5,
+      "artists_found": 5,
+      "fresh_lookups": 0,
+      "styles_considered": 32
+    }
+  },
+  "results": [
+    {
+      "artist": "Tim Weisberg",
+      "title": "Friends",
+      "release_title": "Tim Weisberg - Night-Rider!",
+      "year": "1979",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 4865005,
+      "rating_avg": 3.82,
+      "rating_count": 33,
+      "cover_image": "https://i.discogs.com/X2woxUfm8z9eevhLSVvVp9Law92S-gEvkOzvf5Z5W4Y/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NjUw/MDUtMTYxNzA1Mzg4/OC03Njg3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jean-Luc Ponty",
+      "title": "Happy Robots",
+      "release_title": "Jean-Luc Ponty - Civilized Evil",
+      "year": "1980",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 8253116,
+      "rating_avg": 4.0,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/jSfClikVSkXIbtaPff20h4aW4D08Zf6gLUFRGPoveJ0/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNTMx/MTYtMTQ1ODAwMDc2/Ni01OTE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jean-Luc Ponty",
+      "title": "Peace Crusaders",
+      "release_title": "Jean-Luc Ponty - Civilized Evil",
+      "year": "1980",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 8253116,
+      "rating_avg": 4.0,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/jSfClikVSkXIbtaPff20h4aW4D08Zf6gLUFRGPoveJ0/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNTMx/MTYtMTQ1ODAwMDc2/Ni01OTE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jean-Luc Ponty",
+      "title": "Once A Blue Planet",
+      "release_title": "Jean-Luc Ponty - Civilized Evil",
+      "year": "1980",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 8253116,
+      "rating_avg": 4.0,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/jSfClikVSkXIbtaPff20h4aW4D08Zf6gLUFRGPoveJ0/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNTMx/MTYtMTQ1ODAwMDc2/Ni01OTE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Crown Heights Affair",
+      "title": "You Don't Have To Say You Love Me",
+      "release_title": "Crown Heights Affair - Dance Lady Dance",
+      "year": "1979",
+      "label": "De-Lite Records",
+      "country": "US",
+      "discogs_id": 1216919,
+      "rating_avg": 4.23,
+      "rating_count": 53,
+      "cover_image": "https://i.discogs.com/Hgz_s21j5nHHTYuaeg-uSwEu0fhdtpKygPsYue8_iLw/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTY5/MTktMTc3NTc3MDk1/NS03MzkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Blood, Sweat And Tears & David Clayton-Thomas",
+      "title": "Hi-De-Ho (That Old Sweet Roll)",
+      "release_title": "Blood, Sweat & Tears* Featuring David Clayton-Thomas - In Concert",
+      "year": "2012",
+      "label": "Wounded Bird Records",
+      "country": "US",
+      "discogs_id": 11107031,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/rL9QwHxZGnsF2x4fOD1k0Hr-wdm17YAd6igwuDoT6VM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTA3/MDMxLTE1MDk5NzE5/NTMtNjY0Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stevo",
+      "title": "Party Night",
+      "release_title": "Stevo (9) - Pay The Price / Party Night",
+      "year": "1979",
+      "label": "T.K. Disco",
+      "country": "US",
+      "discogs_id": 945957,
+      "rating_avg": 4.84,
+      "rating_count": 45,
+      "cover_image": "https://i.discogs.com/3gB1BVwuX4F7agYGjgkt-MNREO864XP8EUdYhKV4AAA/rs:fit/g:sm/q:90/h:316/w:310/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0NTk1/Ny0xMTc1ODkzNjgw/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Various",
+      "title": "Red Top",
+      "release_title": "Various - Montreux Summit Volume 2",
+      "year": "1978",
+      "label": "CBS",
+      "country": "US",
+      "discogs_id": 2116646,
+      "rating_avg": 4.33,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/5FCScvxord21yH8jhV0wqhzIwtglpIgW1eNaie1sT5U/rs:fit/g:sm/q:90/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTY2/NDYtMTMyOTQwMzAx/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Les McCann & Eddie Harris",
+      "title": "Compared To What",
+      "release_title": "Les McCann & Eddie Harris - Swiss Movement",
+      "year": "1989",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 15096931,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/oPq1DWZzlEjnjpUfZ1eyqxa3ZPfUUtkOE7DgZnqSQR4/rs:fit/g:sm/q:90/h:600/w:389/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDk2/OTMxLTE2MTM3Njg1/MzAtNTQ4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Barry Finnerty & SuperFriends",
+      "title": "Tune 2B Named Later",
+      "release_title": "Barry Finnerty & SuperFriends (2) - 2B Named Later",
+      "year": "1988",
+      "label": "Cheetah Records",
+      "country": "US",
+      "discogs_id": 2238735,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/pPWzGIc5HwsXIP_fkH3FEdByhcST22kyRwUIE6tVJfM/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzg3/MzUtMTI3MTY0MTkx/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Don Patterson & Booker Ervin",
+      "title": "When Johnny Comes Marching Home",
+      "release_title": "Don Patterson With Booker Ervin - The Exciting New Organ Of Don Patterson",
+      "year": "1978",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 4171017,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/MAHFarlWs-hAM5R3Q2TPMqfufiCi6AHKKQ1luHrqQx0/rs:fit/g:sm/q:90/h:317/w:329/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNzEw/MTctMTU4OTA1NzA2/OS02ODQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jeanette Clinger",
+      "title": "Vail Of Stars",
+      "release_title": "Jeanette Clinger - Catch A Dream",
+      "year": "1995",
+      "label": "C Star Music",
+      "country": "US",
+      "discogs_id": 3167182,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/H-Pb-W3x2mut11jxVJbXAImj3GI1s0ieJWhU-nuSAw0/rs:fit/g:sm/q:90/h:478/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjcx/ODItMTMxODc5MzM5/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lamont Dozier",
+      "title": "True Love Is Bittersweet",
+      "release_title": "Lamont Dozier - Boogie Business",
+      "year": "1979",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 677541,
+      "rating_avg": 3.82,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/KoCIfpFtTF29PwXHxlS29W_INyzIrOu49lqMpAFeYN8/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NzU0/MS0xMTQ2NjAxMTU4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Crown Heights Affair",
+      "title": "Come Fly With Me",
+      "release_title": "Crown Heights Affair - Dance Lady Dance",
+      "year": "1979",
+      "label": "De-Lite Records",
+      "country": "US",
+      "discogs_id": 1216919,
+      "rating_avg": 4.23,
+      "rating_count": 53,
+      "cover_image": "https://i.discogs.com/Hgz_s21j5nHHTYuaeg-uSwEu0fhdtpKygPsYue8_iLw/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTY5/MTktMTc3NTc3MDk1/NS03MzkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jeanette Clinger",
+      "title": "Catch A Dream",
+      "release_title": "Jeanette Clinger - Catch A Dream",
+      "year": "1995",
+      "label": "C Star Music",
+      "country": "US",
+      "discogs_id": 3167182,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/H-Pb-W3x2mut11jxVJbXAImj3GI1s0ieJWhU-nuSAw0/rs:fit/g:sm/q:90/h:478/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjcx/ODItMTMxODc5MzM5/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jean-Luc Ponty",
+      "title": "Good Guys, Bad Guys",
+      "release_title": "Jean-Luc Ponty - Civilized Evil",
+      "year": "1980",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 8253116,
+      "rating_avg": 4.0,
+      "rating_count": 9,
+      "cover_image": "https://i.discogs.com/jSfClikVSkXIbtaPff20h4aW4D08Zf6gLUFRGPoveJ0/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgyNTMx/MTYtMTQ1ODAwMDc2/Ni01OTE0LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jeanette Clinger",
+      "title": "Pyramid",
+      "release_title": "Jeanette Clinger - Catch A Dream",
+      "year": "1995",
+      "label": "C Star Music",
+      "country": "US",
+      "discogs_id": 3167182,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/H-Pb-W3x2mut11jxVJbXAImj3GI1s0ieJWhU-nuSAw0/rs:fit/g:sm/q:90/h:478/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjcx/ODItMTMxODc5MzM5/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Stevo",
+      "title": "Pay The Price",
+      "release_title": "Stevo (9) - Pay The Price / Party Night",
+      "year": "1979",
+      "label": "T.K. Disco",
+      "country": "US",
+      "discogs_id": 945957,
+      "rating_avg": 4.84,
+      "rating_count": 45,
+      "cover_image": "https://i.discogs.com/3gB1BVwuX4F7agYGjgkt-MNREO864XP8EUdYhKV4AAA/rs:fit/g:sm/q:90/h:316/w:310/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk0NTk1/Ny0xMTc1ODkzNjgw/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Curtis Lundy",
+      "title": "Just Be Yourself",
+      "release_title": "Curtis Lundy - Just Be Yourself",
+      "year": "1997",
+      "label": "Evidence",
+      "country": "US",
+      "discogs_id": 8082832,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/bTM9mPR_g7fb6sflzvX8jVrIZo061grQROo6uEow5yo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwODI4/MzItMTQ1NDc5NjEw/OC05NTM5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Curtis Lundy",
+      "title": "Bolando",
+      "release_title": "Curtis Lundy - Just Be Yourself",
+      "year": "1997",
+      "label": "Evidence",
+      "country": "US",
+      "discogs_id": 8082832,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/bTM9mPR_g7fb6sflzvX8jVrIZo061grQROo6uEow5yo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwODI4/MzItMTQ1NDc5NjEw/OC05NTM5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Kim Taylor",
+      "title": "Stomp Your Feet And Dance",
+      "release_title": "Various - Super Special Disco Break Vol.1",
+      "year": "1979",
+      "label": "Queen Constance Records",
+      "country": "US",
+      "discogs_id": 1834775,
+      "rating_avg": 4.46,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/cTkLhLZ1tSj4RawTsKO5cKqDlPmqewgWJxRF9A1BVKc/rs:fit/g:sm/q:90/h:420/w:421/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzQ3/NzUtMTM2MzE4OTMw/NS02MTEzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Various",
+      "title": "The Moontrane",
+      "release_title": "Various - Montreux Summit Volume 2",
+      "year": "1978",
+      "label": "CBS",
+      "country": "US",
+      "discogs_id": 2116646,
+      "rating_avg": 4.33,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/5FCScvxord21yH8jhV0wqhzIwtglpIgW1eNaie1sT5U/rs:fit/g:sm/q:90/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTY2/NDYtMTMyOTQwMzAx/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Tim Weisberg",
+      "title": "Westchester Faire",
+      "release_title": "Tim Weisberg - Night-Rider!",
+      "year": "1979",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 4865005,
+      "rating_avg": 3.82,
+      "rating_count": 33,
+      "cover_image": "https://i.discogs.com/X2woxUfm8z9eevhLSVvVp9Law92S-gEvkOzvf5Z5W4Y/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NjUw/MDUtMTYxNzA1Mzg4/OC03Njg3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Tim Weisberg",
+      "title": "Night Rider",
+      "release_title": "Tim Weisberg - Night-Rider!",
+      "year": "1979",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 4865005,
+      "rating_avg": 3.82,
+      "rating_count": 33,
+      "cover_image": "https://i.discogs.com/X2woxUfm8z9eevhLSVvVp9Law92S-gEvkOzvf5Z5W4Y/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NjUw/MDUtMTYxNzA1Mzg4/OC03Njg3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sonny Stitt",
+      "title": "John Brown's Body",
+      "release_title": "Sonny Stitt - Just The Way It Was \"Live\" At The Left Bank",
+      "year": "2005",
+      "label": "Hyena Records",
+      "country": "US",
+      "discogs_id": 30395348,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ZVvl8SkXpy8vyczaKkiNk29qyRRU29-TdMRfESQXt7Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMzk1/MzQ4LTE3MTMwOTg3/MzUtNjA3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Funkadelic & Wild Sugar",
+      "title": "You'll Like It Too",
+      "release_title": "Funkadelic (2) / Wild Sugar - You'll Like It Too / Bring It Here",
+      "year": "2014",
+      "label": "Death Breaks",
+      "country": "US",
+      "discogs_id": 5428369,
+      "rating_avg": 4.86,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/8mQ_BFJ7dzdB3K96CRg1Ss-9tlPlyUSKHFrd0Z-QIsI/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0Mjgz/NjktMTM5MzExNDYw/Ny0yMjcwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Unknown Artist",
+      "title": "Out Of The Blue",
+      "release_title": "Various - Stayed Away",
+      "year": "2009",
+      "label": "Truth Is Light",
+      "country": "US",
+      "discogs_id": 1769057,
+      "rating_avg": 4.54,
+      "rating_count": 24,
+      "cover_image": "https://i.discogs.com/dBkjexQkuXJLpEc9mUa-LMpEX_R7lB3Ds6FCOZHVmLU/rs:fit/g:sm/q:90/h:299/w:302/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Njkw/NTctMTI2MTA0NjIw/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Les McCann & Eddie Harris",
+      "title": "The Generation Gap",
+      "release_title": "Les McCann & Eddie Harris - Swiss Movement",
+      "year": "1989",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 15096931,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/oPq1DWZzlEjnjpUfZ1eyqxa3ZPfUUtkOE7DgZnqSQR4/rs:fit/g:sm/q:90/h:600/w:389/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDk2/OTMxLTE2MTM3Njg1/MzAtNTQ4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Curtis Lundy",
+      "title": "Funny (Not Much)",
+      "release_title": "Curtis Lundy - Just Be Yourself",
+      "year": "1997",
+      "label": "Evidence",
+      "country": "US",
+      "discogs_id": 8082832,
+      "rating_avg": 4.5,
+      "rating_count": 4,
+      "cover_image": "https://i.discogs.com/bTM9mPR_g7fb6sflzvX8jVrIZo061grQROo6uEow5yo/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTgwODI4/MzItMTQ1NDc5NjEw/OC05NTM5LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Les McCann & Eddie Harris",
+      "title": "You Got It In Your Soulness",
+      "release_title": "Les McCann & Eddie Harris - Swiss Movement",
+      "year": "1989",
+      "label": "Atlantic",
+      "country": "US",
+      "discogs_id": 15096931,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/oPq1DWZzlEjnjpUfZ1eyqxa3ZPfUUtkOE7DgZnqSQR4/rs:fit/g:sm/q:90/h:600/w:389/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1MDk2/OTMxLTE2MTM3Njg1/MzAtNTQ4Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Jeanette Clinger",
+      "title": "Let You Go",
+      "release_title": "Jeanette Clinger - Catch A Dream",
+      "year": "1995",
+      "label": "C Star Music",
+      "country": "US",
+      "discogs_id": 3167182,
+      "rating_avg": 3.0,
+      "rating_count": 1,
+      "cover_image": "https://i.discogs.com/H-Pb-W3x2mut11jxVJbXAImj3GI1s0ieJWhU-nuSAw0/rs:fit/g:sm/q:90/h:478/w:500/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMxNjcx/ODItMTMxODc5MzM5/MS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Funkadelic & Wild Sugar",
+      "title": "Bring It Here",
+      "release_title": "Funkadelic (2) / Wild Sugar - You'll Like It Too / Bring It Here",
+      "year": "2014",
+      "label": "Death Breaks",
+      "country": "US",
+      "discogs_id": 5428369,
+      "rating_avg": 4.86,
+      "rating_count": 7,
+      "cover_image": "https://i.discogs.com/8mQ_BFJ7dzdB3K96CRg1Ss-9tlPlyUSKHFrd0Z-QIsI/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0Mjgz/NjktMTM5MzExNDYw/Ny0yMjcwLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Sonny Stitt",
+      "title": "Blues Up And Down",
+      "release_title": "Sonny Stitt - Just The Way It Was \"Live\" At The Left Bank",
+      "year": "2005",
+      "label": "Hyena Records",
+      "country": "US",
+      "discogs_id": 30395348,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ZVvl8SkXpy8vyczaKkiNk29qyRRU29-TdMRfESQXt7Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMzk1/MzQ4LTE3MTMwOTg3/MzUtNjA3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Sonny Stitt",
+      "title": "Deuces Wild",
+      "release_title": "Sonny Stitt - Just The Way It Was \"Live\" At The Left Bank",
+      "year": "2005",
+      "label": "Hyena Records",
+      "country": "US",
+      "discogs_id": 30395348,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/ZVvl8SkXpy8vyczaKkiNk29qyRRU29-TdMRfESQXt7Y/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwMzk1/MzQ4LTE3MTMwOTg3/MzUtNjA3OC5qcGVn.jpeg"
+    },
+    {
+      "artist": "Tim Weisberg",
+      "title": "Midsummer's Dream",
+      "release_title": "Tim Weisberg - Night-Rider!",
+      "year": "1979",
+      "label": "MCA Records",
+      "country": "US",
+      "discogs_id": 4865005,
+      "rating_avg": 3.82,
+      "rating_count": 33,
+      "cover_image": "https://i.discogs.com/X2woxUfm8z9eevhLSVvVp9Law92S-gEvkOzvf5Z5W4Y/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ4NjUw/MDUtMTYxNzA1Mzg4/OC03Njg3LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Don Patterson & Booker Ervin",
+      "title": "Oleo",
+      "release_title": "Don Patterson With Booker Ervin - The Exciting New Organ Of Don Patterson",
+      "year": "1978",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 4171017,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/MAHFarlWs-hAM5R3Q2TPMqfufiCi6AHKKQ1luHrqQx0/rs:fit/g:sm/q:90/h:317/w:329/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNzEw/MTctMTU4OTA1NzA2/OS02ODQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Barry Finnerty & SuperFriends",
+      "title": "Unh",
+      "release_title": "Barry Finnerty & SuperFriends (2) - 2B Named Later",
+      "year": "1988",
+      "label": "Cheetah Records",
+      "country": "US",
+      "discogs_id": 2238735,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/pPWzGIc5HwsXIP_fkH3FEdByhcST22kyRwUIE6tVJfM/rs:fit/g:sm/q:90/h:588/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyMzg3/MzUtMTI3MTY0MTkx/Mi5qcGVn.jpeg"
+    },
+    {
+      "artist": "Crown Heights Affair",
+      "title": "Number One Woman",
+      "release_title": "Crown Heights Affair - Dance Lady Dance",
+      "year": "1979",
+      "label": "De-Lite Records",
+      "country": "US",
+      "discogs_id": 1216919,
+      "rating_avg": 4.23,
+      "rating_count": 53,
+      "cover_image": "https://i.discogs.com/Hgz_s21j5nHHTYuaeg-uSwEu0fhdtpKygPsYue8_iLw/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMTY5/MTktMTc3NTc3MDk1/NS03MzkxLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Jesse Gould",
+      "title": "Out Of Work",
+      "release_title": "Various - Super Special Disco Break Vol.1",
+      "year": "1979",
+      "label": "Queen Constance Records",
+      "country": "US",
+      "discogs_id": 1834775,
+      "rating_avg": 4.46,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/cTkLhLZ1tSj4RawTsKO5cKqDlPmqewgWJxRF9A1BVKc/rs:fit/g:sm/q:90/h:420/w:421/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzQ3/NzUtMTM2MzE4OTMw/NS02MTEzLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Don Patterson & Booker Ervin",
+      "title": "The Good Life",
+      "release_title": "Don Patterson With Booker Ervin - The Exciting New Organ Of Don Patterson",
+      "year": "1978",
+      "label": "Prestige",
+      "country": "US",
+      "discogs_id": 4171017,
+      "rating_avg": 4.33,
+      "rating_count": 3,
+      "cover_image": "https://i.discogs.com/MAHFarlWs-hAM5R3Q2TPMqfufiCi6AHKKQ1luHrqQx0/rs:fit/g:sm/q:90/h:317/w:329/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQxNzEw/MTctMTU4OTA1NzA2/OS02ODQyLmpwZWc.jpeg"
+    },
+    {
+      "artist": "Blood, Sweat And Tears & David Clayton-Thomas",
+      "title": "Life",
+      "release_title": "Blood, Sweat & Tears* Featuring David Clayton-Thomas - In Concert",
+      "year": "2012",
+      "label": "Wounded Bird Records",
+      "country": "US",
+      "discogs_id": 11107031,
+      "rating_avg": 0.0,
+      "rating_count": 0,
+      "cover_image": "https://i.discogs.com/rL9QwHxZGnsF2x4fOD1k0Hr-wdm17YAd6igwuDoT6VM/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExMTA3/MDMxLTE1MDk5NzE5/NTMtNjY0Ni5qcGVn.jpeg"
+    },
+    {
+      "artist": "Various",
+      "title": "Night Crawler",
+      "release_title": "Various - Montreux Summit Volume 2",
+      "year": "1978",
+      "label": "CBS",
+      "country": "US",
+      "discogs_id": 2116646,
+      "rating_avg": 4.33,
+      "rating_count": 12,
+      "cover_image": "https://i.discogs.com/5FCScvxord21yH8jhV0wqhzIwtglpIgW1eNaie1sT5U/rs:fit/g:sm/q:90/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMTY2/NDYtMTMyOTQwMzAx/NS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Unknown Artist",
+      "title": "Stayed Away",
+      "release_title": "Various - Stayed Away",
+      "year": "2009",
+      "label": "Truth Is Light",
+      "country": "US",
+      "discogs_id": 1769057,
+      "rating_avg": 4.54,
+      "rating_count": 24,
+      "cover_image": "https://i.discogs.com/dBkjexQkuXJLpEc9mUa-LMpEX_R7lB3Ds6FCOZHVmLU/rs:fit/g:sm/q:90/h:299/w:302/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Njkw/NTctMTI2MTA0NjIw/OS5qcGVn.jpeg"
+    },
+    {
+      "artist": "Lamont Dozier",
+      "title": "Boogie Business",
+      "release_title": "Lamont Dozier - Boogie Business",
+      "year": "1979",
+      "label": "Warner Bros. Records",
+      "country": "US",
+      "discogs_id": 677541,
+      "rating_avg": 3.82,
+      "rating_count": 11,
+      "cover_image": "https://i.discogs.com/KoCIfpFtTF29PwXHxlS29W_INyzIrOu49lqMpAFeYN8/rs:fit/g:sm/q:90/h:550/w:550/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY3NzU0/MS0xMTQ2NjAxMTU4/LmpwZWc.jpeg"
+    },
+    {
+      "artist": "Cloud One",
+      "title": "Atmosphere Strut",
+      "release_title": "Various - Super Special Disco Break Vol.1",
+      "year": "1979",
+      "label": "Queen Constance Records",
+      "country": "US",
+      "discogs_id": 1834775,
+      "rating_avg": 4.46,
+      "rating_count": 13,
+      "cover_image": "https://i.discogs.com/cTkLhLZ1tSj4RawTsKO5cKqDlPmqewgWJxRF9A1BVKc/rs:fit/g:sm/q:90/h:420/w:421/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MzQ3/NzUtMTM2MzE4OTMw/NS02MTEzLmpwZWc.jpeg"
+    }
+  ]
+}
